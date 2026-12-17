@@ -1,13 +1,13 @@
-# DESIGN.md: Halflight Coffee
+# DESIGN.md: Stillhour Coffee
 
-The written source of truth for Halflight. Tokens in `tokens/` hold the values; this file holds the reasons.
+The written source of truth for Stillhour. Tokens in `tokens/` hold the values; this file holds the reasons.
 
 > Status: first draft for the internal test case. Name and direction are proposals, not a cleared trademark.
 
 ## 1. Brief
 - **Client and offer:** a small specialty roaster with one café and an online bean subscription. Single-origin filter and espresso, roasted weekly.
 - **Audience:** people aged 25 to 45 who make coffee at home with care (pour-over, AeroPress, home espresso) and treat the café as a calm start to the day. They read tasting notes, but don't want to be lectured.
-- **Category codes:** specialty coffee leans either loud and playful (bright illustration, neon) or stark and Scandinavian (white boxes, tiny type). Halflight borrows the restraint of the second and adds warmth, so it feels human rather than clinical.
+- **Category codes:** specialty coffee leans either loud and playful (bright illustration, neon) or stark and Scandinavian (white boxes, tiny type). Stillhour borrows the restraint of the second and adds warmth, so it feels human rather than clinical.
 - **Business goal:** grow subscriptions and make the bags recognisable on a retail shelf.
 - **Constraints:** small budget, so open-licence fonts and a system that is easy to apply to labels, cups, social and web.
 
@@ -46,12 +46,12 @@ The written source of truth for Halflight. Tokens in `tokens/` hold the values; 
   - Primary action and dark panels `espresso.900`, on-dark text `stone.50`
   - Highlight `dawn.300` (labels, roast date tag, hover), supporting `sage.200` (origin and tasting tags)
 - **Ratio:** about 70 % stone light, 20 % espresso, 7 % sage, 3 % dawn.
-- **Accessibility:** all 7 listed text/background pairs pass WCAG AA (4.5:1). Lowest is `stone.600` on `stone.50` at 5.1:1. Run `npm run check -- halflight`.
+- **Accessibility:** all 7 listed text/background pairs pass WCAG AA (4.5:1). Lowest is `stone.600` on `stone.50` at 5.1:1. Run `npm run check -- stillhour`.
 
 ## 6. Typography
 - **Display: Fraunces** (OFL-1.1). A soft, slightly old-style variable serif. Use the "soft" axis high and optical size on for headlines, to give the warmth.
 - **Body: Inter** (OFL-1.1). Neutral and very legible on small labels and screens. Use tabular numerals for brew recipes.
-- **Scale:** fluid 1.2 to 1.25 ratio, 16 to 18 px base (`npm run type-scale -- halflight`).
+- **Scale:** fluid 1.2 to 1.25 ratio, 16 to 18 px base (`npm run type-scale -- stillhour`).
 - **Rules:** headlines in sentence case, never all caps. Small caps or letter-spaced Inter only for tiny labels (roast date, origin). Maximum two weights on a surface.
 
 ## 7. Logo and marks
@@ -74,5 +74,7 @@ Coffee bag label, brew card, takeaway cup, social post, website hero. See `previ
 ## 11. Decisions log
 | Date | Decision | Why | Who |
 |---|---|---|---|
-| 2026-12-17 | Proposed name Halflight and the calm specialty direction | Clearest test of the full process; no obvious name clash in a quick web search | Claude, pending trisdel |
+| 2026-12-17 | Proposed name Halflight and the calm specialty direction | Clearest test of the full process | Claude |
+| 2026-12-17 | Dropped Halflight | An existing brand already uses the name (spotted by trisdel) | trisdel |
+| 2026-12-17 | Proposed Stillhour instead | Carries the positioning; no coffee brand found in a web search. Trademark search still needed | Claude, pending trisdel |
 | 2026-12-17 | Palette generator now peaks chroma at each seed's lightness | Dawn apricot came out muddy with a fixed midpoint | Claude |
