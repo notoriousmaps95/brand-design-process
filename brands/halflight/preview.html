@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halflight Coffee: design language preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,100&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="build/tokens.css">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--color-stone-50);
+    color: var(--color-stone-900);
+    font-family: var(--font-family-body);
+    font-size: var(--font-size-step-0);
+    line-height: var(--font-line-height-normal);
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: var(--space-16) var(--space-6); }
+  h1, h2, h3, .display { font-family: var(--font-family-display); font-variation-settings: "SOFT" 100; font-weight: 400; line-height: var(--font-line-height-tight); margin: 0; }
+  h1 { font-size: var(--font-size-step-5); }
+  h2 { font-size: var(--font-size-step-3); margin-bottom: var(--space-6); }
+  .eyebrow { font-size: var(--font-size-step-minus-2); letter-spacing: .12em; text-transform: uppercase; color: var(--color-stone-600); font-weight: 500; }
+  .lede { font-size: var(--font-size-step-1); color: var(--color-stone-700); max-width: 40ch; margin: var(--space-4) 0 0; }
+  section { padding: var(--space-12) 0; border-top: 1px solid var(--color-stone-200); }
+  .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: var(--space-12); align-items: center; padding-bottom: var(--space-12); }
+  .sun { aspect-ratio: 1; border-radius: var(--radius-lg); background: var(--color-espresso-900); position: relative; overflow: hidden; }
+  .sun::before { content: ""; position: absolute; left: 50%; bottom: 38%; width: 46%; aspect-ratio: 1; transform: translate(-50%, 50%); border-radius: 50%; background: var(--color-dawn-300); }
+  .sun::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background: var(--color-espresso-900); border-top: 2px solid var(--color-stone-50); }
+  .ramps { display: grid; gap: var(--space-4); }
+  .ramp { display: grid; grid-template-columns: 90px repeat(11, 1fr); gap: 4px; align-items: stretch; }
+  .ramp .name { font-size: var(--font-size-step-minus-1); font-weight: 500; align-self: center; }
+  .chip { box-shadow: inset 0 0 0 1px rgb(0 0 0 / .06); height: 56px; border-radius: var(--radius-sm); display: flex; align-items: flex-end; padding: 4px; font-size: 10px; font-variant-numeric: tabular-nums; }
+  .types > div { display: grid; grid-template-columns: 120px 1fr; align-items: baseline; gap: var(--space-4); padding: var(--space-2) 0; }
+  .types code { font-size: var(--font-size-step-minus-2); color: var(--color-stone-600); }
+  .apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+  .bag { background: var(--color-espresso-900); color: var(--color-stone-50); border-radius: var(--radius-md); padding: var(--space-8) var(--space-6); min-height: 420px; display: flex; flex-direction: column; gap: var(--space-3); }
+  .bag .mark { width: 44px; height: 22px; border-radius: 44px 44px 0 0; background: var(--color-dawn-300); border-bottom: 2px solid var(--color-stone-50); }
+  .bag h3 { font-size: var(--font-size-step-3); margin-top: auto; }
+  .bag .notes { color: var(--color-espresso-200); }
+  .tag { display: inline-block; padding: 2px 10px; border-radius: var(--radius-pill); font-size: var(--font-size-step-minus-2); font-weight: 500; }
+  .tag.dawn { background: var(--color-dawn-300); color: var(--color-espresso-900); }
+  .tag.sage { background: var(--color-sage-200); color: var(--color-espresso-900); }
+  .card { background: var(--color-espresso-50); border-radius: var(--radius-md); padding: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); }
+  .card dl { display: grid; grid-template-columns: auto 1fr; gap: var(--space-2) var(--space-4); margin: 0; font-variant-numeric: tabular-nums; }
+  .card dt { color: var(--color-stone-600); }
+  .card dd { margin: 0; font-weight: 500; }
+  .btn { align-self: flex-start; background: var(--color-espresso-900); color: var(--color-stone-50); border: 0; padding: var(--space-3) var(--space-6); border-radius: var(--radius-sm); font: 500 var(--font-size-step-0) var(--font-family-body); }
+  .social { aspect-ratio: 4 / 5; border-radius: var(--radius-md); background: var(--color-stone-100); padding: var(--space-6); display: flex; flex-direction: column; justify-content: space-between; }
+  .social p.display { font-size: var(--font-size-step-2); }
+  @media (max-width: 800px) { .hero, .apps { grid-template-columns: 1fr; } .ramp { grid-template-columns: 60px repeat(11, 1fr); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div>
+      <div class="eyebrow">Halflight Coffee · design language v0.1</div>
+      <h1>Coffee for the quiet first hour.</h1>
+      <p class="lede">Calm, precise and warm. Light before ink, and one glow per surface.</p>
+    </div>
+    <div class="sun" role="img" aria-label="Placeholder symbol: a half-risen sun over a horizon"></div>
+  </header>
+
+  <section>
+    <h2>Colour</h2>
+    <div class="ramps" id="ramps"></div>
+  </section>
+
+  <section>
+    <h2>Type</h2>
+    <div class="types" id="types"></div>
+  </section>
+
+  <section>
+    <h2>Applications</h2>
+    <div class="apps">
+      <article class="bag">
+        <div class="mark" aria-hidden="true"></div>
+        <div class="eyebrow" style="color:var(--color-espresso-200)">Halflight Coffee</div>
+        <h3>Huila, Colombia</h3>
+        <p class="notes">Notes of red apple, panela and cocoa.</p>
+        <div><span class="tag dawn">Roasted 12 Dec</span> <span class="tag sage">Filter</span></div>
+      </article>
+      <article class="card">
+        <div class="eyebrow">Brew card</div>
+        <h3 style="font-size:var(--font-size-step-2)">Slow pour-over</h3>
+        <dl>
+          <dt>Coffee</dt><dd>18 g, medium-fine</dd>
+          <dt>Water</dt><dd>300 g at 94 °C</dd>
+          <dt>Bloom</dt><dd>50 g, 0:45</dd>
+          <dt>Total</dt><dd>3:30</dd>
+        </dl>
+        <p style="margin:0;color:var(--color-stone-700)">Pour in slow circles. Let it drain fully before you taste.</p>
+        <button class="btn">Subscribe to the weekly roast</button>
+      </article>
+      <article class="social">
+        <div class="eyebrow">6:40 am</div>
+        <p class="display">Kettle on. This week's Huila is the one for slow mornings.</p>
+        <div><span class="tag dawn">New roast</span></div>
+      </article>
+    </div>
+  </section>
+</div>
+<script>
+  const css = getComputedStyle(document.documentElement);
+  const steps = ['50','100','200','300','400','500','600','700','800','900','950'];
+  const ramps = document.getElementById('ramps');
+  for (const name of ['espresso','dawn','sage','stone']) {
+    const row = document.createElement('div');
+    row.className = 'ramp';
+    const label = document.createElement('div');
+    label.className = 'name';
+    label.textContent = name;
+    row.append(label);
+    for (const s of steps) {
+      const hex = css.getPropertyValue(`--color-${name}-${s}`).trim();
+      const chip = document.createElement('div');
+      chip.className = 'chip';
+      chip.style.background = hex;
+      chip.style.color = Number(s) >= 500 ? 'var(--color-stone-50)' : 'var(--color-stone-900)';
+      chip.textContent = s;
+      chip.title = hex;
+      row.append(chip);
+    }
+    ramps.append(row);
+  }
+  const types = document.getElementById('types');
+  for (const step of ['step-5','step-4','step-3','step-2','step-1','step-0','step-minus-1','step-minus-2']) {
+    const row = document.createElement('div');
+    const code = document.createElement('code');
+    code.textContent = step;
+    const sample = document.createElement('div');
+    sample.style.fontSize = `var(--font-size-${step})`;
+    const big = step === 'step-0' || step.startsWith('step-minus');
+    sample.style.fontFamily = big ? 'var(--font-family-body)' : 'var(--font-family-display)';
+    if (!big) sample.style.fontVariationSettings = '"SOFT" 100';
+    sample.textContent = big ? 'Notes of red apple, panela and cocoa. 18 g · 300 g · 3:30' : 'First light, slow brew';
+    row.append(code, sample);
+    types.append(row);
+  }
+</script>
+</body>
+</html>
