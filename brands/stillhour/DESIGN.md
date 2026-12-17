@@ -68,6 +68,10 @@ The written source of truth for Stillhour. Tokens in `tokens/` hold the values; 
   - 2026-12-17: hourglass refinements 1 to 4 and small version drawn as SVG by Claude.
   - Still needed: a designer to refine the chosen concept (custom-drawn wordmark, optical corrections, minimum-size version). Record who did what here.
 
+## 7b. Deliverables
+- **Brand book:** `brand-book.html`, exported to `stillhour-brand-book.pdf` (9 pages).
+- **Figma library:** [Stillhour Coffee: Brand Library](https://www.figma.com/design/LRqHLPZkPwa0PDUwxtTj2m). Primitives, Color (semantic aliases) and Spacing variables with CSS code syntax; Display, Body and Label text styles; a Logo component set (Symbol, Symbol small, Horizontal, Stacked × Light, Reversed) bound to the colour variables.
+
 ## 8. Imagery and illustration
 - **Photography:** low, warm side light; steam, hands, kitchen counters, early-morning windows. Muted, not glossy.
 - **Illustration:** fine single-weight line drawings of brewing tools and origin landscapes in `espresso.900` on stone.

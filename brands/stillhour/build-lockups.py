@@ -10,7 +10,7 @@ import os
 root=os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 FONTS=sys.argv[1] if len(sys.argv)>1 else 'fonts'
 out=f'{root}/brands/stillhour/assets/logo/final'
-E,D,L='#302721','#edaa72','#f7f5f2'
+E,D,L='#372418','#edaa72','#f9f4ef'
 def ol(font,text,size,tr=0):
     return json.loads(subprocess.check_output(['python3','-I',f'{root}/scripts/outline_text.py',font,text,str(size),str(tr)]))
 W=ol(f'{FONTS}/fraunces.woff2','Stillhour',100,-0.005)

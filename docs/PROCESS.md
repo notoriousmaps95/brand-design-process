@@ -41,6 +41,8 @@ npx svgo concept.svg -o assets/logo/concept.min.svg
 Raw AI output is a concept, never the final mark. A designer redraws or refines it, and the change is recorded in `DESIGN.md` section 7.
 
 ## Rules
+- Logo SVGs must use the current token hex values. Re-run palette before drawing marks, and re-check marks after any palette change.
+- Figma library: create Primitives, semantic Color and Spacing variable collections (with WEB code syntax) and text styles from the tokens, then import the final logo SVGs as one Logo component set with colours bound to variables.
 - Tokens follow the W3C Design Tokens Format 2025.10. Colours are stored in OKLCH with a hex fallback.
 - Every font, image model and asset source gets its licence recorded.
 - Don't ship raw outputs of models trained on non-commercial data (for example OmniSVG) to clients.
