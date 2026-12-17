@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Stillhour Coffee: pour-over hourglass refinements</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,100&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="build/tokens.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-stone-50);color:var(--color-stone-900);font-family:var(--font-family-body);font-size:14px;line-height:1.5}
+.wrap{max-width:1240px;margin:0 auto;padding:48px 24px}
+h1,h2,h3{font-family:var(--font-family-display);font-variation-settings:"SOFT" 100;font-weight:400;margin:0}
+h1{font-size:40px;line-height:1.1;margin-bottom:8px}
+h2{font-size:24px;margin:44px 0 16px}
+.lede{color:var(--color-stone-700);max-width:72ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--color-stone-200);border-radius:10px;overflow:hidden}
+.card.pick{outline:2px solid var(--color-dawn-400)}
+.big{background:var(--color-espresso-50);height:200px;display:flex;align-items:center;justify-content:center}
+.strip{display:grid;grid-template-columns:1fr 1fr;height:84px}
+.dark{background:var(--color-espresso-900);display:flex;align-items:center;justify-content:center}
+.tiny{background:var(--color-stone-100);display:flex;align-items:center;justify-content:center;gap:10px}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px}
+.body h3{font-size:19px}.body p{margin:0;color:var(--color-stone-700);font-size:13px}
+.body b{color:var(--color-stone-900);font-weight:600}
+.lockups{display:grid;grid-template-columns:1.4fr 1fr 0.6fr;gap:16px}
+.panel{border-radius:10px;display:flex;align-items:center;justify-content:center;gap:16px;padding:32px;min-height:220px}
+.panel.light{background:var(--color-espresso-50)}.panel.darkp{background:var(--color-espresso-900);color:var(--color-stone-50)}
+.word{font:400 44px/1 var(--font-family-display);font-variation-settings:"SOFT" 100}
+.word small{display:block;font:500 11px/1 var(--font-family-body);letter-spacing:.26em;text-transform:uppercase;margin-top:8px}
+.stack{flex-direction:column;text-align:center;gap:10px}.stack .word{font-size:34px}
+.apps{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.bag{background:var(--color-espresso-900);color:var(--color-stone-50);border-radius:10px;padding:28px;min-height:300px;display:flex;flex-direction:column;gap:10px}
+.bag .word{font-size:26px}.bag h3{font-size:24px;margin-top:auto}.bag p{margin:0;color:var(--color-espresso-200)}
+.lid{display:flex;align-items:center;justify-content:center;background:var(--color-stone-100);border-radius:10px}
+.lid div{width:220px;height:220px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 14px var(--color-stone-200);display:flex;align-items:center;justify-content:center}
+.clear{background:var(--color-espresso-50);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;padding:24px}
+.clear .box{position:relative;padding:22px;outline:1px dashed var(--color-dawn-500)}
+.clear small{color:var(--color-stone-600);text-align:center;font-size:12px}
+</style></head><body><div class="wrap">
+<h1>Pour-over hourglass: refinements</h1>
+<p class="lede">The idea stays the same: a pour-over can't be rushed, so brewing measures out the still hour. Each refinement pushes that thought a different way. The outlined card is my recommendation.</p>
+<h2>Four refinements</h2>
+<div class="grid" id="grid"></div>
+<h2>Recommended: lockups</h2>
+<div class="lockups" id="lockups"></div>
+<h2>In use</h2>
+<div class="apps" id="apps"></div>
+</div>
+<script>
+const PRIMARY='i4-drip-to-dawn';
+const R=[
+ ['i1-classic','1. Classic','The concept as chosen, cleaned up: rounded joins, a centred waist, and the brewed coffee filling the lower glass as warm light.','The hourglass reads first, then the coffee.','Outline bottom thins out at small sizes.'],
+ ['i2-solid','2. Solid','Both halves solid: espresso waiting above, dawn below. The drop is the only detail.','Boldest and simplest. Prints well on kraft bags and stamps.','Loses some of the "filling slowly" story.'],
+ ['i3-hour-seal','3. Hour seal','The solid hourglass inside a clock ring with one mark at twelve, borrowing from concept D.','Makes "hour" explicit, and works as a round seal on lids.','The most detailed, so the hourglass is small inside the ring.'],
+ ['i4-drip-to-dawn','4. Drip to dawn','The cone drips two slowing drops, and what collects below is a rising sun on the horizon. The hourglass becomes a sunrise.','Joins both brand ideas, the slow ritual and first light, in one mark. Distinctive in the category.','Needs the small-size version below 24 px.'],
+];
+const g=document.getElementById('grid');
+for(const [f,t,form,good,risk] of R){
+ g.insertAdjacentHTML('beforeend',`<article class="card${f===PRIMARY?' pick':''}"><div class="big"><img src="assets/logo/hourglass/${f}.svg" width="130" height="130" alt=""></div>
+ <div class="strip"><div class="dark"><img src="assets/logo/hourglass/${f}-reversed.svg" width="56" height="56" alt=""></div>
+ <div class="tiny"><img src="assets/logo/hourglass/${f}.svg" width="24" height="24" alt=""><img src="assets/logo/hourglass/i-small.svg" width="16" height="16" alt="" title="small-size version"></div></div>
+ <div class="body"><h3>${t}</h3><p>${form}</p><p><b>Good at:</b> ${good}</p><p><b>Risk:</b> ${risk}</p></div></article>`);
+}
+const P=`assets/logo/hourglass/${PRIMARY}`;
+document.getElementById('lockups').innerHTML=`
+ <div class="panel light"><img src="${P}.svg" width="96" height="96" alt=""><div class="word">Stillhour<small>Coffee</small></div></div>
+ <div class="panel darkp stack"><img src="${P}-reversed.svg" width="84" height="84" alt=""><div class="word">Stillhour<small>Coffee</small></div></div>
+ <div class="clear"><div class="box"><img src="${P}.svg" width="72" height="72" alt=""></div><small>Clear space: half the symbol's height on every side.<br>Minimum: 24 px, then use the small version.</small></div>`;
+document.getElementById('apps').innerHTML=`
+ <div class="bag"><div style="display:flex;align-items:center;gap:10px"><img src="${P}-reversed.svg" width="40" height="40" alt=""><div class="word">Stillhour<small>Coffee</small></div></div><h3>Huila, Colombia</h3><p>Notes of red apple, panela and cocoa.</p></div>
+ <div class="lid"><div><img src="${P}.svg" width="110" height="110" alt=""></div></div>
+ <div class="panel darkp stack" style="min-height:300px"><img src="assets/logo/hourglass/i-small-reversed.svg" width="64" height="64" alt=""><small style="color:var(--color-espresso-200);font-size:12px">App icon and favicon use the small version</small></div>`;
+</script></body></html>

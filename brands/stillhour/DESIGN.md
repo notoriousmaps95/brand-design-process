@@ -57,9 +57,14 @@ The written source of truth for Stillhour. Tokens in `tokens/` hold the values; 
 ## 7. Logo and marks
 - **Concept:** a half-risen sun over a horizon line that doubles as the surface of a cup. Wordmark set in Fraunces, symbol usable alone on cup lids and stamps.
 - **Brand ideas the marks come from:** stillness, the hour, first light, the slow ritual of brewing.
-- **Status:** nine concepts in `assets/logo/` (light and reversed), with the thought behind each in `logo-concepts.html`. Shortlist: D. One mark (a clock with only the one hour that matters), I. Pour-over hourglass (brewing measures out the still hour), C. Sun on the i (light lands on the name itself). Waiting for a direction.
+- **Chosen direction (trisdel, 17 Dec 2026):** I. Pour-over hourglass. A pour-over can't be rushed, so brewing measures out the still hour.
+- **Refinements:** four in `assets/logo/hourglass/`, compared in `logo-hourglass.html`: classic, solid, hour seal, drip to dawn. Recommended: **drip to dawn**, where the drops collect into a sunrise on the horizon, joining the slow ritual and first light.
+- **Small-size version:** `i-small.svg` (solid, no drops) for 24 px and below, favicon and app icon.
+- **Lockups:** horizontal (symbol left of wordmark), stacked (symbol above). Clear space: half the symbol's height on every side.
+- **Earlier exploration:** nine concepts in `logo-concepts.html`.
 - **Authorship record:**
   - 2026-12-17: concepts A to I drawn directly as SVG code by Claude (no image model, no VTracer), optimised with SVGO. Wordmark is Fraunces (OFL-1.1), unmodified.
+  - 2026-12-17: hourglass refinements 1 to 4 and small version drawn as SVG by Claude.
   - Still needed: a designer to refine the chosen concept (custom-drawn wordmark, optical corrections, minimum-size version). Record who did what here.
 
 ## 8. Imagery and illustration
@@ -79,5 +84,6 @@ Coffee bag label, brew card, takeaway cup, social post, website hero. See `previ
 |---|---|---|---|
 | 2026-12-17 | Proposed name Halflight and the calm specialty direction | Clearest test of the full process | Claude |
 | 2026-12-17 | Dropped Halflight | An existing brand already uses the name (spotted by trisdel) | trisdel |
+| 2026-12-17 | Chose the pour-over hourglass logo direction | Strongest story; ties brewing to the hour | trisdel |
 | 2026-12-17 | Chose Stillhour Coffee | Carries the positioning; no coffee brand found in a web search. Trademark search still needed | trisdel |
 | 2026-12-17 | Palette generator now peaks chroma at each seed's lightness | Dawn apricot came out muddy with a fixed midpoint | Claude |
