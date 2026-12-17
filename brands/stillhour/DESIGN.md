@@ -4,6 +4,16 @@ The written source of truth for Stillhour. Tokens in `tokens/` hold the values; 
 
 > Status: first draft for the internal test case. Name chosen by trisdel on 17 Dec 2026; trademark search not yet done.
 
+## 0. Gates
+Internal test case, so trisdel stands in for the client.
+
+| Gate | After step | Status | Date | Signed off by | Notes |
+|---|---|---|---|---|---|
+| G1 Strategy and name | 2 | approved | 2026-12-17 | trisdel | Chose the name Stillhour; strategy accepted by going ahead, not signed off as a document. Trademark search still needed |
+| G2 Logo direction | 5 | approved | 2026-12-17 | trisdel | I. Pour-over hourglass |
+| G3 Logo refinement | 5 | approved | 2026-12-17 | trisdel | 1. Classic |
+| G4 Final handover | 8 | pending | | | Brand book and Figma library sent for review in PR 1 |
+
 ## 1. Brief
 - **Client and offer:** a small specialty roaster with one café and an online bean subscription. Single-origin filter and espresso, roasted weekly.
 - **Audience:** people aged 25 to 45 who make coffee at home with care (pour-over, AeroPress, home espresso) and treat the café as a calm start to the day. They read tasting notes, but don't want to be lectured.
