@@ -9,7 +9,9 @@
     "palette": "node scripts/palette.mjs",
     "type-scale": "node scripts/type-scale.mjs",
     "build": "node scripts/build-tokens.mjs",
-    "check": "node scripts/check-contrast.mjs"
+    "check": "node scripts/check-contrast.mjs",
+    "status": "node scripts/status.mjs",
+    "pdf": "node scripts/export-pdf.mjs"
   },
   "dependencies": {
     "colorjs.io": "^0.7.1",

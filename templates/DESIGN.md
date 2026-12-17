@@ -2,6 +2,16 @@
 
 The single written source of truth for this brand. Tokens in `tokens/` hold the values; this file holds the reasons. Keep both in step.
 
+## 0. Gates
+The client signs off at each gate before work moves on. Status is one of: pending, approved, changes requested. Only set "approved" when the client (or the person relaying for them) has said so in their own words, and record who.
+
+| Gate | After step | Status | Date | Signed off by | Notes |
+|---|---|---|---|---|---|
+| G1 Strategy and name | 2 | pending | | | |
+| G2 Logo direction | 5 | pending | | | |
+| G3 Logo refinement | 5 | pending | | | |
+| G4 Final handover | 8 | pending | | | |
+
 ## 1. Brief
 - **Client and offer:**
 - **Audience:** who they are, what they care about, where they meet the brand
