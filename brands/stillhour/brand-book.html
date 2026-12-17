@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillhour Coffee: brand book v1.0</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,100&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="build/tokens.css">
+<style>
+  @page { size: 297mm 210mm; margin: 0; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; background: var(--color-stone-200); color: var(--color-stone-900); font-family: var(--font-family-body); font-size: 15px; line-height: 1.55; }
+  .page { width: 297mm; height: 210mm; margin: 0 auto 24px; background: var(--color-stone-50); padding: 18mm 20mm; position: relative; overflow: hidden; display: flex; flex-direction: column; page-break-after: always; break-after: page; }
+  @media print { body { background: none; } .page { margin: 0; } }
+  .page.dark { background: var(--color-espresso-900); color: var(--color-stone-50); }
+  .folio { position: absolute; left: 20mm; right: 20mm; bottom: 10mm; display: flex; justify-content: space-between; font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--color-stone-600); }
+  .dark .folio { color: var(--color-espresso-300); }
+  h1, h2, h3, .display { font-family: var(--font-family-display); font-variation-settings: "SOFT" 100; font-weight: 400; margin: 0; line-height: 1.1; }
+  h1 { font-size: 64px; }
+  h2 { font-size: 40px; margin-bottom: 10mm; }
+  h3 { font-size: 20px; margin-bottom: 6px; }
+  .eyebrow { font-size: 11px; letter-spacing: .2em; text-transform: uppercase; font-weight: 600; color: var(--color-stone-600); margin-bottom: 4mm; }
+  .dark .eyebrow { color: var(--color-dawn-300); }
+  p { margin: 0 0 10px; max-width: 62ch; }
+  .muted { color: var(--color-stone-700); }
+  .dark .muted { color: var(--color-espresso-200); }
+  .cols { display: grid; gap: 10mm; flex: 1; align-content: start; align-items: start; }
+  .cols.fill { align-items: stretch; }
+  .bag .muted { color: var(--color-espresso-200); }
+  .c2 { grid-template-columns: 1fr 1fr; } .c3 { grid-template-columns: repeat(3, 1fr); } .c4 { grid-template-columns: repeat(4, 1fr); }
+  .box { background: var(--color-espresso-50); border-radius: 8px; padding: 8mm; }
+  .center { display: flex; align-items: center; justify-content: center; }
+  table { border-collapse: collapse; width: 100%; font-size: 13px; }
+  td, th { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--color-stone-200); vertical-align: top; }
+  th { font-weight: 600; }
+  .swatch { border-radius: 8px; padding: 6mm; display: flex; flex-direction: column; justify-content: space-between; min-height: 52mm; font-size: 12px; }
+  .swatch b { font-family: var(--font-family-display); font-weight: 400; font-size: 22px; display: block; }
+  .ratio { display: flex; height: 10mm; border-radius: 6px; overflow: hidden; margin-top: 8mm; }
+  .misuse { background: var(--color-espresso-50); border-radius: 8px; height: 40mm; display: flex; align-items: center; justify-content: center; position: relative; }
+  .misuse::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top right, transparent calc(50% - 1px), #c0392b 50%, transparent calc(50% + 1px)); opacity: .6; }
+  .cap { font-size: 12px; color: var(--color-stone-700); margin-top: 6px; }
+  .bag { background: var(--color-espresso-900); color: var(--color-stone-50); border-radius: 10px; padding: 9mm 8mm; display: flex; flex-direction: column; gap: 8px; height: 100%; }
+  .bag h3 { font-size: 28px; margin-top: auto; }
+  .tag { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 11px; font-weight: 600; }
+  .tag.dawn { background: var(--color-dawn-300); color: var(--color-espresso-900); }
+  .tag.sage { background: var(--color-sage-200); color: var(--color-espresso-900); }
+  .lid { width: 62mm; height: 62mm; border-radius: 50%; background: #fff; box-shadow: inset 0 0 0 5mm var(--color-stone-200); display: flex; align-items: center; justify-content: center; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin: 0; font-variant-numeric: tabular-nums; }
+  dt { color: var(--color-stone-600); } dd { margin: 0; font-weight: 500; }
+</style>
+</head>
+<body>
+
+<!-- 1 Cover -->
+<section class="page dark">
+  <img src="assets/logo/final/lockup-stacked-reversed.svg" alt="Stillhour Coffee" style="height:62mm;margin:auto">
+  <p class="display" style="font-size:26px;text-align:center;margin:0 auto 14mm;max-width:none">Coffee for the quiet first hour.</p>
+  <div class="folio"><span>Brand book v1.0</span><span>December 2026</span></div>
+</section>
+
+<!-- 2 Story -->
+<section class="page">
+  <div class="eyebrow">01 · Who we are</div>
+  <h2>The quiet first hour</h2>
+  <div class="cols c2">
+    <div>
+      <p style="font-size:19px">Stillhour is a small specialty roaster with one café and a weekly bean subscription. We roast for the slow part of the morning, and tell you exactly how to make the most of it.</p>
+      <p class="muted">Our customers make coffee at home with care. They read the tasting notes, but they don't want a lecture. The café and every bag should feel like that first unhurried hour.</p>
+    </div>
+    <table>
+      <tr><th>Positioning</th><td>Specialty coffee for the quiet first hour.</td></tr>
+      <tr><th>Promise</th><td>Every bag is roasted to taste its best in the slow part of your morning.</td></tr>
+      <tr><th>Proof</th><td>Roast date on every bag, a brew card per origin, small weekly batches, named producers.</td></tr>
+      <tr><th>Brand ideas</th><td>Stillness · the hour · first light · the slow ritual</td></tr>
+    </table>
+  </div>
+  <div class="folio"><span>Stillhour Coffee</span><span>02</span></div>
+</section>
+
+<!-- 3 Logo idea -->
+<section class="page">
+  <div class="eyebrow">02 · Logo</div>
+  <h2>A pour-over can't be rushed</h2>
+  <div class="cols c2 fill">
+    <div class="box center"><img src="assets/logo/final/symbol.svg" alt="" style="height:100mm"></div>
+    <div style="align-self:center">
+      <p style="font-size:19px">The symbol is a pour-over shaped like an hourglass. Coffee waits in the cone, falls one drop at a time, and collects below as warm first light.</p>
+      <p class="muted">Brewing measures out the still hour. You can't hurry an hourglass, and you can't hurry good coffee. The mark keeps both ideas in one simple shape.</p>
+      <table style="margin-top:6mm">
+        <tr><th>Cone</th><td>The coffee, and the time still to come</td></tr>
+        <tr><th>Drop</th><td>The pace: slow, one at a time</td></tr>
+        <tr><th>Lower glass</th><td>The cup filling with dawn light</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="folio"><span>Stillhour Coffee</span><span>03</span></div>
+</section>
+
+<!-- 4 Lockups -->
+<section class="page">
+  <div class="eyebrow">02 · Logo</div>
+  <h2>Lockups and versions</h2>
+  <div class="cols c2" style="grid-template-rows:1fr 1fr">
+    <div><div class="box center" style="height:52mm"><img src="assets/logo/final/lockup-horizontal.svg" alt="" style="height:24mm"></div><div class="cap">Horizontal: the default for signage, web headers and labels.</div></div>
+    <div><div class="box center" style="height:52mm;background:var(--color-espresso-900)"><img src="assets/logo/final/lockup-horizontal-reversed.svg" alt="" style="height:24mm"></div><div class="cap">Reversed on espresso 900. Never place it on dawn or sage.</div></div>
+    <div><div class="box center" style="height:52mm"><img src="assets/logo/final/lockup-stacked.svg" alt="" style="height:38mm"></div><div class="cap">Stacked: square spaces such as bag fronts and social avatars.</div></div>
+    <div class="cols c2" style="gap:6mm">
+      <div><div class="box center" style="height:52mm"><img src="assets/logo/final/symbol.svg" alt="" style="height:34mm"></div><div class="cap">Symbol alone: cup lids, stamps, merchandise.</div></div>
+      <div><div class="box center" style="height:52mm;gap:6mm"><img src="assets/logo/final/symbol-small.svg" alt="" style="height:24px"><img src="assets/logo/final/symbol-small.svg" alt="" style="height:16px"></div><div class="cap">Small version: 24 px and below, favicon, app icon.</div></div>
+    </div>
+  </div>
+  <div class="folio"><span>Stillhour Coffee</span><span>04</span></div>
+</section>
+
+<!-- 5 Logo rules -->
+<section class="page">
+  <div class="eyebrow">02 · Logo</div>
+  <h2>Space, size and misuse</h2>
+  <div class="cols c2" style="flex:none;margin-bottom:10mm">
+    <div class="box center" style="height:58mm"><div style="outline:1px dashed var(--color-dawn-500);padding:12mm"><img src="assets/logo/final/lockup-horizontal.svg" alt="" style="height:20mm;display:block"></div></div>
+    <div style="align-self:center">
+      <h3>Clear space</h3><p class="muted">Keep half the symbol's height clear on every side. Nothing else enters that space.</p>
+      <h3>Minimum size</h3><p class="muted">Horizontal lockup: 30 mm or 120 px wide. Symbol: 24 px, then switch to the small version.</p>
+    </div>
+  </div>
+  <div class="cols c4" style="flex:none">
+    <div><div class="misuse"><img src="assets/logo/final/lockup-horizontal.svg" alt="" style="height:12mm;transform:scaleX(1.4)"></div><div class="cap">Don't stretch or squash.</div></div>
+    <div><div class="misuse"><img src="assets/logo/final/lockup-horizontal.svg" alt="" style="height:12mm;filter:hue-rotate(180deg) saturate(3)"></div><div class="cap">Don't recolour.</div></div>
+    <div><div class="misuse" style="background:var(--color-dawn-300)"><img src="assets/logo/final/lockup-horizontal-reversed.svg" alt="" style="height:12mm"></div><div class="cap">Don't use on dawn or busy photos.</div></div>
+    <div><div class="misuse"><img src="assets/logo/final/lockup-horizontal.svg" alt="" style="height:12mm;transform:rotate(-12deg)"></div><div class="cap">Don't rotate or add effects.</div></div>
+  </div>
+  <div class="folio"><span>Stillhour Coffee</span><span>05</span></div>
+</section>
+
+<!-- 6 Colour -->
+<section class="page">
+  <div class="eyebrow">03 · Colour</div>
+  <h2>Light before ink</h2>
+  <div class="cols c4" style="flex:none">
+    <div class="swatch" style="background:var(--color-stone-50);box-shadow:inset 0 0 0 1px var(--color-stone-200)"><b>Stone</b><span>stone.50 #f9f4ef<br>Backgrounds, paper</span></div>
+    <div class="swatch" style="background:var(--color-espresso-900);color:var(--color-stone-50)"><b>Espresso</b><span>espresso.900 #372418<br>Text, actions, dark panels</span></div>
+    <div class="swatch" style="background:var(--color-dawn-300)"><b>Dawn</b><span>dawn.300 #edaa72<br>The one glow per surface</span></div>
+    <div class="swatch" style="background:var(--color-sage-200)"><b>Sage</b><span>sage.200 #ced8c5<br>Origin and tasting tags</span></div>
+  </div>
+  <div class="ratio"><div style="flex:70;background:var(--color-stone-100)"></div><div style="flex:20;background:var(--color-espresso-900)"></div><div style="flex:7;background:var(--color-sage-300)"></div><div style="flex:3;background:var(--color-dawn-300)"></div></div>
+  <div class="cap">Roughly 70 % stone, 20 % espresso, 7 % sage, 3 % dawn. Full 11-step ramps live in the design tokens.</div>
+  <p class="muted" style="margin-top:8mm">Every text and background pair we use passes WCAG AA. Body text is stone 900 on stone 50 (13.4:1). The lightest text allowed is stone 600 on stone 50 (5.1:1).</p>
+  <div class="folio"><span>Stillhour Coffee</span><span>06</span></div>
+</section>
+
+<!-- 7 Type -->
+<section class="page">
+  <div class="eyebrow">04 · Typography</div>
+  <h2>Soft serif, clear sans</h2>
+  <div class="cols c2">
+    <div>
+      <div class="display" style="font-size:88px;line-height:1">Aa</div>
+      <h3 style="margin-top:4mm">Fraunces</h3>
+      <p class="muted">Headlines and origins. Soft axis at 100, optical size on. Sentence case, never all caps. Open font licence (OFL).</p>
+      <div class="display" style="font-size:34px;margin-top:6mm">First light, slow brew.</div>
+    </div>
+    <div>
+      <div style="font-size:88px;line-height:1;font-weight:500">Aa</div>
+      <h3 style="margin-top:4mm">Inter</h3>
+      <p class="muted">Body, labels and numbers. Tabular numerals for recipes. Letter-spaced capitals only for tiny labels. Open font licence (OFL).</p>
+      <p style="margin-top:6mm">Notes of red apple, panela and cocoa. 18 g · 300 g · 94 °C · 3:30</p>
+      <p class="eyebrow" style="margin-top:4mm">Roasted 12 Dec · Huila, Colombia</p>
+    </div>
+  </div>
+  <div class="folio"><span>Stillhour Coffee</span><span>07</span></div>
+</section>
+
+<!-- 8 Voice -->
+<section class="page">
+  <div class="eyebrow">05 · Voice</div>
+  <h2>Calm, precise, warm, curious</h2>
+  <div class="cols c2">
+    <table>
+      <tr><th>We are</th><th>We are not</th></tr>
+      <tr><td>Calm, unhurried</td><td>Sleepy or vague</td></tr>
+      <tr><td>Precise, real numbers</td><td>Full of jargon</td></tr>
+      <tr><td>Warm, welcoming</td><td>Cutesy</td></tr>
+      <tr><td>Curious about origin</td><td>Showing off</td></tr>
+    </table>
+    <div>
+      <p class="muted">Short sentences. Sensory first, then the useful detail. Numbers as numerals. No exclamation marks. We never say "artisanal", "fuel" or "hustle".</p>
+      <div class="box" style="margin-top:4mm">
+        <p class="display" style="font-size:22px;margin-bottom:6mm">"Kettle on. This week's Huila is the one for slow mornings."</p>
+        <p class="display" style="font-size:22px;margin:0">"Your bag is running a day late. We've added a brew card from our next roast to make up for it."</p>
+      </div>
+    </div>
+  </div>
+  <div class="folio"><span>Stillhour Coffee</span><span>08</span></div>
+</section>
+
+<!-- 9 Applications -->
+<section class="page">
+  <div class="eyebrow">06 · In use</div>
+  <h2>Bag, brew card, cup</h2>
+  <div class="cols c3 fill" style="max-height:120mm">
+    <div class="bag">
+      <img src="assets/logo/final/lockup-horizontal-reversed.svg" alt="" style="height:11mm;align-self:flex-start">
+      <h3>Huila, Colombia</h3>
+      <p class="muted" style="margin:0">Notes of red apple, panela and cocoa.</p>
+      <div><span class="tag dawn">Roasted 12 Dec</span> <span class="tag sage">Filter</span></div>
+    </div>
+    <div class="box" style="display:flex;flex-direction:column;gap:8px">
+      <div class="eyebrow" style="margin:0">Brew card</div>
+      <h3 style="font-size:26px">Slow pour-over</h3>
+      <dl><dt>Coffee</dt><dd>18 g, medium-fine</dd><dt>Water</dt><dd>300 g at 94 °C</dd><dt>Bloom</dt><dd>50 g, 0:45</dd><dt>Total</dt><dd>3:30</dd></dl>
+      <p class="muted" style="margin-top:auto">Pour in slow circles. Let it drain fully before you taste.</p>
+      <img src="assets/logo/final/symbol.svg" alt="" style="height:12mm;align-self:flex-end">
+    </div>
+    <div class="box center" style="background:var(--color-stone-100)"><div class="lid"><img src="assets/logo/final/symbol.svg" alt="" style="height:30mm"></div></div>
+  </div>
+  <div class="folio"><span>Stillhour Coffee</span><span>09</span></div>
+</section>
+
+</body>
+</html>

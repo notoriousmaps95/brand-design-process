@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Stillhour Coffee: logo concepts</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,100&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="build/tokens.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:var(--color-stone-50);color:var(--color-stone-900);font-family:var(--font-family-body);font-size:14px;line-height:1.5}
+.wrap{max-width:1240px;margin:0 auto;padding:48px 24px}
+h1,h2,h3{font-family:var(--font-family-display);font-variation-settings:"SOFT" 100;font-weight:400;margin:0}
+h1{font-size:40px;line-height:1.1;margin-bottom:8px}
+h2{font-size:24px;margin:40px 0 16px}
+.lede{color:var(--color-stone-700);max-width:70ch;margin:0}
+.ideas{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.idea{background:var(--color-espresso-50);border-radius:8px;padding:16px}
+.idea b{font-family:var(--font-family-display);font-weight:400;font-size:18px;display:block;margin-bottom:4px}
+.idea span{color:var(--color-stone-700)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border:1px solid var(--color-stone-200);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.stage{display:grid;grid-template-columns:1fr 92px;height:170px}
+.light{background:var(--color-espresso-50);display:flex;align-items:center;justify-content:center;gap:12px}
+.side{display:grid;grid-template-rows:1fr 1fr}
+.dark{background:var(--color-espresso-900);display:flex;align-items:center;justify-content:center}
+.tiny{background:var(--color-stone-100);display:flex;align-items:center;justify-content:center;gap:10px}
+.word{font:400 26px/1 var(--font-family-display);font-variation-settings:"SOFT" 100}
+.word small{display:block;font:500 8px/1 var(--font-family-body);letter-spacing:.24em;text-transform:uppercase;margin-top:5px}
+.i{position:relative;display:inline-block}
+.i .sun{position:absolute;left:50%;top:.06em;width:.3em;height:.15em;transform:translateX(-50%);background:var(--color-dawn-300);border-radius:.3em .3em 0 0}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px}
+.body h3{font-size:20px}
+.tag{font:600 10px/1 var(--font-family-body);letter-spacing:.12em;text-transform:uppercase;color:var(--color-stone-600)}
+.body p{margin:0;color:var(--color-stone-800)}
+.body .meta{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;color:var(--color-stone-700);font-size:13px}
+.body .meta dt{font-weight:600;color:var(--color-stone-900)}
+.body .meta dd{margin:0}
+.pick{outline:2px solid var(--color-dawn-400)}
+</style></head><body><div class="wrap">
+<h1>Stillhour Coffee: logo concepts</h1>
+<p class="lede">Every mark starts from one of four ideas in the brand strategy, not from a picture of coffee. Each concept below names its idea, the thought that turns the idea into a shape, and what it is good and weak at. Outlined cards are my shortlist.</p>
+<h2>Where the marks come from</h2>
+<div class="ideas">
+ <div class="idea"><b>Stillness</b><span>The brand's promise is calm. Still water, a single line, nothing moving fast.</span></div>
+ <div class="idea"><b>The hour</b><span>The name is about time. One protected hour at the start of the day.</span></div>
+ <div class="idea"><b>First light</b><span>The moment of the brand: low sun, a kitchen window, warm light on the counter.</span></div>
+ <div class="idea"><b>The slow ritual</b><span>Pour-over brewing is a pause: the bloom, the slow drip, the wait.</span></div>
+</div>
+<h2>Nine concepts</h2>
+<div class="grid" id="grid"></div>
+</div>
+<script>
+const C=[
+ ['d-one-mark-clock','D. One mark','The hour',true,
+  'A clock face with only one mark, at twelve. The lower half is filled like a cup of coffee, and the sun rises from its surface.',
+  'Most clocks have twelve marks telling you to hurry. This one has a single mark: the one hour that matters.',
+  'Says both "hour" and "coffee" in one shape. Strong as an icon.','The filled half can read as a sunset if the colours are wrong.'],
+ ['i-pour-hourglass','I. Pour-over hourglass','The slow ritual',true,
+  'A pour-over cone above, a single drop in the middle, and the brewed coffee collecting below as first light.',
+  'A pour-over is an hourglass: you can\'t rush the drip. Brewing literally measures out the still hour.',
+  'Has the most story, which helps on the bag, menu and website.','Busy below 24 px. Needs a simplified small version.'],
+ ['c-sun-tittle','C. Sun on the i','First light',true,
+  'The dot of the i becomes a half sun on the horizon. The sun alone works as the favicon and app icon.',
+  'The smallest detail carries the meaning, which matches the brand\'s precision. Light lands on the name itself.',
+  'Most ownable and the quietest. No separate symbol needed.','Relies on a custom wordmark, so a designer must draw the letters.'],
+ ['e-bloom','E. The bloom','The slow ritual',false,
+  'A pour-over seen from directly above during the 45-second bloom: rings of wet grounds around a bright centre.',
+  'From above, the bloom looks like a sunrise inside the cup. The pause in brewing becomes the mark.',
+  'Simple and round, so it works for stamps, lids and stickers.','Can read as a target or a generic sun.'],
+ ['g-window','G. Kitchen window','First light',false,
+  'A four-pane window with a low sun sitting on the sill.',
+  'Stillhour happens at home, not in a busy café. The window is where the quiet first hour actually takes place.',
+  'Warm and domestic, which suits the subscription.','Window icons are common in property and home brands.'],
+ ['f-one-line','F. One unbroken line','Stillness',false,
+  'One line draws the horizon, rises as steam from the cup, and the sun sits on the same horizon.',
+  'One unbroken line stands for one uninterrupted hour.',
+  'Elegant on packaging and in motion, where the line can be drawn live.','Line marks are hard to own and weak at small sizes.'],
+ ['h-bean-horizon','H. Bean horizon','First light',false,
+  'A coffee bean on its side, with its crease as the horizon. The top half is lit and the bottom half is roasted.',
+  'The seed of the coffee and the start of the day in one shape: origin meets the moment.',
+  'Instantly coffee. A bold shape that holds at 16 px.','Beans are the most-used coffee symbol, so it\'s the least distinctive here.'],
+ ['b-still-ripples','B. Still ripples','Stillness',false,
+  'A sun over still water inside a round seal. The ripples get shorter as they fade.',
+  'Still water only reflects when nothing disturbs it, which is the calm the brand protects.',
+  'Natural roast-seal and cup-lid stamp. Good secondary mark.','Sunset-over-sea seals are common.'],
+ ['a-horizon-cup','A. Horizon cup','First light',false,
+  'A half sun rising over the rim of a cup.',
+  'The literal version: coffee plus first light.',
+  'Readable by anyone, instantly.','Too generic to own. Kept only as a baseline to compare against.'],
+];
+const g=document.getElementById('grid');
+const word=(c)=>c==='c-sun-tittle'?'St<span class="i">ı<span class="sun"></span></span>llhour':'Stillhour';
+for(const [f,t,idea,pick,form,thought,good,risk] of C){
+ const sym=f==='c-sun-tittle'?'':`<img src="assets/logo/${f}.svg" width="84" height="84" alt="">`;
+ g.insertAdjacentHTML('beforeend',`<article class="card${pick?' pick':''}">
+ <div class="stage"><div class="light">${sym}<div class="word">${word(f)}<small>Coffee</small></div></div>
+ <div class="side"><div class="dark"><img src="assets/logo/${f}-reversed.svg" width="52" height="52" alt=""></div>
+ <div class="tiny"><img src="assets/logo/${f}.svg" width="24" height="24" alt=""><img src="assets/logo/${f}.svg" width="16" height="16" alt=""></div></div></div>
+ <div class="body"><span class="tag">Idea: ${idea}</span><h3>${t}</h3><p>${form}</p>
+ <dl class="meta"><dt>Thought</dt><dd>${thought}</dd><dt>Good at</dt><dd>${good}</dd><dt>Risk</dt><dd>${risk}</dd></dl></div></article>`);
+}
+</script></body></html>

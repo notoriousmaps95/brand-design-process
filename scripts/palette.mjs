@@ -7,20 +7,21 @@ import { brandDir, readJson, writeJson } from './lib.mjs';
 const dir = brandDir(process.argv[2]);
 const brand = readJson(path.join(dir, 'brand.json'));
 
-// Target lightness per step; chroma tapers towards the light and dark ends.
+// Target lightness per step. Chroma peaks at the seed's own lightness and
+// tapers towards the light and dark ends, so the seed's character survives.
 const steps = {
   50: 0.97, 100: 0.93, 200: 0.87, 300: 0.79, 400: 0.70,
   500: 0.61, 600: 0.52, 700: 0.44, 800: 0.36, 900: 0.28, 950: 0.21,
 };
-const chromaScale = (l) => Math.max(0.15, 1 - Math.abs(l - 0.58) * 1.9);
+const chromaScale = (l, seedL) => Math.max(0.25, 1 - Math.abs(l - seedL) * 1.4);
 
 const tokens = { color: { $type: 'color' } };
 for (const [name, seed] of Object.entries(brand.colors)) {
   const base = new Color(seed).to('oklch');
-  const [, c, h] = base.coords;
+  const [seedL, c, h] = base.coords;
   const ramp = { $description: `Ramp generated from seed ${seed}` };
   for (const [step, l] of Object.entries(steps)) {
-    const col = new Color('oklch', [l, (c || 0) * chromaScale(l), h || 0]).toGamut({ space: 'srgb' });
+    const col = new Color('oklch', [l, (c || 0) * chromaScale(l, seedL), h || 0]).toGamut({ space: 'srgb' });
     const srgb = col.to('srgb');
     ramp[step] = {
       $value: {

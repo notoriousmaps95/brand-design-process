@@ -1,0 +1,29 @@
+{
+  "name": "Stillhour Coffee",
+  "slug": "stillhour",
+  "colors": {
+    "espresso": "#4A3426",
+    "dawn": "#E8A46A",
+    "sage": "#7C8B6F",
+    "stone": "#8A8178"
+  },
+  "fonts": {
+    "display": { "family": "Fraunces", "fallback": "Georgia, serif", "licence": "OFL-1.1" },
+    "body": { "family": "Inter", "fallback": "system-ui, sans-serif", "licence": "OFL-1.1" }
+  },
+  "typeScale": {
+    "minWidth": 360, "maxWidth": 1280,
+    "minFontSize": 16, "maxFontSize": 18,
+    "minTypeScale": 1.2, "maxTypeScale": 1.25,
+    "positiveSteps": 5, "negativeSteps": 2
+  },
+  "contrastPairs": [
+    ["color.stone.900", "color.stone.50"],
+    ["color.espresso.800", "color.stone.50"],
+    ["color.stone.50", "color.espresso.900"],
+    ["color.dawn.300", "color.espresso.900"],
+    ["color.espresso.900", "color.dawn.300"],
+    ["color.espresso.900", "color.sage.200"],
+    ["color.stone.600", "color.stone.50"]
+  ]
+}
