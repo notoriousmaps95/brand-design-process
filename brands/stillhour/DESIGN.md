@@ -56,8 +56,13 @@ The written source of truth for Stillhour. Tokens in `tokens/` hold the values; 
 
 ## 7. Logo and marks
 - **Concept:** a half-risen sun over a horizon line that doubles as the surface of a cup. Wordmark set in Fraunces, symbol usable alone on cup lids and stamps.
-- **Status:** not started. Next step in the process: concepts, VTracer, SVGO, designer refinement.
-- **Authorship record:** to be filled in as the mark is made.
+- **Status:** three concepts in `assets/logo/` (light and reversed versions), compared in `logo-concepts.html`. Waiting for a direction.
+  - A. Horizon cup: half sun over a cup rim.
+  - B. Still ripples: sun on still water in a round seal.
+  - C. Sun on the i: the i's dot is a half sun; the wordmark carries the idea.
+- **Authorship record:**
+  - 2026-12-17: concepts A to C drawn directly as SVG code by Claude (no image model, no VTracer), optimised with SVGO. Wordmark is Fraunces (OFL-1.1), unmodified.
+  - Still needed: a designer to refine the chosen concept (custom-drawn wordmark, optical corrections, minimum-size version). Record who did what here.
 
 ## 8. Imagery and illustration
 - **Photography:** low, warm side light; steam, hands, kitchen counters, early-morning windows. Muted, not glossy.

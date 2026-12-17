@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Stillhour Coffee: logo concepts</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..700,100&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="build/tokens.css">
+<style>
+body{margin:0;background:var(--color-stone-50);color:var(--color-stone-900);font-family:var(--font-family-body)}
+.wrap{max-width:1120px;margin:0 auto;padding:48px 24px}
+h1{font:400 40px/1.1 var(--font-family-display);font-variation-settings:"SOFT" 100;margin:0 0 8px}
+p{color:var(--color-stone-700);margin:0 0 32px}
+.row{display:grid;grid-template-columns:200px 1fr 1fr 120px;gap:16px;align-items:stretch;margin-bottom:16px}
+.label h2{font:400 22px/1.2 var(--font-family-display);margin:0 0 6px}.label small{color:var(--color-stone-600);font-size:13px;line-height:1.4;display:block}
+.panel{border-radius:8px;display:flex;align-items:center;justify-content:center;gap:16px;padding:28px}
+.light{background:var(--color-espresso-50)}.dark{background:var(--color-espresso-900)}
+.word{font:400 40px/1 var(--font-family-display);font-variation-settings:"SOFT" 100;letter-spacing:-.01em}
+.word small{display:block;font:500 11px/1 var(--font-family-body);letter-spacing:.24em;text-transform:uppercase;margin-top:8px}
+.dark .word{color:var(--color-stone-50)}
+.dark img{filter:none}
+.i{position:relative;display:inline-block}
+.i .sun{position:absolute;left:50%;top:.06em;width:.3em;height:.15em;transform:translateX(-50%);background:var(--color-dawn-300);border-radius:.34em .34em 0 0}
+.tiny{background:var(--color-stone-100);flex-direction:column;gap:10px}
+</style></head><body><div class="wrap">
+<h1>Stillhour Coffee: logo concepts</h1>
+<p>Three directions for the symbol, each with the Fraunces wordmark. Shown on light, on dark, and at small sizes (24 px and 16 px).</p>
+<div id="rows"></div></div>
+<script>
+const concepts=[
+ ['a-horizon-cup','A. Horizon cup','A half sun rising over the rim of a cup. The most literal: coffee plus first light.'],
+ ['b-still-ripples','B. Still ripples','A sun on still water inside a round seal. Works as a stamp, cup lid and roast seal.'],
+ ['c-sun-tittle','C. Sun on the i','The dot of the i becomes a half sun on the horizon. The wordmark carries the idea; the sun alone is the app icon and favicon.']];
+const rows=document.getElementById('rows');
+const WORD_C='St<span class="i">ı<span class="sun"></span></span>llhour';
+for(const [f,t,d] of concepts){
+ const src=`assets/logo/${f}.svg`;
+ rows.insertAdjacentHTML('beforeend',`<div class="row"><div class="label"><h2>${t}</h2><small>${d}</small></div>
+ <div class="panel light">${f==='c-sun-tittle'?'':`<img src="${src}" width="72" height="72" alt="">`}<div class="word">${f==='c-sun-tittle'?WORD_C:'Stillhour'}<small>Coffee</small></div></div>
+ <div class="panel dark">${f==='c-sun-tittle'?'':`<img src="assets/logo/${f}-reversed.svg" width="72" height="72" alt="">`}<div class="word">${f==='c-sun-tittle'?WORD_C:'Stillhour'}<small>Coffee</small></div></div>
+ <div class="panel tiny"><img src="${src}" width="24" height="24" alt=""><img src="${src}" width="16" height="16" alt=""></div></div>`);
+}
+</script></body></html>
