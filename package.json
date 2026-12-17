@@ -1,0 +1,20 @@
+{
+  "name": "brand-design-process",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Repeatable AI-assisted brand design language process.",
+  "scripts": {
+    "new-brand": "node scripts/new-brand.mjs",
+    "palette": "node scripts/palette.mjs",
+    "type-scale": "node scripts/type-scale.mjs",
+    "build": "node scripts/build-tokens.mjs",
+    "check": "node scripts/check-contrast.mjs"
+  },
+  "dependencies": {
+    "colorjs.io": "^0.7.1",
+    "style-dictionary": "^5.8.1",
+    "svgo": "^4.1.0",
+    "utopia-core": "^1.6.0"
+  }
+}

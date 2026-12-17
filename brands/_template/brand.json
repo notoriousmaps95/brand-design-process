@@ -1,0 +1,25 @@
+{
+  "name": "Brand Name",
+  "slug": "brand-slug",
+  "colors": {
+    "primary": "#6F4E37",
+    "secondary": "#C8A27A",
+    "accent": "#D9480F",
+    "neutral": "#78716C"
+  },
+  "fonts": {
+    "display": { "family": "Fraunces", "fallback": "Georgia, serif", "licence": "OFL-1.1" },
+    "body": { "family": "Inter", "fallback": "system-ui, sans-serif", "licence": "OFL-1.1" }
+  },
+  "typeScale": {
+    "minWidth": 360, "maxWidth": 1280,
+    "minFontSize": 16, "maxFontSize": 18,
+    "minTypeScale": 1.2, "maxTypeScale": 1.25,
+    "positiveSteps": 5, "negativeSteps": 2
+  },
+  "contrastPairs": [
+    ["color.neutral.900", "color.neutral.50"],
+    ["color.primary.700", "color.neutral.50"],
+    ["color.neutral.50", "color.primary.800"]
+  ]
+}
