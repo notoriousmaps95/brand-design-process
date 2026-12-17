@@ -2,7 +2,7 @@
 
 The written source of truth for Stillhour. Tokens in `tokens/` hold the values; this file holds the reasons.
 
-> Status: first draft for the internal test case. Name and direction are proposals, not a cleared trademark.
+> Status: first draft for the internal test case. Name chosen by trisdel on 17 Dec 2026; trademark search not yet done.
 
 ## 1. Brief
 - **Client and offer:** a small specialty roaster with one café and an online bean subscription. Single-origin filter and espresso, roasted weekly.
@@ -76,5 +76,5 @@ Coffee bag label, brew card, takeaway cup, social post, website hero. See `previ
 |---|---|---|---|
 | 2026-12-17 | Proposed name Halflight and the calm specialty direction | Clearest test of the full process | Claude |
 | 2026-12-17 | Dropped Halflight | An existing brand already uses the name (spotted by trisdel) | trisdel |
-| 2026-12-17 | Proposed Stillhour instead | Carries the positioning; no coffee brand found in a web search. Trademark search still needed | Claude, pending trisdel |
+| 2026-12-17 | Chose Stillhour Coffee | Carries the positioning; no coffee brand found in a web search. Trademark search still needed | trisdel |
 | 2026-12-17 | Palette generator now peaks chroma at each seed's lightness | Dawn apricot came out muddy with a fixed midpoint | Claude |
