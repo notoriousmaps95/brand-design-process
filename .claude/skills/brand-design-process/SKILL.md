@@ -1,6 +1,6 @@
 ---
 name: brand-design-process
-description: Run a new client brief through the agency's eight-step brand design language process, from brief to brand book, stopping at each client sign-off gate. Use for a new brand, a rebrand, or to continue a brand already in brands/<slug>/.
+description: Run a new client brief through the agency's eight-step brand design language process, from brief to brand book, stopping at each client sign-off gate. Use for a new brand, a rebrand, or to continue a brand already in the brands folder.
 ---
 
 # Brand design process
