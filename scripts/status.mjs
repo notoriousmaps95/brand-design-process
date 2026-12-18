@@ -1,4 +1,4 @@
-// Shows where a brand is in the eight-step process: which step outputs exist,
+// Shows where a brand is in the process (new-brand track, or the existing-brand audit track): which step outputs exist,
 // which client gates are signed off, and what to do next.
 // Usage: npm run status -- <brand-slug>
 import fs from 'node:fs';
@@ -28,10 +28,10 @@ const mine = sections(design);
 const tmpl = sections(read(path.join(root, 'templates', 'DESIGN.md')));
 const filled = (n) => Boolean(mine[n]) && norm(mine[n]) !== norm(tmpl[n]);
 
-// Gate rows look like: | G1 Strategy and name | 2 | approved | 2026-12-17 | Name | Notes |
+// Gate rows look like (GA on the existing-brand track): | G1 Strategy and name | 2 | approved | 2026-12-17 | Name | Notes |
 const gates = {};
 for (const line of design.split('\n')) {
-  const m = line.match(/^\|\s*(G\d)\b[^|]*\|[^|]*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|/);
+  const m = line.match(/^\|\s*(G[0-9A-Z])\b[^|]*\|[^|]*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|\s*([^|]*?)\s*\|/);
   if (m) gates[m[1]] = { status: m[2].toLowerCase(), date: m[3], who: m[4] };
 }
 
@@ -47,23 +47,56 @@ const brand = has('brand.json') ? readJson(path.join(dir, 'brand.json')) : {};
 const template = readJson(path.join(root, 'brands', '_template', 'brand.json'));
 const seedsChanged = JSON.stringify(brand.colors) !== JSON.stringify(template.colors);
 
-const items = [
-  { id: '1', label: 'Brief and discovery (DESIGN.md section 1)', done: filled('1') },
-  { id: '2', label: 'Strategy, name, personality and voice (DESIGN.md sections 2 to 4)', done: filled('2') && filled('3') && filled('4') },
-  { gate: 'G1', label: 'Client signs off strategy and name' },
-  { id: '3', label: 'Colour (brand.json seeds, tokens/color.json, contrast check)', done: seedsChanged && has('tokens/color.json') },
-  { id: '4', label: 'Typography (tokens/typography.json)', done: has('tokens/typography.json') },
-  { id: '5a', label: 'Logo ideas and concepts (LOGO-RATIONALE.md, logo-concepts.html)', done: has('logo-concepts.html') },
-  { gate: 'G2', label: 'Client picks a logo direction' },
-  { id: '5b', label: 'Logo refinements and final files (assets/logo/final/*.svg)', done: dirHasFiles('assets/logo/final', '.svg') },
-  { gate: 'G3', label: 'Client approves the refined logo' },
-  { id: '6', label: 'Tokens build (build/tokens.css matches current colour tokens)', done: buildCurrent() },
-  { id: '7', label: 'Figma library (link in DESIGN.md)', done: /figma\.com\/(design|file)\//.test(design) },
-  { id: '8', label: 'Brand book and applications (brand-book.html and PDF in build/)', done: has('brand-book.html') && dirHasFiles('build', '.pdf') },
-  { gate: 'G4', label: 'Client accepts final handover' },
-];
+const step = {
+  colour: { id: '3', label: 'Colour (brand.json seeds, tokens/color.json, contrast check)', done: seedsChanged && has('tokens/color.json') },
+  type: { id: '4', label: 'Typography (tokens/typography.json)', done: has('tokens/typography.json') },
+  concepts: { id: '5a', label: 'Logo ideas and concepts (LOGO-RATIONALE.md, logo-concepts.html)', done: has('logo-concepts.html') },
+  final: { id: '5b', label: 'Logo refinements and final files (assets/logo/final/*.svg)', done: dirHasFiles('assets/logo/final', '.svg') },
+  build: { id: '6', label: 'Tokens build (build/tokens.css matches current colour tokens)', done: buildCurrent() },
+  figma: { id: '7', label: 'Figma library (link in DESIGN.md)', done: /figma\.com\/(design|file)\//.test(design) },
+  book: { id: '8', label: 'Brand book and applications (brand-book.html and PDF in build/)', done: has('brand-book.html') && dirHasFiles('build', '.pdf') },
+};
+let items;
+if (brand.track === 'existing') {
+  // Existing brand: audit replaces the blank-page brief; only "fix" and "replace" elements need design work.
+  const scope = brand.scope || {};
+  const rollout = read(path.join(dir, 'ROLLOUT.md'));
+  const rolloutTmpl = read(path.join(root, 'templates', 'ROLLOUT.md')).replace(/<Brand name>/g, brand.name).replace(/<website>/g, brand.website);
+  const auditMine = sections(read(path.join(dir, 'AUDIT.md')));
+  const auditTmpl = sections(read(path.join(root, 'templates', 'AUDIT.md')));
+  const auditFilled = (n) => Boolean(auditMine[n]) && norm(auditMine[n]).replace(/<[^>]+>/g, '') !== norm(auditTmpl[n]).replace(/<[^>]+>/g, '');
+  const decided = Object.entries(scope).filter(([k]) => k !== 'level').every(([, v]) => /^(keep|fix|replace)/.test(v));
+  const logo = String(scope.logo || '');
+  items = [
+    { id: 'A1', label: 'Site audit (npm run audit: audit/report.html, AUDIT.md section 1)', done: has('audit/report.html') && auditFilled('1') },
+    { id: 'A2', label: 'Keep, fix or replace and change level (AUDIT.md sections 2 to 4, brand.json scope)', done: auditFilled('2') && auditFilled('3') && decided && !/undecided/.test(String(scope.level)) },
+    { gate: 'GA', label: 'Client signs off the audit and the change level' },
+    { ...step.colour, label: `Codify colour: kept colours as seeds, fixes for contrast (colour: ${scope.colour || '?'})` },
+    { ...step.type, label: `Codify type: families and type scale (type: ${scope.type || '?'})` },
+    ...(logo.startsWith('replace') ? [step.concepts, { gate: 'G2', label: 'Client picks a logo direction' }, step.final, { gate: 'G3', label: 'Client approves the refined logo' }]
+      : logo.startsWith('fix') ? [{ ...step.final, label: 'Logo clean-up: master SVG, reversed and small versions (assets/logo/final/*.svg)' }]
+      : [{ id: '5', label: 'Logo kept as is (scope.logo: keep)', done: true }]),
+    step.build,
+    step.figma,
+    step.book,
+    { id: '9', label: 'Before and after, and rollout plan (before-after.html, build/migration.md, ROLLOUT.md)', done: has('before-after.html') && has('build/migration.md') && rollout && norm(rollout) !== norm(rolloutTmpl) },
+    { gate: 'G4', label: 'Client accepts final handover' },
+  ];
+} else {
+  items = [
+    { id: '1', label: 'Brief and discovery (DESIGN.md section 1)', done: filled('1') },
+    { id: '2', label: 'Strategy, name, personality and voice (DESIGN.md sections 2 to 4)', done: filled('2') && filled('3') && filled('4') },
+    { gate: 'G1', label: 'Client signs off strategy and name' },
+    step.colour, step.type, step.concepts,
+    { gate: 'G2', label: 'Client picks a logo direction' },
+    step.final,
+    { gate: 'G3', label: 'Client approves the refined logo' },
+    step.build, step.figma, step.book,
+    { gate: 'G4', label: 'Client accepts final handover' },
+  ];
+}
 
-console.log(`\n${brand.name || slug}  (brands/${slug})\n`);
+console.log(`\n${brand.name || slug}  (brands/${slug}${brand.track === 'existing' ? ', existing-brand track' : ''})\n`);
 let next = null;
 let blockedBy = null;
 const ahead = [];

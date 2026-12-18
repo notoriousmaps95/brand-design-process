@@ -1,6 +1,6 @@
 # Brand design language process
 
-Eight steps, each with an output that lives in `brands/<slug>/`. Claude runs the steps; the client signs off at four gates, recorded in `DESIGN.md` section 0.
+Eight steps, each with an output that lives in `brands/<slug>/`. Existing brands with a live website start with an audit instead (see Existing-brand track below). Claude runs the steps; the client signs off at four gates, recorded in `DESIGN.md` section 0.
 
 The Claude skill in `.claude/skills/brand-design-process/SKILL.md` runs this process step by step, including what to send the client at each gate. Run `npm run status -- <slug>` at any time to see which steps are done, which gates are approved, and what comes next.
 
@@ -19,6 +19,35 @@ The Claude skill in `.claude/skills/brand-design-process/SKILL.md` runs this pro
 | 7 | Figma library | Variables, styles, guideline pages | Figma connector |
 | 8 | Brand book and applications | `brand-book.html`, `build/<slug>-brand-book.pdf`, mockups | HTML from tokens, `npm run pdf` (Playwright), Satori for templates |
 | | **Gate G4: client accepts final handover** | | |
+
+## Existing-brand track
+
+When the client already has a brand and a website, the first two steps become an audit instead of a blank-page brief. Steps 3 to 8 are reused, but only for the parts that need work.
+
+| # | Step | Output | Tools |
+|---|---|---|---|
+| A1 | Audit the live site | `audit/report.html`, `audit/audit.json`, screenshots, logo files; `AUDIT.md` section 1 | `npm run audit` (Playwright crawls 6 key pages: colours, fonts, sizes, spacing, radii, buttons, logos, copy, contrast) |
+| A2 | Keep, fix or replace, and change level | `AUDIT.md` sections 2 to 4, `brand.json` `scope` | Judge each element on equity (do customers recognise it?) and whether it works |
+| | **Gate GA: client signs off the audit and the change level** (tidy up, refresh or full rebrand) | | |
+| 3, 4 | Codify colour and type | Kept colours as seeds, fixes for contrast, type scale | `npm run palette`, `type-scale`, `check` (pairs may use literal hex such as `#ffffff`) |
+| 5 | Logo: skipped if kept, clean-up (5b) if fixed, full 5a to G3 if replaced | `assets/logo/final/` | As the new-brand track |
+| 6 to 8 | Tokens, Figma library, brand book | Same as the new-brand track | |
+| 9 | Before and after, rollout plan | `before-after.html`, `build/migration.md`, `ROLLOUT.md` | `npm run before-after` repaints the live pages with the new tokens in the browser |
+| | **Gate G4: client accepts final handover** | | |
+
+A **full rebrand** switches to the new-brand track from step 2, with the audit as the brief. `npm run status` follows `brand.json` `track` and `scope`, so it only lists the steps this brand needs.
+
+```bash
+npm run new-brand -- acme "Acme Coffee" --existing https://acme.example   # adds AUDIT.md and ROLLOUT.md
+npm run audit -- acme                    # crawl, analyse, write audit/report.html
+npm run audit -- acme --reanalyse        # rebuild the report from audit.json without crawling
+# fill AUDIT.md, set brand.json scope, get gate GA
+# copy kept colours and fonts from audit/proposed-brand.json into brand.json, then palette, type-scale, check, build
+# fill brand.json "migration": old site hex -> token (or {text, background, border}), "textOn", fonts -> role
+npm run before-after -- acme https://acme.example/ https://acme.example/products/x
+```
+
+Worked example: `brands/blue-tokai/` (a process test on a real site, not a client).
 
 ## Running a new brand
 

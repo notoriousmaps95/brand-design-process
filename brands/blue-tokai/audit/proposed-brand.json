@@ -1,0 +1,146 @@
+{
+  "note": "Read from the live site by npm run audit. Copy what the client keeps into brand.json after gate GA. Colour roles are guesses by usage: check them.",
+  "colors": {
+    "primary": "#d2ecf3",
+    "secondary": "#90c1cf",
+    "accent": "#8ccdde",
+    "neutral": "#000000"
+  },
+  "fonts": {
+    "display": {
+      "family": "Brandon Grotesque",
+      "loadedAs": [
+        "Brandon Grotesque Regular",
+        "Brandon Grotesque Bold",
+        "Brandon Grotesque Medium"
+      ],
+      "fallback": "sans-serif",
+      "licence": "unknown: check with the client"
+    },
+    "body": {
+      "family": "Brandon Grotesque",
+      "loadedAs": [
+        "Brandon Grotesque Regular",
+        "Brandon Grotesque Bold",
+        "Brandon Grotesque Medium"
+      ],
+      "fallback": "sans-serif",
+      "licence": "unknown: check with the client"
+    }
+  },
+  "observedTextPairs": [
+    {
+      "fg": "#000000",
+      "bg": "#ffffff",
+      "ratio": 21,
+      "pass": true,
+      "chars": 4521
+    },
+    {
+      "fg": "#000000",
+      "bg": "#fff9ef",
+      "ratio": 20.05,
+      "pass": true,
+      "chars": 1526
+    },
+    {
+      "fg": "#000000",
+      "bg": "#fffaf0",
+      "ratio": 20.18,
+      "pass": true,
+      "chars": 415
+    },
+    {
+      "fg": "#ffffff",
+      "bg": "#90c1cf",
+      "ratio": 1.96,
+      "pass": false,
+      "chars": 100
+    },
+    {
+      "fg": "#ffffff",
+      "bg": "#000000",
+      "ratio": 21,
+      "pass": true,
+      "chars": 78
+    },
+    {
+      "fg": "#8ccdde",
+      "bg": "#fff9ef",
+      "ratio": 1.68,
+      "pass": false,
+      "chars": 72
+    },
+    {
+      "fg": "#89cadc",
+      "bg": "#000000",
+      "ratio": 11.55,
+      "pass": true,
+      "chars": 66
+    },
+    {
+      "fg": "#000000",
+      "bg": "#d3edf4",
+      "ratio": 17.19,
+      "pass": true,
+      "chars": 60
+    },
+    {
+      "fg": "#1c1d1d",
+      "bg": "#d3edf4",
+      "ratio": 13.83,
+      "pass": true,
+      "chars": 40
+    },
+    {
+      "fg": "#424040",
+      "bg": "#d3edf4",
+      "ratio": 8.43,
+      "pass": true,
+      "chars": 35
+    },
+    {
+      "fg": "#1c1d1d",
+      "bg": "#ffffff",
+      "ratio": 16.9,
+      "pass": true,
+      "chars": 30
+    }
+  ],
+  "migration": {
+    "colors": {
+      "#ffffff": "#ffffff",
+      "#fff9ef": "#ffffff",
+      "#f9f9f9": "#ffffff",
+      "#fffaf0": "#ffffff",
+      "#000000": "#000000",
+      "#e8e8e1": "#e8e8e1",
+      "#ededed": "#e8e8e1",
+      "#d2ecf3": "#d2ecf3",
+      "#d3edf4": "#d2ecf3",
+      "#0f0f0f": "#0f0f0f",
+      "#0e0e0e": "#0f0f0f",
+      "#90c1cf": "#90c1cf",
+      "#9bc7d4": "#90c1cf",
+      "#89cadc": "#90c1cf",
+      "#f2f2f2": "#f2f2f2",
+      "#f8f2f2": "#f2f2f2",
+      "#4d4c4c": "#4d4c4c",
+      "#8ccdde": "#8ccdde",
+      "#1c1d1d": "#1c1d1d",
+      "#ffd20f": "#ffd20f",
+      "#fadb29": "#ffd20f",
+      "#11b1c5": "#11b1c5",
+      "#12b1c5": "#11b1c5",
+      "#424040": "#424040",
+      "#f45050": "#f45050",
+      "#929292": "#929292"
+    },
+    "fonts": {
+      "Brandon Grotesque Regular": "body",
+      "Brandon Grotesque Bold": "body",
+      "Brandon Grotesque Medium": "body",
+      "Cormorant": "body"
+    }
+  }
+}

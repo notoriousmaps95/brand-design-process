@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Blue Tokai Coffee Roasters: website brand audit</title>
+<style>
+@font-face { font-family: "Cormorant"; font-weight: 400; font-style: normal; src: url("https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.bd66e8e0031690b46374315bd1c15a17a8dcd450.woff2") format("woff2"), url("https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.e5604516683cb4cc166c001f2ff5f387255e3b45.woff") format("woff"); font-display: block; }
+@font-face { font-family: "slick"; font-weight: 400; font-style: normal; src: url("https://bluetokaicoffee.com/cdn/shop/t/82/assets/fonts/slick.eot"); font-display: block; }
+@font-face { font-family: "Brandon Grotesque Regular"; font-weight: 400; font-style: normal; src: local("Brandon Grotesque Regular"), url("https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Regular.woff?v=1686288034") format("woff"); font-display: block; }
+@font-face { font-family: "Brandon Grotesque Thin"; font-weight: 300; font-style: italic; src: local("Brandon Grotesque Thin"), url("https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-thin-italic-58a8a3a8861fe.woff?v=1686287393") format("woff"); font-display: block; }
+@font-face { font-family: "Brandon Grotesque Light"; font-weight: 330; font-style: normal; src: local("Brandon Grotesque Light"), url("https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-58a8a4b38001d.woff?v=1686287393") format("woff"); font-display: block; }
+@font-face { font-family: "Brandon Grotesque Light"; font-weight: 330; font-style: italic; src: local("Brandon Grotesque Light"), url("https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-italic-58a8a4ccb88be.woff?v=1686287393") format("woff"); font-display: block; }
+@font-face { font-family: "Brandon Grotesque Medium"; font-weight: 400; font-style: normal; src: local("Brandon Grotesque Medium"), url("https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Medium.woff?v=1686288404") format("woff"); font-display: block; }
+@font-face { font-family: "Brandon Grotesque Bold"; font-weight: 450; font-style: normal; src: local("Brandon Grotesque Bold"), url("https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Bold.woff?v=1687499187") format("woff"); font-display: block; }
+@font-face { font-family: "Brandon Grotesque Black"; font-weight: 500; font-style: normal; src: local("Brandon Grotesque Black"), url("https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-black-58a8a3e824392.woff?v=1686287393") format("woff"); font-display: block; }
+  :root { --ink:#16181d; --muted:#5d6470; --line:#e3e5e8; --bg:#fafaf9; --high:#b42318; --medium:#b54708; --low:#475467; }
+  * { box-sizing:border-box } body { margin:0; font:15px/1.5 system-ui, -apple-system, 'Segoe UI', sans-serif; color:var(--ink); background:var(--bg) }
+  main { max-width:1200px; margin:0 auto; padding:48px 32px 96px }
+  h1 { font-size:40px; line-height:1.1; margin:0 0 8px } h2 { font-size:24px; margin:64px 0 16px; padding-top:24px; border-top:1px solid var(--line) } h4 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted) }
+  .lede { color:var(--muted); max-width:760px } small { color:var(--muted); font-size:12px }
+  .stats { display:flex; gap:12px; flex-wrap:wrap; margin:24px 0 } .stat { background:#fff; border:1px solid var(--line); border-radius:8px; padding:12px 16px; min-width:140px } .stat b { display:block; font-size:28px }
+  .issues { list-style:none; padding:0; margin:0; display:grid; gap:8px } .issue { display:grid; grid-template-columns:80px 120px 1fr; gap:12px; background:#fff; border:1px solid var(--line); border-left:4px solid var(--low); border-radius:6px; padding:10px 14px }
+  .issue.high { border-left-color:var(--high) } .issue.medium { border-left-color:var(--medium) } .tag { font-weight:600 } .high .tag { color:var(--high) } .medium .tag { color:var(--medium) } .area { color:var(--muted); text-transform:capitalize } .sub { margin:6px 0 0; padding-left:18px; font-size:13px; color:var(--muted) }
+  .shots { display:grid; grid-template-columns:3fr 1fr; gap:16px; align-items:start } .shots img, .pages img { width:100%; border:1px solid var(--line); border-radius:6px; display:block }
+  .pages { display:grid; grid-template-columns:repeat(3, 1fr); gap:12px } figure { margin:0 } figcaption { font-size:12px; color:var(--muted); margin-top:4px }
+  .clusters { display:grid; grid-template-columns:repeat(auto-fill, minmax(170px, 1fr)); gap:12px } .cluster { background:#fff; border:1px solid var(--line); border-radius:8px; padding:8px }
+  .sw { height:96px; border-radius:6px; padding:10px; display:flex; flex-direction:column; justify-content:space-between; font-size:12px; border:1px solid rgba(0,0,0,.06) } .sw b { font-size:14px }
+  .members { display:flex; gap:3px; align-items:center; margin:8px 0 4px } .members i { width:18px; height:18px; border-radius:4px; border:1px solid rgba(0,0,0,.1) } .members small { margin-left:6px }
+  table { border-collapse:collapse; width:100%; background:#fff; border:1px solid var(--line) } td, th { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); font-size:13px } tr.fail td { background:#fff4f2 } tr.fail td:nth-child(4) { color:var(--high); font-weight:600 }
+  .chip { display:inline-block; padding:6px 10px; border-radius:4px; border:1px solid var(--line); font-size:14px; white-space:nowrap }
+  .fonts { display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:12px } .font { background:#fff; border:1px solid var(--line); border-radius:8px; padding:16px } .spec { font-size:30px; line-height:1.15; margin-bottom:12px } .spec span { font-size:16px; color:var(--muted) }
+  dl { display:grid; grid-template-columns:110px 1fr; gap:4px 8px; margin:0; font-size:13px } dt { color:var(--muted) } dd { margin:0 }
+  .bar { display:grid; grid-template-columns:90px 1fr 60px; align-items:center; gap:12px; border-bottom:1px solid var(--line); padding:4px 0 } .bar span { line-height:1; overflow:hidden } .bar i { display:block; height:8px; background:var(--ink); border-radius:4px }
+  .spacing { display:flex; align-items:flex-end; gap:6px; background:#fff; border:1px solid var(--line); border-radius:8px; padding:16px; overflow-x:auto } .col { display:flex; flex-direction:column; align-items:center; gap:4px; font-size:11px } .col i { width:18px; background:var(--ink); border-radius:3px 3px 0 0 } .col.off i { background:var(--medium) } .col.off b { color:var(--medium) }
+  .btns { display:flex; flex-wrap:wrap; gap:16px } .btn-sample { display:flex; flex-direction:column; gap:6px; align-items:flex-start } .btn-sample span { padding:12px 22px; border:1px solid rgba(0,0,0,.08); display:inline-block }
+  .logos { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:12px } .logo { background:#fff; border:1px solid var(--line); border-radius:8px; overflow:hidden } .lw, .ld { height:110px; display:flex; align-items:center; justify-content:center; padding:16px } .ld { background:#16181d } .logo img { max-width:100%; max-height:78px } .logo figcaption { padding:8px 12px }
+  .copy { display:grid; grid-template-columns:repeat(2, 1fr); gap:24px } .copy ul { margin:0; padding-left:18px; font-size:14px } .copy li { margin-bottom:4px }
+  code { font-size:12px; background:#f0f1f3; padding:1px 4px; border-radius:3px }
+</style></head>
+<body><main>
+  <small>Website brand audit · https://bluetokaicoffee.com · 2026-12-18</small>
+  <h1>Blue Tokai Coffee Roasters: how the brand shows up online today</h1>
+  <p class="lede">We read 6 pages of the live site and pulled out every colour, font, text size, spacing value, button style, logo file and headline. This page shows what is there and where it is inconsistent. It is the evidence for the keep, fix or replace decisions in <code>AUDIT.md</code>.</p>
+  <div class="stats">
+    <div class="stat"><b>26</b>distinct colour values</div>
+    <div class="stat"><b>2</b>font families (loaded as 4)</div>
+    <div class="stat"><b>16</b>text sizes</div>
+    <div class="stat"><b>8</b>failing contrast pairs</div>
+    <div class="stat"><b>1 / 9 / 6</b>high / medium / low issues</div>
+  </div>
+
+  <h2>What is inconsistent</h2>
+  <ul class="issues">
+    <li class="issue high"><span class="tag">High</span><span class="area">accessibility</span>
+      <span>8 text colour pairs fail WCAG AA contrast, covering 3.7% of the text checked.<ul class="sub"><li>#ffffff on #90c1cf (1.96:1, needs 4.5:1) &quot;BUY NOW&quot;</li><li>#8ccdde on #fff9ef (1.68:1, needs 3:1) &quot;+91 96060 47077&quot;</li><li>#8ccdde on #ffffff (1.76:1, needs 4.5:1) &quot;DOWNLOAD THE DIGITAL VERSION&quot;</li><li>#ffffff on #11b1c5 (2.59:1, needs 4.5:1) &quot;27%&quot;</li><li>#90c1cf on #ffffff (1.96:1, needs 4.5:1) &quot;GRIND GUIDE&quot;</li><li>#fadb29 on #fff9ef (1.32:1, needs 3:1) &quot;★★★★★&quot;</li><li>#12b1c5 on #ffffff (2.59:1, needs 4.5:1) &quot;read more&quot;</li><li>#f8f2f2 on #f45050 (3.11:1, needs 4.5:1) &quot;Sold Out&quot;</li></ul></span></li>
+    <li class="issue medium"><span class="tag">Medium</span><span class="area">colour</span>
+      <span>4 near-identical shades: #ffffff, #fff9ef, #f9f9f9, #fffaf0. Keep them apart only if the difference is intentional; otherwise merge into one.</span></li>
+    <li class="issue medium"><span class="tag">Medium</span><span class="area">colour</span>
+      <span>2 near-identical shades: #e8e8e1, #ededed. Keep them apart only if the difference is intentional; otherwise merge into one.</span></li>
+    <li class="issue medium"><span class="tag">Medium</span><span class="area">colour</span>
+      <span>2 near-identical shades: #d2ecf3, #d3edf4. Keep them apart only if the difference is intentional; otherwise merge into one.</span></li>
+    <li class="issue medium"><span class="tag">Medium</span><span class="area">colour</span>
+      <span>3 near-identical shades: #90c1cf, #9bc7d4, #89cadc. Keep them apart only if the difference is intentional; otherwise merge into one.</span></li>
+    <li class="issue medium"><span class="tag">Medium</span><span class="area">typography</span>
+      <span>Brandon Grotesque is loaded as 3 separate font families, one per weight (Brandon Grotesque Regular, Brandon Grotesque Bold, Brandon Grotesque Medium). It should be one family with weights, so bold and regular switch cleanly and fallbacks behave.</span></li>
+    <li class="issue medium"><span class="tag">Medium</span><span class="area">typography</span>
+      <span>3 font files declare the wrong weight: &quot;Brandon Grotesque Thin&quot; as 300, &quot;Brandon Grotesque Bold&quot; as 450, &quot;Brandon Grotesque Black&quot; as 500. Browsers then fake bold or pick the wrong file.</span></li>
+    <li class="issue medium"><span class="tag">Medium</span><span class="area">typography</span>
+      <span>16 different text sizes in use (10, 12, 13, 14, 15, 16, 17, 18, 20, 22, 26, 28, 30, 32, 40, 60 px). A type scale usually needs 6 to 8.</span></li>
+    <li class="issue medium"><span class="tag">Medium</span><span class="area">components</span>
+      <span>8 different button styles (colour, corner, font or casing). Most brands need a primary, a secondary and a text link.</span></li>
+    <li class="issue medium"><span class="tag">Medium</span><span class="area">logo</span>
+      <span>The logo is only served as a raster image (no SVG). It will blur on large screens and print. We need the master vector file from the client.</span></li>
+    <li class="issue low"><span class="tag">Low</span><span class="area">spacing</span>
+      <span>Only 55% of spacing values sit on a 4 px grid. Off-grid values: 1, 2, 3, 5, 6, 7, 10, 11, 15, 18, 25, 30, 35, 46 px.</span></li>
+    <li class="issue low"><span class="tag">Low</span><span class="area">spacing</span>
+      <span>25 distinct spacing values in regular use. A spacing scale usually has 8 to 10 steps.</span></li>
+    <li class="issue low"><span class="tag">Low</span><span class="area">shape</span>
+      <span>5 different corner radii (1, 2, 28, 30, 50). Pick one or two.</span></li>
+    <li class="issue low"><span class="tag">Low</span><span class="area">voice</span>
+      <span>Buttons mix casing styles: Sentence case 17, UPPER CASE 14.</span></li>
+    <li class="issue low"><span class="tag">Low</span><span class="area">voice</span>
+      <span>Headings mix casing styles: UPPER CASE 20, Sentence case 4, Title Case 6.</span></li>
+    <li class="issue low"><span class="tag">Low</span><span class="area">logo</span>
+      <span>No Apple touch icon, so saved-to-home-screen shortcuts use a screenshot.</span></li></ul>
+
+  <h2>The site today</h2>
+  <div class="shots"><figure><img src="screens/home-full.jpg" alt=""><figcaption>Home, desktop</figcaption></figure>
+  <figure><img src="screens/home-mobile.jpg" alt=""><figcaption>Home, mobile</figcaption></figure></div>
+  <h4 style="margin-top:24px">Pages audited</h4>
+  <div class="pages"><figure><img src="screens/home-desktop.jpg" alt=""><figcaption>/</figcaption></figure><figure><img src="screens/indian-flavour-wheel-desktop.jpg" alt=""><figcaption>/pages/indian-flavour-wheel</figcaption></figure><figure><img src="screens/all-products-collection-desktop.jpg" alt=""><figcaption>/collections/all-products-collection</figcaption></figure><figure><img src="screens/coffee-french-press-desktop.jpg" alt=""><figcaption>/products/coffee-french-press</figcaption></figure><figure><img src="screens/contact-desktop.jpg" alt=""><figcaption>/pages/contact</figcaption></figure><figure><img src="screens/cold-brew-coffee-bags-desktop.jpg" alt=""><figcaption>/collections/cold-brew-coffee-bags</figcaption></figure></div>
+
+  <h2>Colour</h2>
+  <p class="lede">Colours grouped by how close they look. A group with several shades usually means the same colour was typed in slightly differently in different places.</p>
+  <div class="clusters">
+    <div class="cluster">
+      <div class="sw" style="background:#ffffff;color:#111"><b>#ffffff</b><span>40.2% of colour use</span></div>
+      <div class="members"><i title="#ffffff" style="background:#ffffff"></i><i title="#fff9ef" style="background:#fff9ef"></i><i title="#f9f9f9" style="background:#f9f9f9"></i><i title="#fffaf0" style="background:#fffaf0"></i><small>4 shades</small></div>
+      <small>text · background · border</small>
+    </div>
+    <div class="cluster">
+      <div class="sw" style="background:#000000;color:#fff"><b>#000000</b><span>34.2% of colour use</span></div>
+      <div class="members"><i title="#000000" style="background:#000000"></i></div>
+      <small>text · background · border · fill</small>
+    </div>
+    <div class="cluster">
+      <div class="sw" style="background:#e8e8e1;color:#111"><b>#e8e8e1</b><span>8.6% of colour use</span></div>
+      <div class="members"><i title="#e8e8e1" style="background:#e8e8e1"></i><i title="#ededed" style="background:#ededed"></i><small>2 shades</small></div>
+      <small>border</small>
+    </div>
+    <div class="cluster">
+      <div class="sw" style="background:#d2ecf3;color:#111"><b>#d2ecf3</b><span>7.9% of colour use</span></div>
+      <div class="members"><i title="#d2ecf3" style="background:#d2ecf3"></i><i title="#d3edf4" style="background:#d3edf4"></i><small>2 shades</small></div>
+      <small>background</small>
+    </div>
+    <div class="cluster">
+      <div class="sw" style="background:#0f0f0f;color:#fff"><b>#0f0f0f</b><span>3.3% of colour use</span></div>
+      <div class="members"><i title="#0f0f0f" style="background:#0f0f0f"></i><i title="#0e0e0e" style="background:#0e0e0e"></i><small>2 shades</small></div>
+      <small>text · background</small>
+    </div>
+    <div class="cluster">
+      <div class="sw" style="background:#90c1cf;color:#111"><b>#90c1cf</b><span>2.5% of colour use</span></div>
+      <div class="members"><i title="#90c1cf" style="background:#90c1cf"></i><i title="#9bc7d4" style="background:#9bc7d4"></i><i title="#89cadc" style="background:#89cadc"></i><small>3 shades</small></div>
+      <small>text · background · border</small>
+    </div>
+    <div class="cluster">
+      <div class="sw" style="background:#f2f2f2;color:#111"><b>#f2f2f2</b><span>1.8% of colour use</span></div>
+      <div class="members"><i title="#f2f2f2" style="background:#f2f2f2"></i><i title="#f8f2f2" style="background:#f8f2f2"></i><small>2 shades</small></div>
+      <small>text · background</small>
+    </div>
+    <div class="cluster">
+      <div class="sw" style="background:#4d4c4c;color:#fff"><b>#4d4c4c</b><span>0.5% of colour use</span></div>
+      <div class="members"><i title="#4d4c4c" style="background:#4d4c4c"></i></div>
+      <small>border</small>
+    </div>
+    <div class="cluster">
+      <div class="sw" style="background:#8ccdde;color:#111"><b>#8ccdde</b><span>0.4% of colour use</span></div>
+      <div class="members"><i title="#8ccdde" style="background:#8ccdde"></i></div>
+      <small>text · border</small>
+    </div></div>
+
+  <h2>Text contrast</h2>
+  <p class="lede">Every text colour on its real background, by how much text uses it. WCAG AA needs 4.5:1 for body text and 3:1 for large text.</p>
+  <table><tr><th>Sample</th><th>Pair</th><th>Ratio</th><th>WCAG AA</th><th>Characters</th></tr>
+    <tr class=""><td><span class="chip" style="color:#000000;background:#ffffff">Aa Skip to content</span></td>
+      <td>#000000 on #ffffff</td><td>21:1</td><td>Pass</td><td>3630</td></tr>
+    <tr class=""><td><span class="chip" style="color:#000000;background:#ffffff">Aa Blue Tokai Coffee Roasters</span></td>
+      <td>#000000 on #ffffff</td><td>21:1</td><td>Pass</td><td>891</td></tr>
+    <tr class=""><td><span class="chip" style="color:#000000;background:#fff9ef">Aa FRENCH PRESS</span></td>
+      <td>#000000 on #fff9ef</td><td>20.05:1</td><td>Pass</td><td>771</td></tr>
+    <tr class=""><td><span class="chip" style="color:#000000;background:#fff9ef">Aa Roasted &amp; Ground Coffee</span></td>
+      <td>#000000 on #fff9ef</td><td>20.05:1</td><td>Pass</td><td>755</td></tr>
+    <tr class=""><td><span class="chip" style="color:#000000;background:#fffaf0">Aa Our gift-boxes are custom-</span></td>
+      <td>#000000 on #fffaf0</td><td>20.18:1</td><td>Pass</td><td>411</td></tr>
+    <tr class="fail"><td><span class="chip" style="color:#ffffff;background:#90c1cf">Aa BUY NOW</span></td>
+      <td>#ffffff on #90c1cf</td><td>1.96:1</td><td>Fails (needs 4.5:1)</td><td>100</td></tr>
+    <tr class=""><td><span class="chip" style="color:#ffffff;background:#000000">Aa Subscribe Now</span></td>
+      <td>#ffffff on #000000</td><td>21:1</td><td>Pass</td><td>78</td></tr>
+    <tr class="fail"><td><span class="chip" style="color:#8ccdde;background:#fff9ef">Aa +91 96060 47077</span></td>
+      <td>#8ccdde on #fff9ef</td><td>1.68:1</td><td>Fails (needs 3:1)</td><td>72</td></tr>
+    <tr class=""><td><span class="chip" style="color:#89cadc;background:#000000">Aa Get The App</span></td>
+      <td>#89cadc on #000000</td><td>11.55:1</td><td>Pass</td><td>66</td></tr>
+    <tr class=""><td><span class="chip" style="color:#000000;background:#d3edf4">Aa BUY NOW</span></td>
+      <td>#000000 on #d3edf4</td><td>17.19:1</td><td>Pass</td><td>60</td></tr>
+    <tr class=""><td><span class="chip" style="color:#424040;background:#d3edf4">Aa BUY NOW</span></td>
+      <td>#424040 on #d3edf4</td><td>8.43:1</td><td>Pass</td><td>35</td></tr>
+    <tr class=""><td><span class="chip" style="color:#1c1d1d;background:#d3edf4">Aa 2,349</span></td>
+      <td>#1c1d1d on #d3edf4</td><td>13.83:1</td><td>Pass</td><td>31</td></tr>
+    <tr class=""><td><span class="chip" style="color:#1c1d1d;background:#ffffff">Aa Happy</span></td>
+      <td>#1c1d1d on #ffffff</td><td>16.9:1</td><td>Pass</td><td>30</td></tr>
+    <tr class="fail"><td><span class="chip" style="color:#8ccdde;background:#ffffff">Aa DOWNLOAD THE DIGITAL VERSI</span></td>
+      <td>#8ccdde on #ffffff</td><td>1.76:1</td><td>Fails (needs 4.5:1)</td><td>28</td></tr>
+    <tr class=""><td><span class="chip" style="color:#0e0e0e;background:#d3edf4">Aa Learn More</span></td>
+      <td>#0e0e0e on #d3edf4</td><td>15.8:1</td><td>Pass</td><td>23</td></tr>
+    <tr class="fail"><td><span class="chip" style="color:#ffffff;background:#11b1c5">Aa 27%</span></td>
+      <td>#ffffff on #11b1c5</td><td>2.59:1</td><td>Fails (needs 4.5:1)</td><td>23</td></tr>
+    <tr class="fail"><td><span class="chip" style="color:#90c1cf;background:#ffffff">Aa GRIND GUIDE</span></td>
+      <td>#90c1cf on #ffffff</td><td>1.96:1</td><td>Fails (needs 4.5:1)</td><td>11</td></tr>
+    <tr class="fail"><td><span class="chip" style="color:#fadb29;background:#fff9ef">Aa ★★★★★</span></td>
+      <td>#fadb29 on #fff9ef</td><td>1.32:1</td><td>Fails (needs 3:1)</td><td>10</td></tr>
+    <tr class=""><td><span class="chip" style="color:#1c1d1d;background:#d3edf4">Aa 600</span></td>
+      <td>#1c1d1d on #d3edf4</td><td>13.83:1</td><td>Pass</td><td>9</td></tr>
+    <tr class="fail"><td><span class="chip" style="color:#12b1c5;background:#ffffff">Aa read more</span></td>
+      <td>#12b1c5 on #ffffff</td><td>2.59:1</td><td>Fails (needs 4.5:1)</td><td>9</td></tr>
+    <tr class="fail"><td><span class="chip" style="color:#f8f2f2;background:#f45050">Aa Sold Out</span></td>
+      <td>#f8f2f2 on #f45050</td><td>3.11:1</td><td>Fails (needs 4.5:1)</td><td>8</td></tr></table>
+
+  <h2>Typography</h2>
+  <div class="fonts">
+    <div class="font">
+      <div class="spec" style="font-family:&quot;Brandon Grotesque Regular&quot;">Brandon Grotesque Regular<br><span>The quick brown fox, 0123456789</span></div>
+      <dl><dt>Share of text</dt><dd>65.1%</dd>
+      <dt>Weights</dt><dd>100, 400, 500, 600, 700</dd>
+      <dt>Sizes</dt><dd>0, 12, 13, 14, 15, 16, 17, 18, 20, 26, 28, 30, 32 px</dd>
+      <dt>Used in</dt><dd>a, span, p, label, div, button</dd>
+      </dl>
+    </div>
+    <div class="font">
+      <div class="spec" style="font-family:&quot;Brandon Grotesque Bold&quot;">Brandon Grotesque Bold<br><span>The quick brown fox, 0123456789</span></div>
+      <dl><dt>Share of text</dt><dd>21.6%</dd>
+      <dt>Weights</dt><dd>400, 600, 700</dd>
+      <dt>Sizes</dt><dd>10, 12, 14, 15, 16, 17, 18, 20, 22, 24, 28, 30 px</dd>
+      <dt>Used in</dt><dd>a, div, summary, span, h2, b</dd>
+      </dl>
+    </div>
+    <div class="font">
+      <div class="spec" style="font-family:&quot;Brandon Grotesque Medium&quot;">Brandon Grotesque Medium<br><span>The quick brown fox, 0123456789</span></div>
+      <dl><dt>Share of text</dt><dd>10.2%</dd>
+      <dt>Weights</dt><dd>400, 600</dd>
+      <dt>Sizes</dt><dd>12, 14, 16, 20, 38, 44 px</dd>
+      <dt>Used in</dt><dd>span, label, h2, a</dd>
+      </dl>
+    </div>
+    <div class="font">
+      <div class="spec" style="font-family:Cormorant, serif">Cormorant<br><span>The quick brown fox, 0123456789</span></div>
+      <dl><dt>Share of text</dt><dd>3%</dd>
+      <dt>Weights</dt><dd>400, 500</dd>
+      <dt>Sizes</dt><dd>40, 48, 56, 60 px</dd>
+      <dt>Used in</dt><dd>h3, h2, i, h1, p</dd>
+      </dl>
+    </div></div>
+  <h4 style="margin-top:24px">Text sizes in use, by amount of text</h4>
+  <div class="bar"><span style="font-size:10px">Aa</span><i style="width:22.920976417045924%"></i><b>10px</b></div><div class="bar"><span style="font-size:12px">Aa</span><i style="width:53.454695904013235%"></i><b>12px</b></div><div class="bar"><span style="font-size:13px">Aa</span><i style="width:7.447248655357881%"></i><b>13px</b></div><div class="bar"><span style="font-size:14px">Aa</span><i style="width:28.175424079437317%"></i><b>14px</b></div><div class="bar"><span style="font-size:15px">Aa</span><i style="width:72.11419114604882%"></i><b>15px</b></div><div class="bar"><span style="font-size:16px">Aa</span><i style="width:36.78113363673976%"></i><b>16px</b></div><div class="bar"><span style="font-size:17px">Aa</span><i style="width:17.5424079437319%"></i><b>17px</b></div><div class="bar"><span style="font-size:18px">Aa</span><i style="width:47.78651220521307%"></i><b>18px</b></div><div class="bar"><span style="font-size:20px">Aa</span><i style="width:100%"></i><b>20px</b></div><div class="bar"><span style="font-size:22px">Aa</span><i style="width:2.44104261481175%"></i><b>22px</b></div><div class="bar"><span style="font-size:26px">Aa</span><i style="width:56.26810095159288%"></i><b>26px</b></div><div class="bar"><span style="font-size:28px">Aa</span><i style="width:3.1857674803475384%"></i><b>28px</b></div><div class="bar"><span style="font-size:30px">Aa</span><i style="width:2%"></i><b>30px</b></div><div class="bar"><span style="font-size:32px">Aa</span><i style="width:2.8547786512205215%"></i><b>32px</b></div><div class="bar"><span style="font-size:40px">Aa</span><i style="width:3.1857674803475384%"></i><b>40px</b></div><div class="bar"><span style="font-size:60px">Aa</span><i style="width:8.895324782788581%"></i><b>60px</b></div>
+
+  <h2>Spacing</h2>
+  <p class="lede">Padding, margin and gap values across the site. 55% sit on a 4 px grid; off-grid values are in orange.</p>
+  <div class="spacing"><div class="col off" title="1px used 16 times"><i style="height:4.961240310077519px"></i><b>1</b></div><div class="col off" title="2px used 59 times"><i style="height:18.294573643410853px"></i><b>2</b></div><div class="col off" title="3px used 39 times"><i style="height:12.093023255813954px"></i><b>3</b></div><div class="col " title="4px used 387 times"><i style="height:120px"></i><b>4</b></div><div class="col off" title="5px used 21 times"><i style="height:6.511627906976744px"></i><b>5</b></div><div class="col off" title="6px used 31 times"><i style="height:9.612403100775193px"></i><b>6</b></div><div class="col off" title="7px used 33 times"><i style="height:10.232558139534884px"></i><b>7</b></div><div class="col " title="8px used 209 times"><i style="height:64.8062015503876px"></i><b>8</b></div><div class="col off" title="9px used 3 times"><i style="height:3px"></i><b>9</b></div><div class="col off" title="10px used 69 times"><i style="height:21.395348837209305px"></i><b>10</b></div><div class="col off" title="11px used 30 times"><i style="height:9.30232558139535px"></i><b>11</b></div><div class="col " title="12px used 54 times"><i style="height:16.74418604651163px"></i><b>12</b></div><div class="col off" title="13px used 8 times"><i style="height:3px"></i><b>13</b></div><div class="col off" title="14px used 4 times"><i style="height:3px"></i><b>14</b></div><div class="col off" title="15px used 299 times"><i style="height:92.71317829457364px"></i><b>15</b></div><div class="col " title="16px used 12 times"><i style="height:3.7209302325581395px"></i><b>16</b></div><div class="col off" title="18px used 29 times"><i style="height:8.992248062015504px"></i><b>18</b></div><div class="col " title="20px used 104 times"><i style="height:32.248062015503876px"></i><b>20</b></div><div class="col off" title="22px used 4 times"><i style="height:3px"></i><b>22</b></div><div class="col off" title="25px used 17 times"><i style="height:5.271317829457364px"></i><b>25</b></div><div class="col " title="28px used 20 times"><i style="height:6.201550387596899px"></i><b>28</b></div><div class="col off" title="30px used 39 times"><i style="height:12.093023255813954px"></i><b>30</b></div><div class="col off" title="35px used 14 times"><i style="height:4.341085271317829px"></i><b>35</b></div><div class="col off" title="38px used 4 times"><i style="height:3px"></i><b>38</b></div><div class="col " title="40px used 127 times"><i style="height:39.37984496124031px"></i><b>40</b></div><div class="col " title="44px used 14 times"><i style="height:4.341085271317829px"></i><b>44</b></div><div class="col off" title="45px used 6 times"><i style="height:3px"></i><b>45</b></div><div class="col off" title="46px used 9 times"><i style="height:3px"></i><b>46</b></div><div class="col off" title="50px used 15 times"><i style="height:4.651162790697675px"></i><b>50</b></div><div class="col " title="60px used 20 times"><i style="height:6.201550387596899px"></i><b>60</b></div><div class="col off" title="65px used 6 times"><i style="height:3px"></i><b>65</b></div><div class="col off" title="78px used 12 times"><i style="height:3.7209302325581395px"></i><b>78</b></div><div class="col " title="80px used 7 times"><i style="height:3px"></i><b>80</b></div><div class="col off" title="101px used 4 times"><i style="height:3px"></i><b>101</b></div><div class="col off" title="145px used 6 times"><i style="height:3px"></i><b>145</b></div></div>
+  <p><small>Corner radii in use: 1px (7), 2px (10), 28px (9), 30px (6), 50px (20)</small></p>
+
+  <h2>Buttons</h2>
+  <div class="btns">
+    <div class="btn-sample"><span style="background:#90c1cf;color:#ffffff;border-radius:0px;font-family:'Brandon Grotesque Bold';font-weight:400;text-transform:none;font-size:16px">BUY NOW</span>
+    <small>12× · #90c1cf · radius 0px</small></div>
+    <div class="btn-sample"><span style="background:#d3edf4;color:#424040;border-radius:2px;font-family:'Brandon Grotesque Bold';font-weight:400;text-transform:none;font-size:16px">BUY NOW</span>
+    <small>3× · #d3edf4 · radius 2px</small></div>
+    <div class="btn-sample"><span style="background:#d3edf4;color:#0e0e0e;border-radius:2px;font-family:'Brandon Grotesque Bold';font-weight:400;text-transform:uppercase;font-size:18px">Learn More</span>
+    <small>2× · #d3edf4 · radius 2px</small></div>
+    <div class="btn-sample"><span style="background:#ffffff;color:null;border-radius:0px;font-family:'Brandon Grotesque Regular';font-weight:400;text-transform:none;font-size:0px">Previous</span>
+    <small>1× · #ffffff · radius 0px</small></div>
+    <div class="btn-sample"><span style="background:#ffffff;color:#000000;border-radius:0px;font-family:'Brandon Grotesque Regular';font-weight:400;text-transform:none;font-size:0px">Next</span>
+    <small>1× · #ffffff · radius 0px</small></div>
+    <div class="btn-sample"><span style="background:#ccc;color:null;border-radius:0px;font-family:'Brandon Grotesque Regular';font-weight:400;text-transform:none;font-size:0px">Previous</span>
+    <small>1× · image · radius 0px</small></div>
+    <div class="btn-sample"><span style="background:#ccc;color:#000000;border-radius:0px;font-family:'Brandon Grotesque Regular';font-weight:400;text-transform:none;font-size:0px">Next</span>
+    <small>1× · image · radius 0px</small></div>
+    <div class="btn-sample"><span style="background:#90c1cf;color:#ffffff;border-radius:2px;font-family:'Brandon Grotesque Bold';font-weight:400;text-transform:uppercase;font-size:18px">Learn More</span>
+    <small>1× · #90c1cf · radius 2px</small></div>
+    <div class="btn-sample"><span style="background:#90c1cf;color:#ffffff;border-radius:0px;font-family:'Brandon Grotesque Regular';font-weight:700;text-transform:uppercase;font-size:14px">CHECK</span>
+    <small>1× · #90c1cf · radius 0px</small></div>
+    <div class="btn-sample"><span style="background:#d3edf4;color:#000000;border-radius:2px;font-family:'Brandon Grotesque Regular';font-weight:600;text-transform:uppercase;font-size:14px">BUY NOW</span>
+    <small>1× · #d3edf4 · radius 2px</small></div></div>
+
+  <h2>Logo and icon files</h2>
+  <p class="lede">The files the site actually serves, on light and dark. Downloaded to <code>audit/logos/</code>.</p>
+  <div class="logos">
+    <figure class="logo"><div class="lw"><img src="logos/img-1.png" alt=""></div><div class="ld"><img src="logos/img-1.png" alt=""></div>
+      <figcaption>img · png · shown at 95×65 · header</figcaption></figure>
+    <figure class="logo"><div class="lw"><img src="logos/icon-2.png" alt=""></div><div class="ld"><img src="logos/icon-2.png" alt=""></div>
+      <figcaption>icon · png</figcaption></figure>
+    <figure class="logo"><div class="lw"><img src="logos/og-image-3.avif" alt=""></div><div class="ld"><img src="logos/og-image-3.avif" alt=""></div>
+      <figcaption>og-image · avif</figcaption></figure>
+    <figure class="logo"><div class="lw"><img src="logos/img-4.png" alt=""></div><div class="ld"><img src="logos/img-4.png" alt=""></div>
+      <figcaption>img · png · shown at 188×128 · footer</figcaption></figure>
+    <figure class="logo"><div class="lw"><img src="logos/og-image-5.avif" alt=""></div><div class="ld"><img src="logos/og-image-5.avif" alt=""></div>
+      <figcaption>og-image · avif</figcaption></figure></div>
+
+  <h2>Words</h2>
+  <p class="lede">Body copy averages 11.4 words a sentence. "We/our" appears 24 times and "you/your" 26 times; 25 exclamation marks. Button casing: Sentence case 17, UPPER CASE 14.</p>
+  <div class="copy">
+    <div><h4>Headlines</h4><ul><li>BLUE TOKAI COFFEE ROASTERS</li><li>Coffee + French Press</li><li>Cold Brew Bags</li><li>Bestsellers</li><li>New to Specialty Coffee?</li><li>Brew More. Save More!</li><li>Completely customise your subscription, in just a few clicks. You get to pick:</li><li>Happy Customers</li><li>SHOP ONLINE</li><li>ABOUT US</li></ul></div>
+    <div><h4>Buttons and calls to action</h4><ul><li>Search</li><li>Previous</li><li>Next</li><li>BUY NOW</li><li>SOLD OUT</li><li>LEARN MORE</li><li>SUBSCRIBE NOW</li><li>ADD TO CART</li><li>CHECK</li><li>The coffee I want is available but isn’t listed in the offer. What should I do?</li></ul></div>
+    
+    <div><h4>Body copy</h4><ul><li>Let's start brewing! Check beginner-friendly products to get started.</li><li>I've been drinking coffee for a year now but never tried Blue Tokai. I heard about Attikan a lot and it was worth the hype! I am not a fan of darker roasts but </li><li>SPECIAL OFFERS, BREWING TIPS &amp; RECIPES! GET AN INSIDER ACCESS TO NEW LAUNCHES, EVENTS &amp; MORE - STRAIGHT TO YOUR INBOX! (WE PROMISE NOT TO SPAM!)</li><li>As India grows into really tasting and experimenting with its coffee, we felt the need to craft a system that is truly representative of the Indian palate.</li><li>This led us to create the Flavour Guide for Indian Coffees—an artefact that takes the foundation put forth by the SCA, and builds upon it to integrate flavour a</li><li>We hope it adds to your next cup, and makes it more intuitive for you to discern and enjoy the flavours in your brews.</li><li>Specialty Coffee Concentrate. Enjoy some of our favourite coffees in five different flavours.</li><li>Freshly roasted and ground to order for a delicious cup. Explore some India's highest scoring specialty coffees, sourced from farms across India.</li><li>Make specialty coffee wherever, without equipment. Brew a great-tasting cup in just a couple of minutes, without sacrificing quality.</li><li>Want to make strong, smooth and refreshing coffee without any equipment? Just steep our cold brew bags overnight and wake up to a delightful brew that you can s</li></ul></div>
+  </div>
+</main></body></html>
