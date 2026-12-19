@@ -1,13 +1,13 @@
 {
   "site": "https://bluetokaicoffee.com",
-  "auditedAt": "2026-12-18T06:41:31.258Z",
+  "auditedAt": "2026-12-19T12:33:58.230Z",
   "pages": [
     {
       "url": "https://bluetokaicoffee.com/",
       "themeColor": "#111111",
       "colors": {
         "#000000": {
-          "text": 1968,
+          "text": 1961,
           "background": 3,
           "border": 0,
           "fill": 1
@@ -61,7 +61,7 @@
           "fill": 0
         },
         "#1c1d1d": {
-          "text": 45,
+          "text": 47,
           "background": 0,
           "border": 0,
           "fill": 0
@@ -69,6 +69,12 @@
         "#90c1cf": {
           "text": 0,
           "background": 10,
+          "border": 0,
+          "fill": 0
+        },
+        "#ffd20f": {
+          "text": 0,
+          "background": 2,
           "border": 0,
           "fill": 0
         },
@@ -81,12 +87,6 @@
         "#f8f2f2": {
           "text": 8,
           "background": 0,
-          "border": 0,
-          "fill": 0
-        },
-        "#ffd20f": {
-          "text": 0,
-          "background": 2,
           "border": 0,
           "fill": 0
         },
@@ -111,7 +111,7 @@
       },
       "fonts": {
         "Brandon Grotesque Regular": {
-          "chars": 1248,
+          "chars": 1255,
           "elements": 59,
           "weights": {
             "400": 48,
@@ -143,7 +143,7 @@
           "stack": "\"Brandon Grotesque Regular\""
         },
         "Brandon Grotesque Bold": {
-          "chars": 771,
+          "chars": 759,
           "elements": 58,
           "weights": {
             "400": 37,
@@ -189,15 +189,15 @@
         }
       },
       "fontSizes": {
-        "12": 201,
+        "12": 213,
         "13": 30,
         "14": 17,
         "15": 437,
         "16": 152,
         "17": 193,
-        "18": 303,
-        "20": 531,
-        "22": 31,
+        "18": 310,
+        "20": 505,
+        "22": 33,
         "30": 31,
         "32": 69,
         "40": 77,
@@ -312,7 +312,7 @@
           "fg": "#1c1d1d",
           "bg": "#d3edf4",
           "large": false,
-          "chars": 31,
+          "chars": 33,
           "sample": "2,349",
           "selector": "span.change-price"
         },
@@ -325,20 +325,20 @@
           "selector": "a.buynowbtn"
         },
         {
+          "fg": "#000000",
+          "bg": "#ffd20f",
+          "large": false,
+          "chars": 18,
+          "sample": "Limited Release",
+          "selector": "span.custom-newlaunch"
+        },
+        {
           "fg": "#f8f2f2",
           "bg": "#f45050",
           "large": false,
           "chars": 8,
           "sample": "Sold Out",
           "selector": "div.grid-product__tag"
-        },
-        {
-          "fg": "#000000",
-          "bg": "#ffd20f",
-          "large": false,
-          "chars": 6,
-          "sample": "New",
-          "selector": "span.custom-newlaunch"
         },
         {
           "fg": "#0e0e0e",
@@ -419,62 +419,62 @@
           "padding": "0px 0px"
         },
         {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
           "text": "SOLD OUT",
-          "color": "#ffffff",
-          "background": "#90c1cf",
-          "radius": "0px",
-          "font": "Brandon Grotesque Bold",
-          "size": 16,
-          "weight": 400,
-          "transform": "none",
-          "padding": "0px 0px"
-        },
-        {
-          "text": "BUY NOW",
-          "color": "#ffffff",
-          "background": "#90c1cf",
-          "radius": "0px",
-          "font": "Brandon Grotesque Bold",
-          "size": 16,
-          "weight": 400,
-          "transform": "none",
-          "padding": "0px 0px"
-        },
-        {
-          "text": "BUY NOW",
-          "color": "#ffffff",
-          "background": "#90c1cf",
-          "radius": "0px",
-          "font": "Brandon Grotesque Bold",
-          "size": 16,
-          "weight": 400,
-          "transform": "none",
-          "padding": "0px 0px"
-        },
-        {
-          "text": "BUY NOW",
-          "color": "#ffffff",
-          "background": "#90c1cf",
-          "radius": "0px",
-          "font": "Brandon Grotesque Bold",
-          "size": 16,
-          "weight": 400,
-          "transform": "none",
-          "padding": "0px 0px"
-        },
-        {
-          "text": "BUY NOW",
-          "color": "#ffffff",
-          "background": "#90c1cf",
-          "radius": "0px",
-          "font": "Brandon Grotesque Bold",
-          "size": 16,
-          "weight": 400,
-          "transform": "none",
-          "padding": "0px 0px"
-        },
-        {
-          "text": "BUY NOW",
           "color": "#ffffff",
           "background": "#90c1cf",
           "radius": "0px",
@@ -559,6 +559,14 @@
           "width": 95,
           "height": 65,
           "where": "header"
+        },
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=360",
+          "alt": "",
+          "width": 188,
+          "height": 128,
+          "where": "footer"
         },
         {
           "kind": "icon",
@@ -775,22 +783,21 @@
         "https://bluetokaicoffee.com/products/plum-cake-350-gm",
         "https://bluetokaicoffee.com/collections/bestsellers/products/better-together-gift-set",
         "https://bluetokaicoffee.com/products/better-together-gift-set",
-        "https://bluetokaicoffee.com/collections/bestsellers/products/open-hearts-gift-set",
-        "https://bluetokaicoffee.com/products/open-hearts-gift-set",
-        "https://bluetokaicoffee.com/collections/bestsellers/products/elkhill-estate",
-        "https://bluetokaicoffee.com/products/elkhill-estate",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/plum-cake-350-gm",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/vintage-natural-msp-stanmore-estate",
+        "https://bluetokaicoffee.com/products/vintage-natural-msp-stanmore-estate",
         "https://bluetokaicoffee.com/collections/bestsellers/products/sea-salt-mocha-drop-specialty-coffee-concentrate",
         "https://bluetokaicoffee.com/products/sea-salt-mocha-drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/elkhill-estate",
+        "https://bluetokaicoffee.com/products/elkhill-estate",
         "https://bluetokaicoffee.com/collections/bestsellers/products/vienna-dark-roast-easy-pour-coffee-sachets",
         "https://bluetokaicoffee.com/products/vienna-dark-roast-easy-pour-coffee-sachets",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/open-hearts-gift-set",
+        "https://bluetokaicoffee.com/products/open-hearts-gift-set",
         "https://bluetokaicoffee.com/collections/bestsellers/products/cold-brew-bag-bold",
         "https://bluetokaicoffee.com/products/cold-brew-bag-bold",
         "https://bluetokaicoffee.com/collections/bestsellers/products/french-roast-easy-pour-coffee-sachets",
         "https://bluetokaicoffee.com/products/french-roast-easy-pour-coffee-sachets",
-        "https://bluetokaicoffee.com/collections/bestsellers/products/signature-drop-specialty-coffee-concentrate",
-        "https://bluetokaicoffee.com/products/signature-drop-specialty-coffee-concentrate",
-        "https://bluetokaicoffee.com/collections/bestsellers/products/monsoon-malabar",
-        "https://bluetokaicoffee.com/products/monsoon-malabar",
         "https://bluetokaicoffee.com/collections/subscriptions/",
         "https://bluetokaicoffee.com/pages/privacy-policy",
         "https://bluetokaicoffee.com/pages/tracking",
@@ -804,7 +811,7 @@
         "https://bluetokaicoffee.com/pages/our-presence",
         "https://bluetokaicoffee.com/blogs/learn"
       ],
-      "elementsScanned": 1324,
+      "elementsScanned": 1321,
       "name": "home",
       "screens": {
         "desktop": "screens/home-desktop.jpg",
@@ -3542,23 +3549,9 @@
       "where": "header",
       "page": "home",
       "file": "logos/img-1.png",
-      "format": "png"
-    },
-    {
-      "kind": "icon",
-      "src": "https://bluetokaicoffee.com/cdn/shop/files/faveconnew_32x32.png?v=1708418918",
-      "rel": "shortcut icon",
-      "sizes": "",
-      "page": "home",
-      "file": "logos/icon-2.png",
-      "format": "png"
-    },
-    {
-      "kind": "og-image",
-      "src": "http://bluetokaicoffee.com/cdn/shop/files/og-image_fb86e907-95f5-4bce-a80f-c940e284474d.jpg?v=1692794605",
-      "page": "home",
-      "file": "logos/og-image-3.avif",
-      "format": "avif"
+      "format": "png",
+      "servedAs": "jxl",
+      "natural": "95x65"
     },
     {
       "kind": "img",
@@ -3567,16 +3560,40 @@
       "width": 188,
       "height": 128,
       "where": "footer",
-      "page": "indian-flavour-wheel",
-      "file": "logos/img-4.png",
-      "format": "png"
+      "page": "home",
+      "file": "logos/img-2.png",
+      "format": "png",
+      "servedAs": "jxl",
+      "natural": "188x128"
+    },
+    {
+      "kind": "icon",
+      "src": "https://bluetokaicoffee.com/cdn/shop/files/faveconnew_32x32.png?v=1708418918",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "page": "home",
+      "file": "logos/icon-3.png",
+      "format": "png",
+      "servedAs": "jxl",
+      "natural": "32x32"
+    },
+    {
+      "kind": "og-image",
+      "src": "http://bluetokaicoffee.com/cdn/shop/files/og-image_fb86e907-95f5-4bce-a80f-c940e284474d.jpg?v=1692794605",
+      "page": "home",
+      "file": "logos/og-image-4.png",
+      "format": "png",
+      "servedAs": "avif",
+      "natural": "1200x630"
     },
     {
       "kind": "og-image",
       "src": "http://bluetokaicoffee.com/cdn/shop/files/Vienna-French-Press-Lifestyle_edit.jpg?v=1746773283",
       "page": "coffee-french-press",
-      "file": "logos/og-image-5.avif",
-      "format": "avif"
+      "file": "logos/og-image-5.png",
+      "format": "png",
+      "servedAs": "avif",
+      "natural": "900x1200"
     }
   ],
   "analysis": {
@@ -3757,11 +3774,11 @@
           "l": 0,
           "c": 0,
           "h": 0,
-          "score": 637.2,
-          "share": 34.2,
+          "score": 636.85,
+          "share": 34.1,
           "neutral": true,
           "roles": {
-            "text": 10784,
+            "text": 10777,
             "background": 18,
             "border": 2,
             "fill": 19
@@ -3770,7 +3787,7 @@
             {
               "hex": "#000000",
               "roles": {
-                "text": 10784,
+                "text": 10777,
                 "background": 18,
                 "border": 2,
                 "fill": 19
@@ -4019,11 +4036,11 @@
           "l": 0.22967040083445914,
           "c": 0.0015223751437982722,
           "h": 197.05069939198265,
-          "score": 3.5,
+          "score": 3.6,
           "share": 0.2,
           "neutral": true,
           "roles": {
-            "text": 70,
+            "text": 72,
             "background": 0,
             "border": 0,
             "fill": 0
@@ -4032,7 +4049,7 @@
             {
               "hex": "#1c1d1d",
               "roles": {
-                "text": 70,
+                "text": 72,
                 "background": 0,
                 "border": 0,
                 "fill": 0
@@ -4377,7 +4394,7 @@
           "fg": "#1c1d1d",
           "bg": "#d3edf4",
           "large": false,
-          "chars": 31,
+          "chars": 33,
           "sample": "2,349",
           "selector": "span.change-price",
           "pages": [
@@ -4443,6 +4460,20 @@
           "ratio": 2.59,
           "need": 4.5,
           "pass": false
+        },
+        {
+          "fg": "#000000",
+          "bg": "#ffd20f",
+          "large": false,
+          "chars": 18,
+          "sample": "Limited Release",
+          "selector": "span.custom-newlaunch",
+          "pages": [
+            "home"
+          ],
+          "ratio": 14.48,
+          "need": 4.5,
+          "pass": true
         },
         {
           "fg": "#90c1cf",
@@ -4531,20 +4562,6 @@
         },
         {
           "fg": "#000000",
-          "bg": "#ffd20f",
-          "large": false,
-          "chars": 6,
-          "sample": "New",
-          "selector": "span.custom-newlaunch",
-          "pages": [
-            "home"
-          ],
-          "ratio": 14.48,
-          "need": 4.5,
-          "pass": true
-        },
-        {
-          "fg": "#000000",
           "bg": "#fffaf0",
           "large": true,
           "chars": 4,
@@ -4573,13 +4590,13 @@
         }
       ],
       "failing": 8,
-      "textChars": 7071
+      "textChars": 7085
     },
     "typography": {
       "families": [
         {
           "family": "Brandon Grotesque Regular",
-          "chars": 7381,
+          "chars": 7388,
           "elements": 270,
           "weights": {
             "100": 1,
@@ -4617,13 +4634,13 @@
             "b": 1
           },
           "stack": "\"Brandon Grotesque Regular\"",
-          "share": 65.1,
+          "share": 65.2,
           "system": false,
           "icon": false
         },
         {
           "family": "Brandon Grotesque Bold",
-          "chars": 2454,
+          "chars": 2442,
           "elements": 187,
           "weights": {
             "400": 154,
@@ -4654,7 +4671,7 @@
             "label": 1
           },
           "stack": "\"Brandon Grotesque Bold\"",
-          "share": 21.6,
+          "share": 21.5,
           "system": false,
           "icon": false
         },
@@ -4720,7 +4737,7 @@
             "Brandon Grotesque Bold",
             "Brandon Grotesque Medium"
           ],
-          "chars": 10996,
+          "chars": 10991,
           "share": 96.9,
           "system": false
         },
@@ -4754,15 +4771,15 @@
       ],
       "sizeUse": {
         "10": 554,
-        "12": 1292,
+        "12": 1304,
         "13": 180,
         "14": 681,
         "15": 1743,
         "16": 889,
         "17": 424,
-        "18": 1155,
-        "20": 2417,
-        "22": 59,
+        "18": 1162,
+        "20": 2391,
+        "22": 61,
         "24": 9,
         "26": 1360,
         "28": 77,
@@ -5192,7 +5209,7 @@
           "bg": "#d3edf4",
           "ratio": 13.83,
           "pass": true,
-          "chars": 40
+          "chars": 42
         },
         {
           "fg": "#424040",

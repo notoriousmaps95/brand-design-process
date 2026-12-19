@@ -24,7 +24,7 @@ How the updated brand reaches the live site (https://bluetokaicoffee.com) withou
 | 7 | Beyond the site | App, email templates, social templates. Packaging unchanged (keep). | Outside the site | Matches the brand book |
 
 ## 2. Quality checks after each phase
-- Re-run `npm run audit -- blue-tokai` and compare with the first audit (16 issues on 2026-12-18; should go down, never up).
+- Re-run `npm run audit -- blue-tokai` and compare with the first audit (16 issues on 2026-12-19; should go down, never up).
 - Check home, a product page, cart and checkout on desktop and mobile.
 - Check page speed did not drop.
 

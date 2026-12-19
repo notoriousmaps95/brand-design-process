@@ -1,0 +1,316 @@
+{
+  "prospect": "Blue Tokai Coffee Roasters",
+  "docType": "Brand and website audit",
+  "kicker": "Brand consistency and accessibility audit",
+  "h1": "Blue Tokai has a brand people know. [The website is quietly letting it down.]",
+  "sub": "The main BUY NOW button fails accessibility contrast at 1.96:1. The fix keeps your sky blue and takes one line of CSS.",
+  "summaryTitle": "A strong brand with an execution gap",
+  "lead": "Blue Tokai already has what most brands spend years building: illustrated packaging people recognise on a shelf, a warm cream and sky blue palette, one typeface (Brandon Grotesque) carrying almost all of the text, and a voice that names Indian flavour notes like tulsi, chikoo and cardamom. None of that needs to change. What we found is in the execution on the website: the same colours typed in slightly different ways, one font set up as three, sixteen text sizes, a logo served only as a small image, and a buy button many customers will struggle to read.",
+  "stats": [
+    {
+      "value": "6",
+      "label": "pages audited"
+    },
+    {
+      "value": "26",
+      "label": "distinct colour values in use"
+    },
+    {
+      "value": "16",
+      "label": "different text sizes"
+    },
+    {
+      "value": "8",
+      "label": "text pairs failing WCAG AA"
+    },
+    {
+      "value": "3",
+      "label": "styles for one BUY NOW button"
+    }
+  ],
+  "urgent": "**BUY NOW is white on sky blue at 1.96:1.** The accessibility standard (WCAG 2.1 AA) asks for 4.5:1. It is the button on 8 product cards on the home page and 3 on the cold brew collection, the place where a visitor decides to buy.",
+  "quickWin": "**Make the button text black and keep the sky blue.** Black on `#90c1cf` is 10.7:1, more than double the requirement, and the buttons still look like Blue Tokai. It is one change in the theme.",
+  "findingsTitle": "Six findings, ordered by what affects customers first",
+  "findings": [
+    {
+      "title": "The main buy button is hard to read",
+      "severity": "crit",
+      "body": "Low contrast text is harder for everyone to read on a phone in daylight, and for many people with low vision it is unreadable. This is the most important button on the site.",
+      "evidence": [
+        "BUY NOW: white `#ffffff` on sky blue `#90c1cf`, contrast **1.96:1**. WCAG 2.1 AA needs 4.5:1.",
+        "Seen on 8 product cards on the home page and 3 on /collections/cold-brew-coffee-bags."
+      ],
+      "figure": {
+        "type": "image",
+        "src": "audit/evidence-contrast.jpg",
+        "caption": "Home page, Bestsellers. Boxed: buttons whose text fails WCAG AA contrast (1)."
+      },
+      "fix": "Keep the sky blue, change the label to black (10.7:1). Same colours, same layout, readable for everyone."
+    },
+    {
+      "title": "Seven more pieces of text fail contrast",
+      "severity": "high",
+      "body": "Most of these are light blue text on white or cream. Two of them are a phone number and a download link that a customer actively needs.",
+      "evidence": [
+        "Phone number on /pages/contact: `#8ccdde` on cream `#fff9ef`, **1.68:1**.",
+        "\"DOWNLOAD THE DIGITAL VERSION\" on /pages/indian-flavour-wheel: `#8ccdde` on white, **1.76:1**.",
+        "\"GRIND GUIDE\" on the French press product page: `#90c1cf` on white, **1.96:1**. Discount badge \"27%\": white on teal `#11b1c5`, **2.59:1**.",
+        "\"Sold Out\" tag on the home page: `#f8f2f2` on coral `#f45050`, **3.11:1**. \"read more\" on the cold brew page: `#12b1c5` on white, **2.59:1**. Review stars: `#fadb29` on cream, **1.32:1**."
+      ],
+      "figure": {
+        "type": "buttons",
+        "items": [
+          {
+            "label": "Today",
+            "text": "BUY NOW",
+            "bg": "#90c1cf",
+            "fg": "#ffffff",
+            "note": "1.96:1, fails"
+          },
+          {
+            "label": "Proposed",
+            "text": "BUY NOW",
+            "bg": "#90c1cf",
+            "fg": "#000000",
+            "note": "10.7:1, passes"
+          },
+          {
+            "label": "Text links today",
+            "text": "GRIND GUIDE",
+            "bg": "#ffffff",
+            "fg": "#90c1cf",
+            "note": "1.96:1, fails"
+          },
+          {
+            "label": "Text links proposed",
+            "text": "GRIND GUIDE",
+            "bg": "#ffffff",
+            "fg": "#526e76",
+            "note": "5.45:1, passes"
+          }
+        ]
+      },
+      "fix": "One darker blue for text links (`#526e76`, 5.45:1 on white), sky blue kept for buttons and backgrounds, and a deeper coral behind \"Sold out\" (`#b33637`, 6.0:1)."
+    },
+    {
+      "title": "Brandon Grotesque is set up as three fonts, with the wrong weights",
+      "severity": "high",
+      "body": "The site loads \"Brandon Grotesque Regular\", \"Brandon Grotesque Bold\" and \"Brandon Grotesque Medium\" as three separate font families instead of one family with three weights. Whether text comes out bold depends on which name a developer typed, and the browser can fake bold on top of an already bold file.",
+      "evidence": [
+        "In the theme's font setup, the Bold file is declared as weight 450 and the Black file as 500. Bold is normally 700 and Black 900.",
+        "Brandon Grotesque carries about 97% of the text we measured, so this touches almost every page."
+      ],
+      "fix": "Declare one family, \"Brandon Grotesque\", with the real weights 400, 500 and 700. Brandon Grotesque is a commercial typeface, so we would also confirm the web licence covers how it is hosted today."
+    },
+    {
+      "title": "Two typefaces and sixteen sizes for headings",
+      "severity": "med",
+      "body": "Some page titles use a serif (Cormorant) and others use Brandon Grotesque, and text appears in 16 different sizes. Each choice was probably reasonable on its own day; together they make pages feel assembled rather than designed.",
+      "evidence": [
+        "Cormorant: \"Bestsellers\" on the home page, \"Coffee + French Press\" (product title) and \"Cold Brew Bags\" (collection title). Brandon Grotesque Bold sets the other 17 section headings we measured.",
+        "Text sizes in use: 10, 12, 13, 14, 15, 16, 17, 18, 20, 22, 26, 28, 30, 32, 40 and 60 px."
+      ],
+      "figure": {
+        "type": "image",
+        "src": "audit/evidence-font.jpg",
+        "caption": "Home page. Boxed: headings set in Cormorant (1), next to product names set in Brandon Grotesque."
+      },
+      "fix": "Brandon Grotesque Bold for every heading, and an 8-step type scale that replaces the 16 sizes."
+    },
+    {
+      "title": "The logo is a small image with no dark version",
+      "severity": "med",
+      "body": "The header logo is a raster image, not a vector, so it cannot be sharp on high-resolution screens or reused cleanly in print or on dark backgrounds.",
+      "evidence": [
+        "Header logo: a 95 × 65 pixel image, displayed at 95 × 65, so high-resolution phone and laptop screens stretch it to twice its pixels.",
+        "No SVG version, no light version for dark sections, and no Apple touch icon (the icon a phone uses when someone saves the site to their home screen). The favicon is a 32 × 32 image."
+      ],
+      "figure": {
+        "type": "logo",
+        "src": "audit/logos/img-2.png",
+        "caption": "The logo file the site serves, on white and on black."
+      },
+      "fix": "Your designer's master file (AI, EPS, PDF or SVG) turned into SVG logos for light and dark backgrounds, plus favicon and touch icon sizes. We would not redraw the mark."
+    },
+    {
+      "title": "The same colours, typed in several different ways",
+      "severity": "med",
+      "body": "We counted 26 distinct colour values on six pages. Most are tiny variations of the same five colours, which makes the site harder to update and slowly pulls it off brand.",
+      "evidence": [
+        "Sky blue in four versions plus a separate teal. Cream in two. Pale blue panel colour in two. Near-black in four.",
+        "BUY NOW alone appears in three styles: white on sky blue with square corners, grey on pale blue, and black on pale blue in a heavier weight."
+      ],
+      "figure": {
+        "type": "swatches",
+        "groups": [
+          {
+            "label": "Sky blue and teal",
+            "hex": [
+              "#90c1cf",
+              "#9bc7d4",
+              "#89cadc",
+              "#8ccdde",
+              "#11b1c5"
+            ]
+          },
+          {
+            "label": "Cream",
+            "hex": [
+              "#fff9ef",
+              "#fffaf0"
+            ]
+          },
+          {
+            "label": "Pale blue panels",
+            "hex": [
+              "#d2ecf3",
+              "#d3edf4"
+            ]
+          }
+        ]
+      },
+      "fix": "Five named colours (black, white, cream, sky blue, pale blue) plus one link blue and one sale coral, saved as theme variables. One primary and one secondary button."
+    }
+  ],
+  "keepTitle": "Keep what customers know. Fix how it is built.",
+  "keepLead": "We sorted every part of the brand by two questions: do customers already recognise it, and does it work on the site today?",
+  "keep": [
+    {
+      "element": "Logo",
+      "today": "Wordmark and mark, PNG only",
+      "decision": "fix",
+      "plan": "Keep the mark exactly. Make vector files, a dark version and app icons."
+    },
+    {
+      "element": "Colours",
+      "today": "Black, white, cream, sky blue, pale blue; 26 values",
+      "decision": "fix",
+      "plan": "Keep all five. Merge the variations. Black text on sky blue."
+    },
+    {
+      "element": "Typeface",
+      "today": "Brandon Grotesque, plus Cormorant for some titles",
+      "decision": "fix",
+      "plan": "Brandon only, set up as one family, 8 sizes."
+    },
+    {
+      "element": "Packaging and illustration",
+      "today": "Illustrated bags and boxes",
+      "decision": "keep",
+      "plan": "No change. This is your strongest asset."
+    },
+    {
+      "element": "Voice",
+      "today": "Warm, expert, Indian flavour notes",
+      "decision": "keep",
+      "plan": "Keep. Add simple casing rules for headings and buttons."
+    },
+    {
+      "element": "Buttons and spacing",
+      "today": "Three BUY NOW styles, five corner radii",
+      "decision": "fix",
+      "plan": "One primary, one secondary, two corner styles."
+    }
+  ],
+  "levels": [
+    {
+      "name": "Tidy up",
+      "recommended": true,
+      "text": "Nothing customers would call new. Fix readability, consolidate colours, type and buttons, and document it all."
+    },
+    {
+      "name": "Refresh",
+      "text": "Same brand, visibly sharper: new type scale and layout patterns across the site. Announced lightly."
+    },
+    {
+      "name": "Full rebrand",
+      "text": "A new identity. Not what Blue Tokai needs: it would throw away recognition you have already earned."
+    }
+  ],
+  "levelWhy": "We recommend a **tidy up**. Every problem we found is in the execution, not the identity, so it can be fixed without a relaunch and without customers noticing anything except a site that is easier to read and buy from.",
+  "baTitle": "Same site, same brand, fixed",
+  "baLead": "We applied the fixes to your live pages in our own browser: black text on the sky blue buttons, merged colours, Brandon Grotesque for every heading and the 8-step type scale. Nothing on your site was changed. Layout, photography and copy are untouched.",
+  "beforeAfter": [
+    {
+      "before": "before-after/before-0-desktop.jpg",
+      "after": "before-after/after-0-desktop.jpg",
+      "cropTop": 1310,
+      "cropHeight": 640,
+      "caption": "Home page, Bestsellers. The heading moves from Cormorant to Brandon Grotesque and the BUY NOW labels become readable."
+    },
+    {
+      "before": "before-after/before-1-desktop.jpg",
+      "after": "before-after/after-1-desktop.jpg",
+      "cropTop": 80,
+      "cropHeight": 520,
+      "caption": "Product page. The title matches the rest of the brand and \"GRIND GUIDE\" becomes readable.",
+      "sideBySide": true
+    }
+  ],
+  "planTitle": "Three weeks, shipped in small safe steps",
+  "plan": [
+    {
+      "when": "Week 1",
+      "what": "Colour variables in the theme, black text on sky blue buttons, darker link blue and sale coral. Brandon Grotesque set up as one family.",
+      "result": "A re-run of this audit shows zero failing contrast pairs."
+    },
+    {
+      "when": "Week 2",
+      "what": "8-step type scale, Brandon for every heading, vector logo for light and dark, favicon and touch icon.",
+      "result": "Text sizes drop from 16 to 8; the logo is sharp on every screen."
+    },
+    {
+      "when": "Week 3",
+      "what": "One primary and one secondary button, spacing tidy up, casing rules for headings and buttons. A short brand guide for your team.",
+      "result": "One BUY NOW style site-wide; a guide your team and agencies can follow."
+    }
+  ],
+  "deliverables": [
+    "Theme changes on a duplicate theme for you to preview, then publish.",
+    "Logo files in SVG and PNG for light and dark backgrounds.",
+    "A colour and type reference (design tokens and a Figma library) and a short brand guide.",
+    "A follow-up audit after launch, with the numbers on this page re-measured."
+  ],
+  "needs": [
+    "The master logo file from your designer (AI, EPS, PDF or SVG).",
+    "Your Brandon Grotesque licence details, or who bought it.",
+    "Collaborator access to the Shopify store, so we work on a duplicate theme.",
+    "One person who can approve changes."
+  ],
+  "cta": {
+    "title": "Want to see it on your own staging theme?",
+    "text": "Reply and we will set up the week 1 fixes on a duplicate theme so you can compare it side by side with the live site."
+  },
+  "method": [
+    "We loaded six pages in a desktop browser (Chromium, 1440 px wide), and the home page again at 390 px wide as a phone: home, the Indian flavour wheel, all products, the Coffee + French Press product page, contact, and the cold brew collection.",
+    "For every visible element we read the colours, font, size, spacing and corner radius the browser actually rendered, and checked each text colour against its real background with the WCAG 2.1 contrast formula.",
+    "Logo files and icons are the files your site serves. The before and after images were made by applying the proposed colours and fonts to your live pages in our browser only."
+  ],
+  "notVerified": [
+    "Packaging, cafés, the app, emails and social: not part of this audit. Ask us to include them.",
+    "A few third-party widgets (chat, reviews, analytics) did not load in our audit browser, so their styling is not counted.",
+    "Your font licence terms and whether a vector logo already exists internally.",
+    "Sales or conversion impact: we have not seen your analytics, so we do not claim a number."
+  ],
+  "evidence": [
+    {
+      "id": "contrast",
+      "url": "https://bluetokaicoffee.com/",
+      "kind": "contrast",
+      "contains": "buy now",
+      "max": 6,
+      "padTop": 330,
+      "padBottom": 40
+    },
+    {
+      "id": "font",
+      "url": "https://bluetokaicoffee.com/",
+      "kind": "font",
+      "family": "Cormorant",
+      "contains": "bestsellers",
+      "max": 1,
+      "padTop": 40,
+      "padBottom": 500
+    }
+  ]
+}

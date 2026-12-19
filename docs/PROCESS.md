@@ -45,7 +45,11 @@ npm run audit -- acme --reanalyse        # rebuild the report from audit.json wi
 # copy kept colours and fonts from audit/proposed-brand.json into brand.json, then palette, type-scale, check, build
 # fill brand.json "migration": old site hex -> token (or {text, background, border}), "textOn", fonts -> role
 npm run before-after -- acme https://acme.example/ https://acme.example/products/x
+# optional, for a prospect: copy templates/pitch.json to brands/acme/pitch.json, write the copy, then
+npm run pitch -- acme --capture          # pitch.html and build/acme-pitch.pdf in the agency's house style
 ```
+
+**Prospect pitch.** The same audit doubles as a sales document. `npm run pitch` builds an A4 audit pitch (summary, numbered findings with boxed screenshots of the live site, keep, fix or replace, before and after, a three-week plan and a call to action) in the agency's house style from `agency/agency.json`. Copy rules: strengths first, exact observed values, no em or en dashes, no sales-impact claims without analytics.
 
 Worked example: `brands/blue-tokai/` (a process test on a real site, not a client).
 

@@ -6,7 +6,7 @@ The existing-brand track starts here instead of at a blank-page brief. We read w
 
 - **Live site:** https://bluetokaicoffee.com (Shopify)
 - **Audit data:** `audit/report.html` (show this to the client), `audit/audit.json`, `audit/screens/`, `audit/logos/`
-- **Run:** `npm run audit -- blue-tokai` on 2026-12-18: home, flavour wheel, all products, a product page, contact, cold brew collection.
+- **Run:** `npm run audit -- blue-tokai` on 2026-12-19 (first run 2026-12-18, same results): home, flavour wheel, all products, a product page, contact, cold brew collection.
 
 ## 1. What we found
 - **Colour:** A clear, recognisable palette: black type on white and a warm cream (`#fff9ef`), with a soft sky blue (`#90c1cf`) for buttons and a pale mist blue (`#d2ecf3`) for panels. 26 distinct colour values in use. The blue exists in four near-identical versions (`#90c1cf`, `#9bc7d4`, `#89cadc`, `#8ccdde`) plus a separate teal (`#11b1c5`) for discount badges and links. Cream is typed two ways (`#fff9ef`, `#fffaf0`), near-black three ways.

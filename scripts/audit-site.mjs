@@ -164,10 +164,27 @@ try {
           const res = await dl.goto(logo.src, { timeout: 20000 });
           if (res && res.ok()) {
             const type = res.headers()['content-type'] || '';
-            const ext = (type.match(/image\/(svg|png|jpe?g|webp|gif|x-icon|vnd\.microsoft\.icon|avif)/)?.[1] || path.extname(new URL(logo.src).pathname).slice(1) || 'bin').replace('x-icon', 'ico').replace('vnd.microsoft.icon', 'ico').replace('svg', 'svg');
-            const file = `logos/${logo.kind}-${n}.${ext}`;
-            fs.writeFileSync(path.join(out, file), await res.body());
-            entry.file = file; entry.format = ext;
+            if (/svg/.test(type)) {
+              const file = `logos/${logo.kind}-${n}.svg`;
+              fs.writeFileSync(path.join(out, file), await res.body());
+              entry.file = file; entry.format = 'svg';
+            } else {
+              // CDNs send whatever the browser accepts (JPEG XL, AVIF, WebP). Re-encode as PNG so any tool can open it.
+              const png = await dl.evaluate(async () => {
+                const img = document.querySelector('img');
+                if (!img) return null;
+                await img.decode().catch(() => {});
+                const c = document.createElement('canvas');
+                c.width = img.naturalWidth; c.height = img.naturalHeight;
+                c.getContext('2d').drawImage(img, 0, 0);
+                return { data: c.toDataURL('image/png').split(',')[1], width: img.naturalWidth, height: img.naturalHeight };
+              });
+              if (png) {
+                const file = `logos/${logo.kind}-${n}.png`;
+                fs.writeFileSync(path.join(out, file), Buffer.from(png.data, 'base64'));
+                entry.file = file; entry.format = 'png'; entry.servedAs = type.replace('image/', ''); entry.natural = `${png.width}x${png.height}`;
+              } else entry.error = 'could not decode image';
+            }
           } else entry.error = `HTTP ${res ? res.status() : 'no response'}`;
         } catch (err) { entry.error = err.message.split('\n')[0]; }
       }
