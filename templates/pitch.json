@@ -1,0 +1,140 @@
+{
+  "_howto": "Copy to brands/<slug>/pitch.json after npm run audit and npm run before-after. Write for the prospect: name their real strengths first, lead with what affects customers, quote exact observed values and where you saw them. No em or en dashes. Every number must come from audit/audit.json or AUDIT.md. Run npm run pitch -- <slug> --capture.",
+  "prospect": "Prospect legal or trading name",
+  "docType": "Brand and website audit",
+  "kicker": "Brand consistency and accessibility audit",
+  "h1": "<Prospect> has a brand people know. [The website is quietly letting it down.]",
+  "sub": "The sharpest finding in one sentence, with the exact number.",
+  "summaryTitle": "A strong brand with an execution gap",
+  "lead": "Two or three sentences on genuine strengths, then the gap.",
+  "stats": [
+    {
+      "value": "6",
+      "label": "pages audited"
+    },
+    {
+      "value": "",
+      "label": "distinct colour values in use"
+    },
+    {
+      "value": "",
+      "label": "different text sizes"
+    },
+    {
+      "value": "",
+      "label": "text pairs failing WCAG AA"
+    },
+    {
+      "value": "",
+      "label": "a fifth number from the audit"
+    }
+  ],
+  "urgent": "**The one thing that cannot wait.** Exact value, standard, where it appears.",
+  "quickWin": "**The fastest win.** What changes, the new value, why it keeps the brand.",
+  "findingsTitle": "Findings, ordered by what affects customers first",
+  "findings": [
+    {
+      "title": "Plain-language title",
+      "severity": "crit | high | med",
+      "body": "Why it matters to customers.",
+      "evidence": [
+        "Exact observation with page and value."
+      ],
+      "figure": {
+        "type": "image | buttons | swatches | logo | sizes",
+        "src": "audit/evidence-contrast.jpg",
+        "caption": ""
+      },
+      "fix": "What we would do."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "contrast",
+      "url": "https://their-site.com/",
+      "kind": "contrast",
+      "contains": "text on the button",
+      "max": 6,
+      "padTop": 300,
+      "padBottom": 40
+    },
+    {
+      "id": "font",
+      "url": "https://their-site.com/",
+      "kind": "font",
+      "family": "Stray font family",
+      "max": 1,
+      "padTop": 40,
+      "padBottom": 400
+    }
+  ],
+  "keepTitle": "Keep what customers know. Fix how it is built.",
+  "keepLead": "We sorted every part of the brand by two questions: do customers already recognise it, and does it work on the site today?",
+  "keep": [
+    {
+      "element": "Logo",
+      "today": "",
+      "decision": "keep | fix | replace",
+      "plan": ""
+    }
+  ],
+  "levels": [
+    {
+      "name": "Tidy up",
+      "recommended": true,
+      "text": "Nothing customers would call new. Fix readability, consolidate colours, type and buttons, and document it all."
+    },
+    {
+      "name": "Refresh",
+      "text": "Same brand, visibly sharper: new type scale and layout patterns across the site. Announced lightly."
+    },
+    {
+      "name": "Full rebrand",
+      "text": "A new identity. Only when recognition is low or the brand works against the strategy."
+    }
+  ],
+  "levelWhy": "Why this level, from AUDIT.md section 3.",
+  "baTitle": "Same site, same brand, fixed",
+  "baLead": "What the before and after applies, and that nothing on the live site changed.",
+  "beforeAfter": [
+    {
+      "before": "before-after/before-0-desktop.jpg",
+      "after": "before-after/after-0-desktop.jpg",
+      "cropTop": 0,
+      "cropHeight": 700,
+      "caption": ""
+    }
+  ],
+  "planTitle": "Three weeks, shipped in small safe steps",
+  "plan": [
+    {
+      "when": "Week 1",
+      "what": "",
+      "result": "How the client can measure it."
+    }
+  ],
+  "deliverables": [
+    ""
+  ],
+  "needs": [
+    "The master logo file",
+    "Font licence details",
+    "Access to a staging or duplicate theme",
+    "One person who can approve changes"
+  ],
+  "cta": {
+    "title": "Want to see it on your own staging site?",
+    "text": "Reply and we will set up the first fixes on a copy of your site."
+  },
+  "method": [
+    "Pages audited, browser and width.",
+    "What was measured and against which standard.",
+    "Where the before and after came from."
+  ],
+  "notVerified": [
+    "Anything outside the website, unless audited.",
+    "Widgets that did not load.",
+    "Licences and source files.",
+    "Sales impact, unless you have their analytics."
+  ]
+}

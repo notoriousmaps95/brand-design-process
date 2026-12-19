@@ -6,7 +6,8 @@ import { brandDir, readJson } from './lib.mjs';
 const dir = brandDir(process.argv[2]);
 const brand = readJson(path.join(dir, 'brand.json'));
 const tokens = readJson(path.join(dir, 'tokens', 'color.json'));
-const get = (ref) => ref.split('.').reduce((o, k) => o?.[k], tokens)?.$value?.hex;
+// A pair entry is a token reference (color.blue.700) or a literal hex (#ffffff), handy for colours kept from an existing site.
+const get = (ref) => (ref.startsWith('#') ? ref : ref.split('.').reduce((o, k) => o?.[k], tokens)?.$value?.hex);
 
 let failed = 0;
 for (const [fgRef, bgRef] of brand.contrastPairs) {

@@ -1,0 +1,5267 @@
+{
+  "site": "https://bluetokaicoffee.com",
+  "auditedAt": "2026-12-19T12:33:58.230Z",
+  "pages": [
+    {
+      "url": "https://bluetokaicoffee.com/",
+      "themeColor": "#111111",
+      "colors": {
+        "#000000": {
+          "text": 1961,
+          "background": 3,
+          "border": 0,
+          "fill": 1
+        },
+        "#ffffff": {
+          "text": 87,
+          "background": 143,
+          "border": 0,
+          "fill": 0
+        },
+        "#f9f9f9": {
+          "text": 0,
+          "background": 0,
+          "border": 2,
+          "fill": 0
+        },
+        "#89cadc": {
+          "text": 11,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#e8e8e1": {
+          "text": 0,
+          "background": 0,
+          "border": 4,
+          "fill": 0
+        },
+        "#fff9ef": {
+          "text": 0,
+          "background": 32,
+          "border": 0,
+          "fill": 0
+        },
+        "#ededed": {
+          "text": 0,
+          "background": 0,
+          "border": 20,
+          "fill": 0
+        },
+        "#0f0f0f": {
+          "text": 0,
+          "background": 40,
+          "border": 0,
+          "fill": 0
+        },
+        "#d3edf4": {
+          "text": 0,
+          "background": 11,
+          "border": 0,
+          "fill": 0
+        },
+        "#1c1d1d": {
+          "text": 47,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#90c1cf": {
+          "text": 0,
+          "background": 10,
+          "border": 0,
+          "fill": 0
+        },
+        "#ffd20f": {
+          "text": 0,
+          "background": 2,
+          "border": 0,
+          "fill": 0
+        },
+        "#f45050": {
+          "text": 0,
+          "background": 1,
+          "border": 0,
+          "fill": 0
+        },
+        "#f8f2f2": {
+          "text": 8,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#0e0e0e": {
+          "text": 23,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#fadb29": {
+          "text": 5,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#d2ecf3": {
+          "text": 0,
+          "background": 20,
+          "border": 0,
+          "fill": 0
+        }
+      },
+      "fonts": {
+        "Brandon Grotesque Regular": {
+          "chars": 1255,
+          "elements": 59,
+          "weights": {
+            "400": 48,
+            "600": 3,
+            "700": 8
+          },
+          "sizes": {
+            "0": 4,
+            "12": 3,
+            "13": 2,
+            "14": 1,
+            "15": 25,
+            "16": 4,
+            "17": 5,
+            "18": 11,
+            "20": 1,
+            "30": 2,
+            "32": 1
+          },
+          "tags": {
+            "a": 19,
+            "span": 17,
+            "label": 3,
+            "button": 4,
+            "div": 10,
+            "p": 5,
+            "cite": 1
+          },
+          "stack": "\"Brandon Grotesque Regular\""
+        },
+        "Brandon Grotesque Bold": {
+          "chars": 759,
+          "elements": 58,
+          "weights": {
+            "400": 37,
+            "600": 9,
+            "700": 12
+          },
+          "sizes": {
+            "12": 3,
+            "14": 1,
+            "15": 12,
+            "16": 16,
+            "17": 5,
+            "18": 3,
+            "20": 9,
+            "22": 9
+          },
+          "tags": {
+            "summary": 5,
+            "a": 19,
+            "span": 16,
+            "div": 9,
+            "b": 7,
+            "h2": 2
+          },
+          "stack": "\"Brandon Grotesque Bold\""
+        },
+        "Cormorant": {
+          "chars": 144,
+          "elements": 10,
+          "weights": {
+            "400": 3,
+            "500": 7
+          },
+          "sizes": {
+            "40": 2,
+            "60": 8
+          },
+          "tags": {
+            "h2": 5,
+            "i": 5
+          },
+          "stack": "Cormorant, serif"
+        }
+      },
+      "fontSizes": {
+        "12": 213,
+        "13": 30,
+        "14": 17,
+        "15": 437,
+        "16": 152,
+        "17": 193,
+        "18": 310,
+        "20": 505,
+        "22": 33,
+        "30": 31,
+        "32": 69,
+        "40": 77,
+        "60": 67
+      },
+      "lineHeights": {
+        "1.40": 75,
+        "1.00": 8,
+        "NaN": 4,
+        "1.65": 6,
+        "1.31": 9,
+        "1.30": 9,
+        "1.19": 1,
+        "1.17": 3,
+        "2.00": 10,
+        "1.20": 2
+      },
+      "letterSpacing": {
+        "0.45px": 65,
+        "0.5px": 14,
+        "3.2px": 3,
+        "4.32px": 1,
+        "2.25px": 5,
+        "1.087px": 9,
+        "1.5px": 9,
+        "2px": 2,
+        "6px": 1,
+        "1px": 2,
+        "0.375px": 1
+      },
+      "textTransforms": {
+        "uppercase": 44,
+        "capitalize": 3
+      },
+      "spacing": {
+        "1": 4,
+        "2": 29,
+        "3": 27,
+        "4": 70,
+        "5": 18,
+        "6": 2,
+        "7": 3,
+        "8": 44,
+        "9": 1,
+        "10": 15,
+        "11": 2,
+        "12": 6,
+        "15": 65,
+        "16": 2,
+        "18": 4,
+        "20": 37,
+        "22": 4,
+        "24": 2,
+        "25": 5,
+        "26": 1,
+        "28": 3,
+        "30": 21,
+        "35": 2,
+        "40": 30,
+        "45": 2,
+        "46": 9,
+        "50": 7,
+        "55": 1,
+        "60": 5,
+        "65": 1,
+        "75": 1,
+        "80": 1,
+        "100": 1,
+        "145": 1,
+        "316": 1
+      },
+      "radii": {
+        "2": 3,
+        "20": 1,
+        "30": 1,
+        "50": 5
+      },
+      "pairs": [
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 336,
+          "sample": "Skip to content",
+          "selector": "a.in-page-link"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 137,
+          "sample": "Blue Tokai Coffee Roasters",
+          "selector": "span.visually-hidden"
+        },
+        {
+          "fg": "#89cadc",
+          "bg": "#000000",
+          "large": false,
+          "chars": 11,
+          "sample": "Get The App",
+          "selector": "a.get-app-cta"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fff9ef",
+          "large": false,
+          "chars": 357,
+          "sample": "Roasted & Ground Coffee",
+          "selector": "span"
+        },
+        {
+          "fg": "#1c1d1d",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 33,
+          "sample": "2,349",
+          "selector": "span.change-price"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#90c1cf",
+          "large": false,
+          "chars": 74,
+          "sample": "BUY NOW",
+          "selector": "a.buynowbtn"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#ffd20f",
+          "large": false,
+          "chars": 18,
+          "sample": "Limited Release",
+          "selector": "span.custom-newlaunch"
+        },
+        {
+          "fg": "#f8f2f2",
+          "bg": "#f45050",
+          "large": false,
+          "chars": 8,
+          "sample": "Sold Out",
+          "selector": "div.grid-product__tag"
+        },
+        {
+          "fg": "#0e0e0e",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 23,
+          "sample": "Learn More",
+          "selector": "a.subclickbtn"
+        },
+        {
+          "fg": "#1c1d1d",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 14,
+          "sample": "Happy",
+          "selector": "h2"
+        },
+        {
+          "fg": "#fadb29",
+          "bg": "#fff9ef",
+          "large": true,
+          "chars": 5,
+          "sample": "★★★★★",
+          "selector": "span.testimonial-stars"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#000000",
+          "large": false,
+          "chars": 13,
+          "sample": "Subscribe Now",
+          "selector": "span"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Previous",
+          "color": null,
+          "background": "#ffffff",
+          "radius": "0px",
+          "font": "Brandon Grotesque Regular",
+          "size": 0,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "Next",
+          "color": "#000000",
+          "background": "#ffffff",
+          "radius": "0px",
+          "font": "Brandon Grotesque Regular",
+          "size": 0,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "Previous",
+          "color": null,
+          "background": "image",
+          "radius": "0px",
+          "font": "Brandon Grotesque Regular",
+          "size": 0,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "SOLD OUT",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "Next",
+          "color": "#000000",
+          "background": "image",
+          "radius": "0px",
+          "font": "Brandon Grotesque Regular",
+          "size": 0,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "Learn More",
+          "color": "#0e0e0e",
+          "background": "#d3edf4",
+          "radius": "2px",
+          "font": "Brandon Grotesque Bold",
+          "size": 18,
+          "weight": 400,
+          "transform": "uppercase",
+          "padding": "10px 40px"
+        },
+        {
+          "text": "Subscribe Now",
+          "color": "#0e0e0e",
+          "background": "#d3edf4",
+          "radius": "2px",
+          "font": "Brandon Grotesque Bold",
+          "size": 18,
+          "weight": 400,
+          "transform": "uppercase",
+          "padding": "10px 40px"
+        },
+        {
+          "text": "Learn More",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "2px",
+          "font": "Brandon Grotesque Bold",
+          "size": 18,
+          "weight": 400,
+          "transform": "uppercase",
+          "padding": "8px 24px"
+        }
+      ],
+      "logos": [
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=95",
+          "alt": "",
+          "width": 95,
+          "height": 65,
+          "where": "header"
+        },
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=360",
+          "alt": "",
+          "width": 188,
+          "height": 128,
+          "where": "footer"
+        },
+        {
+          "kind": "icon",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/faveconnew_32x32.png?v=1708418918",
+          "rel": "shortcut icon",
+          "sizes": ""
+        },
+        {
+          "kind": "og-image",
+          "src": "http://bluetokaicoffee.com/cdn/shop/files/og-image_fb86e907-95f5-4bce-a80f-c940e284474d.jpg?v=1692794605"
+        }
+      ],
+      "copy": {
+        "title": "Buy Freshly Roasted Coffee Beans | Blue Tokai Coffee Roasters",
+        "metaDescription": "Blue Tokai Coffee brings you fresh single estate 100% Arabica coffee beans, roasted with care, from the best farms across India. Order yours online now!",
+        "h1": [
+          "BLUE TOKAI COFFEE ROASTERS"
+        ],
+        "h2": [
+          "Bestsellers",
+          "New to Specialty Coffee?",
+          "Brew More. Save More!",
+          "Completely customise your subscription, in just a few clicks. You get to pick:",
+          "Happy Customers",
+          "SHOP ONLINE",
+          "ABOUT US"
+        ],
+        "h3": [],
+        "buttons": [
+          "Search",
+          "Previous",
+          "Next",
+          "BUY NOW",
+          "SOLD OUT",
+          "LEARN MORE",
+          "SUBSCRIBE NOW"
+        ],
+        "nav": [],
+        "paragraphs": [
+          "Let's start brewing! Check beginner-friendly products to get started.",
+          "I've been drinking coffee for a year now but never tried Blue Tokai. I heard about Attikan a lot and it was worth the hype! I am not a fan of darker roasts but it was one of the smoothest coffees I've tried till now. I'm definitely ordering again.",
+          "SPECIAL OFFERS, BREWING TIPS & RECIPES! GET AN INSIDER ACCESS TO NEW LAUNCHES, EVENTS & MORE - STRAIGHT TO YOUR INBOX! (WE PROMISE NOT TO SPAM!)"
+        ]
+      },
+      "customProps": {
+        "--colorAnnouncement": "#0d0d0d",
+        "--colorAnnouncementText": "#ffffff",
+        "--colorBody": "#ffffff",
+        "--colorBodyAlpha05": "rgba(255, 255, 255, 0.05)",
+        "--colorBodyDim": "#f2f2f2",
+        "--colorBodyLightDim": "#fafafa",
+        "--colorBodyMediumDim": "#f5f5f5",
+        "--colorBorder": "#e8e8e1",
+        "--colorBtnPrimary": "#111111",
+        "--colorBtnPrimaryLight": "#2b2b2b",
+        "--colorBtnPrimaryDim": "#040404",
+        "--colorBtnPrimaryText": "#ffffff",
+        "--colorCartDot": "#ff4f33",
+        "--colorDrawers": "#ffffff",
+        "--colorDrawersDim": "#f2f2f2",
+        "--colorDrawerBorder": "#e8e8e1",
+        "--colorDrawerText": "#000000",
+        "--colorDrawerTextDark": "#000000",
+        "--colorDrawerButton": "#111111",
+        "--colorDrawerButtonText": "#ffffff",
+        "--colorFooter": "#ffffff",
+        "--colorFooterText": "#000000",
+        "--colorFooterTextAlpha01": "#000000",
+        "--colorGridOverlay": "#000000",
+        "--colorGridOverlayOpacity": "0.1",
+        "--colorHeaderTextAlpha01": "rgba(0, 0, 0, 0.1)",
+        "--colorHeroText": "#ffffff",
+        "--colorSmallImageBg": "#ffffff",
+        "--colorLargeImageBg": "#0f0f0f",
+        "--colorImageOverlay": "#000000",
+        "--colorImageOverlayOpacity": "0.1",
+        "--colorImageOverlayTextShadow": "0.2",
+        "--colorLink": "#000000",
+        "--colorModalBg": "#e6e6e6",
+        "--colorNav": "#ffffff",
+        "--colorNavText": "#000000",
+        "--colorPrice": "#1c1d1d",
+        "--colorSaleTag": "#1c1d1d",
+        "--colorSaleTagText": "#ffffff",
+        "--colorTextBody": "#000000",
+        "--colorTextBodyAlpha015": "rgba(0, 0, 0, 0.15)",
+        "--colorTextBodyAlpha005": "rgba(0, 0, 0, 0.05)",
+        "--colorTextBodyAlpha008": "rgba(0, 0, 0, 0.08)",
+        "--colorTextSavings": "#c20000",
+        "--urlIcoSelect": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select.svg)",
+        "--urlIcoSelectFooter": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-footer.svg)",
+        "--urlIcoSelectWhite": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-white.svg)",
+        "--grid-gutter": "17px",
+        "--drawer-gutter": "20px",
+        "--sizeChartMargin": "25px 0",
+        "--sizeChartIconMargin": "5px",
+        "--newsletterReminderPadding": "40px",
+        "--color-body-text": "#000000",
+        "--color-body": "#ffffff",
+        "--color-bg": "#ffffff",
+        "--typeHeaderPrimary": "Cormorant",
+        "--typeHeaderFallback": "serif",
+        "--typeHeaderSize": "36px",
+        "--typeHeaderWeight": "400",
+        "--typeHeaderLineHeight": "1",
+        "--typeHeaderSpacing": "0.0em",
+        "--typeBasePrimary": "\"system_ui\"",
+        "--typeBaseFallback": "-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+        "--typeBaseSize": "18px",
+        "--typeBaseWeight": "400",
+        "--typeBaseSpacing": "0.025em",
+        "--typeBaseLineHeight": "1.4",
+        "--typeBaselineHeightMinus01": "1.3",
+        "--typeCollectionTitle": "20px",
+        "--iconWeight": "2px",
+        "--iconLinecaps": "miter",
+        "--buttonRadius": "0"
+      },
+      "fontFaces": [
+        {
+          "family": "Cormorant",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.bd66e8e0031690b46374315bd1c15a17a8dcd450.woff2\") format(\"woff2\"), url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.e5604516683cb4cc166c001f2ff5f387255e3b45.woff\") format(\"woff\")"
+        },
+        {
+          "family": "slick",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/shop/t/82/assets/fonts/slick.eot\")"
+        },
+        {
+          "family": "Brandon Grotesque Regular",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Regular\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Regular.woff?v=1686288034\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Thin",
+          "weight": "300",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Thin\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-thin-italic-58a8a3a8861fe.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-58a8a4b38001d.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-italic-58a8a4ccb88be.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Medium",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Medium\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Medium.woff?v=1686288404\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Bold",
+          "weight": "450",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Bold\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Bold.woff?v=1687499187\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Black",
+          "weight": "500",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Black\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-black-58a8a3e824392.woff?v=1686287393\") format(\"woff\")"
+        }
+      ],
+      "internalLinks": [
+        "https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans",
+        "https://bluetokaicoffee.com/collections/aluminium-coffee-capsule",
+        "https://bluetokaicoffee.com/collections/no-equipment-collection",
+        "https://bluetokaicoffee.com/collections/easy-pour",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags",
+        "https://bluetokaicoffee.com/collections/cold-brew-cans",
+        "https://bluetokaicoffee.com/collections/drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/collections/value-pack",
+        "https://bluetokaicoffee.com/collections/subscriptions",
+        "https://bluetokaicoffee.com/collections/all-products-collection",
+        "https://bluetokaicoffee.com/products/coffee-french-press",
+        "https://bluetokaicoffee.com/collections/matcha-kits",
+        "https://bluetokaicoffee.com/collections/coffee-gift-hampers",
+        "https://bluetokaicoffee.com/collections/brewing-equipment-collection",
+        "https://bluetokaicoffee.com/collections/merchandise",
+        "https://bluetokaicoffee.com/collections/pantry",
+        "https://bluetokaicoffee.com/pages/b2b",
+        "https://bluetokaicoffee.com/pages/grounds-for-play",
+        "https://bluetokaicoffee.com/pages/coffee-farm",
+        "https://bluetokaicoffee.com/pages/events",
+        "https://bluetokaicoffee.com/blogs/blue-tokai-coffee-roasters",
+        "https://bluetokaicoffee.com/blogs/recipe",
+        "https://bluetokaicoffee.com/pages/community-recipes",
+        "https://bluetokaicoffee.com/pages/brewing-guide",
+        "https://bluetokaicoffee.com/pages/indian-flavour-wheel",
+        "https://bluetokaicoffee.com/pages/our-farms",
+        "https://bluetokaicoffee.com/pages/about-us",
+        "https://bluetokaicoffee.com/pages/who-we-are",
+        "https://bluetokaicoffee.com/pages/packaging",
+        "https://bluetokaicoffee.com/pages/partnerships",
+        "https://bluetokaicoffee.com/blogs/press",
+        "https://bluetokaicoffee.com/",
+        "https://bluetokaicoffee.com/pages/contact",
+        "https://bluetokaicoffee.com/pages/investors-relations",
+        "https://bluetokaicoffee.com/account",
+        "https://bluetokaicoffee.com/pages/btc-application-homepage",
+        "https://bluetokaicoffee.com/search",
+        "https://bluetokaicoffee.com/cart",
+        "https://bluetokaicoffee.com/products/plum-cake-350-gm",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/better-together-gift-set",
+        "https://bluetokaicoffee.com/products/better-together-gift-set",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/plum-cake-350-gm",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/vintage-natural-msp-stanmore-estate",
+        "https://bluetokaicoffee.com/products/vintage-natural-msp-stanmore-estate",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/sea-salt-mocha-drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/products/sea-salt-mocha-drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/elkhill-estate",
+        "https://bluetokaicoffee.com/products/elkhill-estate",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/vienna-dark-roast-easy-pour-coffee-sachets",
+        "https://bluetokaicoffee.com/products/vienna-dark-roast-easy-pour-coffee-sachets",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/open-hearts-gift-set",
+        "https://bluetokaicoffee.com/products/open-hearts-gift-set",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/cold-brew-bag-bold",
+        "https://bluetokaicoffee.com/products/cold-brew-bag-bold",
+        "https://bluetokaicoffee.com/collections/bestsellers/products/french-roast-easy-pour-coffee-sachets",
+        "https://bluetokaicoffee.com/products/french-roast-easy-pour-coffee-sachets",
+        "https://bluetokaicoffee.com/collections/subscriptions/",
+        "https://bluetokaicoffee.com/pages/privacy-policy",
+        "https://bluetokaicoffee.com/pages/tracking",
+        "https://bluetokaicoffee.com/pages/wholesale",
+        "https://bluetokaicoffee.com/pages/terms-and-conditions",
+        "https://bluetokaicoffee.com/policies/refund-policy",
+        "https://bluetokaicoffee.com/pages/offer-terms-and-conditions",
+        "https://bluetokaicoffee.com/pages/sitemap",
+        "https://bluetokaicoffee.com/pages/our-roasteries",
+        "https://bluetokaicoffee.com/pages/the-play-bar-project",
+        "https://bluetokaicoffee.com/pages/our-presence",
+        "https://bluetokaicoffee.com/blogs/learn"
+      ],
+      "elementsScanned": 1321,
+      "name": "home",
+      "screens": {
+        "desktop": "screens/home-desktop.jpg",
+        "mobile": "screens/home-mobile.jpg",
+        "full": "screens/home-full.jpg"
+      }
+    },
+    {
+      "url": "https://bluetokaicoffee.com/pages/indian-flavour-wheel",
+      "themeColor": "#111111",
+      "colors": {
+        "#000000": {
+          "text": 1156,
+          "background": 3,
+          "border": 0,
+          "fill": 1
+        },
+        "#ffffff": {
+          "text": 13,
+          "background": 54,
+          "border": 0,
+          "fill": 0
+        },
+        "#f9f9f9": {
+          "text": 0,
+          "background": 0,
+          "border": 2,
+          "fill": 0
+        },
+        "#89cadc": {
+          "text": 11,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#e8e8e1": {
+          "text": 0,
+          "background": 0,
+          "border": 4,
+          "fill": 0
+        },
+        "#8ccdde": {
+          "text": 28,
+          "background": 0,
+          "border": 1,
+          "fill": 0
+        },
+        "#d2ecf3": {
+          "text": 0,
+          "background": 20,
+          "border": 0,
+          "fill": 0
+        }
+      },
+      "fonts": {
+        "Brandon Grotesque Regular": {
+          "chars": 1043,
+          "elements": 33,
+          "weights": {
+            "400": 29,
+            "600": 3,
+            "700": 1
+          },
+          "sizes": {
+            "12": 3,
+            "13": 2,
+            "14": 1,
+            "15": 19,
+            "16": 3,
+            "18": 2,
+            "26": 3
+          },
+          "tags": {
+            "a": 19,
+            "span": 5,
+            "label": 3,
+            "p": 6
+          },
+          "stack": "\"Brandon Grotesque Regular\""
+        },
+        "Brandon Grotesque Bold": {
+          "chars": 165,
+          "elements": 16,
+          "weights": {
+            "400": 15,
+            "700": 1
+          },
+          "sizes": {
+            "12": 1,
+            "14": 1,
+            "15": 6,
+            "16": 7,
+            "22": 1
+          },
+          "tags": {
+            "summary": 5,
+            "a": 8,
+            "b": 1,
+            "h2": 2
+          },
+          "stack": "\"Brandon Grotesque Bold\""
+        }
+      },
+      "fontSizes": {
+        "12": 195,
+        "13": 30,
+        "14": 17,
+        "15": 254,
+        "16": 71,
+        "18": 21,
+        "22": 28,
+        "26": 592
+      },
+      "lineHeights": {
+        "1.40": 47,
+        "1.00": 2
+      },
+      "letterSpacing": {
+        "0.45px": 27,
+        "0.5px": 14,
+        "3.2px": 3,
+        "4.32px": 1,
+        "5px": 1,
+        "1px": 2,
+        "0.375px": 1
+      },
+      "textTransforms": {
+        "uppercase": 22
+      },
+      "spacing": {
+        "1": 2,
+        "4": 63,
+        "6": 2,
+        "8": 24,
+        "10": 2,
+        "11": 2,
+        "12": 6,
+        "15": 28,
+        "16": 2,
+        "18": 4,
+        "20": 3,
+        "25": 3,
+        "28": 3,
+        "35": 2,
+        "40": 9,
+        "50": 2,
+        "60": 2,
+        "65": 1,
+        "145": 1
+      },
+      "radii": {
+        "30": 1
+      },
+      "pairs": [
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 98,
+          "sample": "Skip to content",
+          "selector": "a.in-page-link"
+        },
+        {
+          "fg": "#89cadc",
+          "bg": "#000000",
+          "large": false,
+          "chars": 11,
+          "sample": "Get The App",
+          "selector": "a.get-app-cta"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 592,
+          "sample": "As India grows into really tasting and experimenting with it",
+          "selector": "p"
+        },
+        {
+          "fg": "#8ccdde",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 28,
+          "sample": "DOWNLOAD THE DIGITAL VERSION",
+          "selector": "a.downwheeldg"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#000000",
+          "large": false,
+          "chars": 13,
+          "sample": "Subscribe Now",
+          "selector": "span"
+        }
+      ],
+      "buttons": [],
+      "logos": [
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=95",
+          "alt": "",
+          "width": 95,
+          "height": 65,
+          "where": "header"
+        },
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=360",
+          "alt": "",
+          "width": 188,
+          "height": 128,
+          "where": "footer"
+        },
+        {
+          "kind": "icon",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/faveconnew_32x32.png?v=1708418918",
+          "rel": "shortcut icon",
+          "sizes": ""
+        },
+        {
+          "kind": "og-image",
+          "src": "http://bluetokaicoffee.com/cdn/shop/files/og-image_fb86e907-95f5-4bce-a80f-c940e284474d.jpg?v=1692794605"
+        }
+      ],
+      "copy": {
+        "title": "Indian Flavour Wheel",
+        "metaDescription": "As India grows into really tasting and experimenting with its coffee, we felt the need to craft a system that is truly representative of the Indian palate. This led us to create the Flavour Guide for Indian Coffees—an artefact that takes the foundation put forth by the SCA, and builds upon it to integrate flavour attri",
+        "h1": [],
+        "h2": [
+          "SHOP ONLINE",
+          "ABOUT US"
+        ],
+        "h3": [],
+        "buttons": [
+          "Search",
+          "SUBSCRIBE NOW"
+        ],
+        "nav": [],
+        "paragraphs": [
+          "As India grows into really tasting and experimenting with its coffee, we felt the need to craft a system that is truly representative of the Indian palate.",
+          "This led us to create the Flavour Guide for Indian Coffees—an artefact that takes the foundation put forth by the SCA, and builds upon it to integrate flavour attributes (like tulsi, chikoo, cardamom, fennel, and more) that are frequently found in Indian-grown coffee, and are more accessible to Indian coffee drinkers.",
+          "We hope it adds to your next cup, and makes it more intuitive for you to discern and enjoy the flavours in your brews.",
+          "SPECIAL OFFERS, BREWING TIPS & RECIPES! GET AN INSIDER ACCESS TO NEW LAUNCHES, EVENTS & MORE - STRAIGHT TO YOUR INBOX! (WE PROMISE NOT TO SPAM!)"
+        ]
+      },
+      "customProps": {
+        "--colorAnnouncement": "#0d0d0d",
+        "--colorAnnouncementText": "#ffffff",
+        "--colorBody": "#ffffff",
+        "--colorBodyAlpha05": "rgba(255, 255, 255, 0.05)",
+        "--colorBodyDim": "#f2f2f2",
+        "--colorBodyLightDim": "#fafafa",
+        "--colorBodyMediumDim": "#f5f5f5",
+        "--colorBorder": "#e8e8e1",
+        "--colorBtnPrimary": "#111111",
+        "--colorBtnPrimaryLight": "#2b2b2b",
+        "--colorBtnPrimaryDim": "#040404",
+        "--colorBtnPrimaryText": "#ffffff",
+        "--colorCartDot": "#ff4f33",
+        "--colorDrawers": "#ffffff",
+        "--colorDrawersDim": "#f2f2f2",
+        "--colorDrawerBorder": "#e8e8e1",
+        "--colorDrawerText": "#000000",
+        "--colorDrawerTextDark": "#000000",
+        "--colorDrawerButton": "#111111",
+        "--colorDrawerButtonText": "#ffffff",
+        "--colorFooter": "#ffffff",
+        "--colorFooterText": "#000000",
+        "--colorFooterTextAlpha01": "#000000",
+        "--colorGridOverlay": "#000000",
+        "--colorGridOverlayOpacity": "0.1",
+        "--colorHeaderTextAlpha01": "rgba(0, 0, 0, 0.1)",
+        "--colorHeroText": "#ffffff",
+        "--colorSmallImageBg": "#ffffff",
+        "--colorLargeImageBg": "#0f0f0f",
+        "--colorImageOverlay": "#000000",
+        "--colorImageOverlayOpacity": "0.1",
+        "--colorImageOverlayTextShadow": "0.2",
+        "--colorLink": "#000000",
+        "--colorModalBg": "#e6e6e6",
+        "--colorNav": "#ffffff",
+        "--colorNavText": "#000000",
+        "--colorPrice": "#1c1d1d",
+        "--colorSaleTag": "#1c1d1d",
+        "--colorSaleTagText": "#ffffff",
+        "--colorTextBody": "#000000",
+        "--colorTextBodyAlpha015": "rgba(0, 0, 0, 0.15)",
+        "--colorTextBodyAlpha005": "rgba(0, 0, 0, 0.05)",
+        "--colorTextBodyAlpha008": "rgba(0, 0, 0, 0.08)",
+        "--colorTextSavings": "#c20000",
+        "--urlIcoSelect": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select.svg)",
+        "--urlIcoSelectFooter": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-footer.svg)",
+        "--urlIcoSelectWhite": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-white.svg)",
+        "--grid-gutter": "17px",
+        "--drawer-gutter": "20px",
+        "--sizeChartMargin": "25px 0",
+        "--sizeChartIconMargin": "5px",
+        "--newsletterReminderPadding": "40px",
+        "--color-body-text": "#000000",
+        "--color-body": "#ffffff",
+        "--color-bg": "#ffffff",
+        "--typeHeaderPrimary": "Cormorant",
+        "--typeHeaderFallback": "serif",
+        "--typeHeaderSize": "36px",
+        "--typeHeaderWeight": "400",
+        "--typeHeaderLineHeight": "1",
+        "--typeHeaderSpacing": "0.0em",
+        "--typeBasePrimary": "\"system_ui\"",
+        "--typeBaseFallback": "-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+        "--typeBaseSize": "18px",
+        "--typeBaseWeight": "400",
+        "--typeBaseSpacing": "0.025em",
+        "--typeBaseLineHeight": "1.4",
+        "--typeBaselineHeightMinus01": "1.3",
+        "--typeCollectionTitle": "20px",
+        "--iconWeight": "2px",
+        "--iconLinecaps": "miter",
+        "--buttonRadius": "0"
+      },
+      "fontFaces": [
+        {
+          "family": "Cormorant",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.bd66e8e0031690b46374315bd1c15a17a8dcd450.woff2\") format(\"woff2\"), url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.e5604516683cb4cc166c001f2ff5f387255e3b45.woff\") format(\"woff\")"
+        },
+        {
+          "family": "slick",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/shop/t/82/assets/fonts/slick.eot\")"
+        },
+        {
+          "family": "Brandon Grotesque Regular",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Regular\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Regular.woff?v=1686288034\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Thin",
+          "weight": "300",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Thin\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-thin-italic-58a8a3a8861fe.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-58a8a4b38001d.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-italic-58a8a4ccb88be.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Medium",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Medium\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Medium.woff?v=1686288404\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Bold",
+          "weight": "450",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Bold\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Bold.woff?v=1687499187\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Black",
+          "weight": "500",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Black\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-black-58a8a3e824392.woff?v=1686287393\") format(\"woff\")"
+        }
+      ],
+      "internalLinks": [
+        "https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans",
+        "https://bluetokaicoffee.com/collections/aluminium-coffee-capsule",
+        "https://bluetokaicoffee.com/collections/no-equipment-collection",
+        "https://bluetokaicoffee.com/collections/easy-pour",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags",
+        "https://bluetokaicoffee.com/collections/cold-brew-cans",
+        "https://bluetokaicoffee.com/collections/drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/collections/value-pack",
+        "https://bluetokaicoffee.com/collections/subscriptions",
+        "https://bluetokaicoffee.com/collections/all-products-collection",
+        "https://bluetokaicoffee.com/products/coffee-french-press",
+        "https://bluetokaicoffee.com/collections/matcha-kits",
+        "https://bluetokaicoffee.com/collections/coffee-gift-hampers",
+        "https://bluetokaicoffee.com/collections/brewing-equipment-collection",
+        "https://bluetokaicoffee.com/collections/merchandise",
+        "https://bluetokaicoffee.com/collections/pantry",
+        "https://bluetokaicoffee.com/pages/b2b",
+        "https://bluetokaicoffee.com/pages/grounds-for-play",
+        "https://bluetokaicoffee.com/pages/coffee-farm",
+        "https://bluetokaicoffee.com/pages/events",
+        "https://bluetokaicoffee.com/blogs/blue-tokai-coffee-roasters",
+        "https://bluetokaicoffee.com/blogs/recipe",
+        "https://bluetokaicoffee.com/pages/community-recipes",
+        "https://bluetokaicoffee.com/pages/brewing-guide",
+        "https://bluetokaicoffee.com/pages/indian-flavour-wheel",
+        "https://bluetokaicoffee.com/pages/our-farms",
+        "https://bluetokaicoffee.com/pages/about-us",
+        "https://bluetokaicoffee.com/pages/who-we-are",
+        "https://bluetokaicoffee.com/pages/packaging",
+        "https://bluetokaicoffee.com/pages/partnerships",
+        "https://bluetokaicoffee.com/blogs/press",
+        "https://bluetokaicoffee.com/pages/contact",
+        "https://bluetokaicoffee.com/pages/investors-relations",
+        "https://bluetokaicoffee.com/account",
+        "https://bluetokaicoffee.com/",
+        "https://bluetokaicoffee.com/pages/btc-application-homepage",
+        "https://bluetokaicoffee.com/search",
+        "https://bluetokaicoffee.com/cart",
+        "https://bluetokaicoffee.com/pages/privacy-policy",
+        "https://bluetokaicoffee.com/pages/tracking",
+        "https://bluetokaicoffee.com/pages/wholesale",
+        "https://bluetokaicoffee.com/pages/terms-and-conditions",
+        "https://bluetokaicoffee.com/policies/refund-policy",
+        "https://bluetokaicoffee.com/pages/offer-terms-and-conditions",
+        "https://bluetokaicoffee.com/pages/sitemap",
+        "https://bluetokaicoffee.com/pages/our-roasteries",
+        "https://bluetokaicoffee.com/pages/the-play-bar-project",
+        "https://bluetokaicoffee.com/pages/our-presence",
+        "https://bluetokaicoffee.com/blogs/learn"
+      ],
+      "elementsScanned": 738,
+      "name": "indian-flavour-wheel",
+      "screens": {
+        "desktop": "screens/indian-flavour-wheel-desktop.jpg"
+      }
+    },
+    {
+      "url": "https://bluetokaicoffee.com/collections/all-products-collection",
+      "themeColor": "#111111",
+      "colors": {
+        "#000000": {
+          "text": 2867,
+          "background": 3,
+          "border": 2,
+          "fill": 1
+        },
+        "#ffffff": {
+          "text": 13,
+          "background": 54,
+          "border": 0,
+          "fill": 0
+        },
+        "#f9f9f9": {
+          "text": 0,
+          "background": 0,
+          "border": 2,
+          "fill": 0
+        },
+        "#89cadc": {
+          "text": 11,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#e8e8e1": {
+          "text": 0,
+          "background": 0,
+          "border": 4,
+          "fill": 0
+        },
+        "#d3edf4": {
+          "text": 0,
+          "background": 11,
+          "border": 0,
+          "fill": 0
+        },
+        "#fff9ef": {
+          "text": 0,
+          "background": 60,
+          "border": 0,
+          "fill": 0
+        },
+        "#4d4c4c": {
+          "text": 0,
+          "background": 0,
+          "border": 5,
+          "fill": 0
+        },
+        "#fffaf0": {
+          "text": 0,
+          "background": 20,
+          "border": 0,
+          "fill": 0
+        },
+        "#424040": {
+          "text": 35,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#d2ecf3": {
+          "text": 0,
+          "background": 20,
+          "border": 0,
+          "fill": 0
+        }
+      },
+      "fonts": {
+        "Brandon Grotesque Regular": {
+          "chars": 1997,
+          "elements": 51,
+          "weights": {
+            "400": 41,
+            "600": 9,
+            "700": 1
+          },
+          "sizes": {
+            "12": 3,
+            "13": 2,
+            "14": 6,
+            "15": 21,
+            "16": 5,
+            "17": 2,
+            "18": 4,
+            "20": 8
+          },
+          "tags": {
+            "a": 28,
+            "span": 5,
+            "label": 3,
+            "p": 13,
+            "h4": 2
+          },
+          "stack": "\"Brandon Grotesque Regular\""
+        },
+        "Brandon Grotesque Bold": {
+          "chars": 824,
+          "elements": 45,
+          "weights": {
+            "400": 44,
+            "700": 1
+          },
+          "sizes": {
+            "10": 18,
+            "12": 1,
+            "14": 1,
+            "15": 6,
+            "16": 10,
+            "18": 9
+          },
+          "tags": {
+            "summary": 5,
+            "a": 16,
+            "div": 21,
+            "b": 1,
+            "h2": 2
+          },
+          "stack": "\"Brandon Grotesque Bold\""
+        },
+        "Cormorant": {
+          "chars": 105,
+          "elements": 10,
+          "weights": {
+            "500": 10
+          },
+          "sizes": {
+            "60": 10
+          },
+          "tags": {
+            "h3": 8,
+            "i": 2
+          },
+          "stack": "Cormorant, serif"
+        }
+      },
+      "fontSizes": {
+        "10": 554,
+        "12": 195,
+        "13": 30,
+        "14": 62,
+        "15": 279,
+        "16": 106,
+        "17": 231,
+        "18": 153,
+        "20": 1211,
+        "60": 105
+      },
+      "lineHeights": {
+        "1.40": 71,
+        "1.00": 12,
+        "1.60": 18,
+        "1.53": 2,
+        "1.30": 3
+      },
+      "letterSpacing": {
+        "0.45px": 49,
+        "0.5px": 14,
+        "3.2px": 3,
+        "4.32px": 1,
+        "1.087px": 21,
+        "0.4px": 2,
+        "1.5px": 3,
+        "1px": 2,
+        "0.375px": 1
+      },
+      "textTransforms": {
+        "uppercase": 47
+      },
+      "spacing": {
+        "1": 2,
+        "2": 21,
+        "3": 2,
+        "4": 63,
+        "6": 20,
+        "8": 52,
+        "10": 27,
+        "11": 2,
+        "12": 9,
+        "15": 49,
+        "16": 2,
+        "18": 9,
+        "20": 32,
+        "25": 2,
+        "28": 3,
+        "35": 4,
+        "38": 4,
+        "40": 23,
+        "44": 14,
+        "50": 1,
+        "60": 2,
+        "65": 1,
+        "70": 1,
+        "78": 12,
+        "80": 6,
+        "90": 2,
+        "145": 1
+      },
+      "radii": {
+        "1": 6,
+        "2": 5,
+        "30": 1
+      },
+      "pairs": [
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 1104,
+          "sample": "Skip to content",
+          "selector": "a.in-page-link"
+        },
+        {
+          "fg": "#89cadc",
+          "bg": "#000000",
+          "large": false,
+          "chars": 11,
+          "sample": "Get The App",
+          "selector": "a.get-app-cta"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 49,
+          "sample": "Drop",
+          "selector": "h3.gridproduct-title"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 42,
+          "sample": "BUY NOW",
+          "selector": "a"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fffaf0",
+          "large": true,
+          "chars": 4,
+          "sample": "Gift",
+          "selector": "h3.toptext-title"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fffaf0",
+          "large": false,
+          "chars": 411,
+          "sample": "Our gift-boxes are custom-made for your coffee-loving friend",
+          "selector": "p"
+        },
+        {
+          "fg": "#424040",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 35,
+          "sample": "BUY NOW",
+          "selector": "a"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#000000",
+          "large": false,
+          "chars": 13,
+          "sample": "Subscribe Now",
+          "selector": "span"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "BUY NOW",
+          "color": "#424040",
+          "background": "#d3edf4",
+          "radius": "2px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "8px 8px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#424040",
+          "background": "#d3edf4",
+          "radius": "2px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "8px 8px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#424040",
+          "background": "#d3edf4",
+          "radius": "2px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "8px 8px"
+        }
+      ],
+      "logos": [
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=95",
+          "alt": "",
+          "width": 95,
+          "height": 65,
+          "where": "header"
+        },
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=360",
+          "alt": "",
+          "width": 188,
+          "height": 128,
+          "where": "footer"
+        },
+        {
+          "kind": "icon",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/faveconnew_32x32.png?v=1708418918",
+          "rel": "shortcut icon",
+          "sizes": ""
+        },
+        {
+          "kind": "og-image",
+          "src": "http://bluetokaicoffee.com/cdn/shop/files/og-image_fb86e907-95f5-4bce-a80f-c940e284474d.jpg?v=1692794605"
+        }
+      ],
+      "copy": {
+        "title": "All Products Collection",
+        "metaDescription": "",
+        "h1": [],
+        "h2": [
+          "SHOP ONLINE",
+          "ABOUT US"
+        ],
+        "h3": [
+          "Drop",
+          "Roasted & Ground Coffee",
+          "Easy Pour",
+          "Cold Brew Bags",
+          "Coffee in a Can",
+          "Coffee Capsules",
+          "Gift",
+          "Brew More. Save More."
+        ],
+        "buttons": [
+          "Search",
+          "BUY NOW",
+          "SUBSCRIBE NOW"
+        ],
+        "nav": [],
+        "paragraphs": [
+          "Specialty Coffee Concentrate. Enjoy some of our favourite coffees in five different flavours.",
+          "Freshly roasted and ground to order for a delicious cup. Explore some India's highest scoring specialty coffees, sourced from farms across India.",
+          "Make specialty coffee wherever, without equipment. Brew a great-tasting cup in just a couple of minutes, without sacrificing quality.",
+          "Want to make strong, smooth and refreshing coffee without any equipment? Just steep our cold brew bags overnight and wake up to a delightful brew that you can savour all day.",
+          "Perfect for your everyday, our new coffee cans are available in 6+ flavours! From cold ones with floral highlights to delicious milky brews, there's something for everyone.",
+          "Ideal for quick and mess-free brewing, our coffee capsules are available in four delicious variants. These range from medium to dark roast profiles.",
+          "Our gift-boxes are custom-made for your coffee-loving friends and family. Adorned with art and thoughtfully curated, there's something for everyone.",
+          "Not sure of what coffee to gift? No worries! Keep it simple with our gift cards, available in varying amounts.",
+          "If you’ve been meaning to introduce your friends to the magic of Blue Tokai coffee, we’ve got the perfect hamper for you!",
+          "WHEN YOU GET A SUBSCRIPTION FROM US, YOU: 01/ Save up to 20%. 02/ Receive deliveries at your doorstep. 03/ Try out different coffees. 04/ Fully customise your plan. 05/ Will never run out of coffee!",
+          "SPECIAL OFFERS, BREWING TIPS & RECIPES! GET AN INSIDER ACCESS TO NEW LAUNCHES, EVENTS & MORE - STRAIGHT TO YOUR INBOX! (WE PROMISE NOT TO SPAM!)"
+        ]
+      },
+      "customProps": {
+        "--colorAnnouncement": "#0d0d0d",
+        "--colorAnnouncementText": "#ffffff",
+        "--colorBody": "#ffffff",
+        "--colorBodyAlpha05": "rgba(255, 255, 255, 0.05)",
+        "--colorBodyDim": "#f2f2f2",
+        "--colorBodyLightDim": "#fafafa",
+        "--colorBodyMediumDim": "#f5f5f5",
+        "--colorBorder": "#e8e8e1",
+        "--colorBtnPrimary": "#111111",
+        "--colorBtnPrimaryLight": "#2b2b2b",
+        "--colorBtnPrimaryDim": "#040404",
+        "--colorBtnPrimaryText": "#ffffff",
+        "--colorCartDot": "#ff4f33",
+        "--colorDrawers": "#ffffff",
+        "--colorDrawersDim": "#f2f2f2",
+        "--colorDrawerBorder": "#e8e8e1",
+        "--colorDrawerText": "#000000",
+        "--colorDrawerTextDark": "#000000",
+        "--colorDrawerButton": "#111111",
+        "--colorDrawerButtonText": "#ffffff",
+        "--colorFooter": "#ffffff",
+        "--colorFooterText": "#000000",
+        "--colorFooterTextAlpha01": "#000000",
+        "--colorGridOverlay": "#000000",
+        "--colorGridOverlayOpacity": "0.1",
+        "--colorHeaderTextAlpha01": "rgba(0, 0, 0, 0.1)",
+        "--colorHeroText": "#ffffff",
+        "--colorSmallImageBg": "#ffffff",
+        "--colorLargeImageBg": "#0f0f0f",
+        "--colorImageOverlay": "#000000",
+        "--colorImageOverlayOpacity": "0.1",
+        "--colorImageOverlayTextShadow": "0.2",
+        "--colorLink": "#000000",
+        "--colorModalBg": "#e6e6e6",
+        "--colorNav": "#ffffff",
+        "--colorNavText": "#000000",
+        "--colorPrice": "#1c1d1d",
+        "--colorSaleTag": "#1c1d1d",
+        "--colorSaleTagText": "#ffffff",
+        "--colorTextBody": "#000000",
+        "--colorTextBodyAlpha015": "rgba(0, 0, 0, 0.15)",
+        "--colorTextBodyAlpha005": "rgba(0, 0, 0, 0.05)",
+        "--colorTextBodyAlpha008": "rgba(0, 0, 0, 0.08)",
+        "--colorTextSavings": "#c20000",
+        "--urlIcoSelect": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select.svg)",
+        "--urlIcoSelectFooter": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-footer.svg)",
+        "--urlIcoSelectWhite": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-white.svg)",
+        "--grid-gutter": "17px",
+        "--drawer-gutter": "20px",
+        "--sizeChartMargin": "25px 0",
+        "--sizeChartIconMargin": "5px",
+        "--newsletterReminderPadding": "40px",
+        "--color-body-text": "#000000",
+        "--color-body": "#ffffff",
+        "--color-bg": "#ffffff",
+        "--typeHeaderPrimary": "Cormorant",
+        "--typeHeaderFallback": "serif",
+        "--typeHeaderSize": "36px",
+        "--typeHeaderWeight": "400",
+        "--typeHeaderLineHeight": "1",
+        "--typeHeaderSpacing": "0.0em",
+        "--typeBasePrimary": "\"system_ui\"",
+        "--typeBaseFallback": "-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+        "--typeBaseSize": "18px",
+        "--typeBaseWeight": "400",
+        "--typeBaseSpacing": "0.025em",
+        "--typeBaseLineHeight": "1.4",
+        "--typeBaselineHeightMinus01": "1.3",
+        "--typeCollectionTitle": "20px",
+        "--iconWeight": "2px",
+        "--iconLinecaps": "miter",
+        "--buttonRadius": "0"
+      },
+      "fontFaces": [
+        {
+          "family": "Cormorant",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.bd66e8e0031690b46374315bd1c15a17a8dcd450.woff2\") format(\"woff2\"), url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.e5604516683cb4cc166c001f2ff5f387255e3b45.woff\") format(\"woff\")"
+        },
+        {
+          "family": "slick",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/shop/t/82/assets/fonts/slick.eot\")"
+        },
+        {
+          "family": "Brandon Grotesque Regular",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Regular\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Regular.woff?v=1686288034\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Thin",
+          "weight": "300",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Thin\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-thin-italic-58a8a3a8861fe.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-58a8a4b38001d.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-italic-58a8a4ccb88be.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Medium",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Medium\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Medium.woff?v=1686288404\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Bold",
+          "weight": "450",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Bold\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Bold.woff?v=1687499187\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Black",
+          "weight": "500",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Black\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-black-58a8a3e824392.woff?v=1686287393\") format(\"woff\")"
+        }
+      ],
+      "internalLinks": [
+        "https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans",
+        "https://bluetokaicoffee.com/collections/aluminium-coffee-capsule",
+        "https://bluetokaicoffee.com/collections/no-equipment-collection",
+        "https://bluetokaicoffee.com/collections/easy-pour",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags",
+        "https://bluetokaicoffee.com/collections/cold-brew-cans",
+        "https://bluetokaicoffee.com/collections/drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/collections/value-pack",
+        "https://bluetokaicoffee.com/collections/subscriptions",
+        "https://bluetokaicoffee.com/collections/all-products-collection",
+        "https://bluetokaicoffee.com/products/coffee-french-press",
+        "https://bluetokaicoffee.com/collections/matcha-kits",
+        "https://bluetokaicoffee.com/collections/coffee-gift-hampers",
+        "https://bluetokaicoffee.com/collections/brewing-equipment-collection",
+        "https://bluetokaicoffee.com/collections/merchandise",
+        "https://bluetokaicoffee.com/collections/pantry",
+        "https://bluetokaicoffee.com/pages/b2b",
+        "https://bluetokaicoffee.com/pages/grounds-for-play",
+        "https://bluetokaicoffee.com/pages/coffee-farm",
+        "https://bluetokaicoffee.com/pages/events",
+        "https://bluetokaicoffee.com/blogs/blue-tokai-coffee-roasters",
+        "https://bluetokaicoffee.com/blogs/recipe",
+        "https://bluetokaicoffee.com/pages/community-recipes",
+        "https://bluetokaicoffee.com/pages/brewing-guide",
+        "https://bluetokaicoffee.com/pages/indian-flavour-wheel",
+        "https://bluetokaicoffee.com/pages/our-farms",
+        "https://bluetokaicoffee.com/pages/about-us",
+        "https://bluetokaicoffee.com/pages/who-we-are",
+        "https://bluetokaicoffee.com/pages/packaging",
+        "https://bluetokaicoffee.com/pages/partnerships",
+        "https://bluetokaicoffee.com/blogs/press",
+        "https://bluetokaicoffee.com/pages/contact",
+        "https://bluetokaicoffee.com/pages/investors-relations",
+        "https://bluetokaicoffee.com/account",
+        "https://bluetokaicoffee.com/",
+        "https://bluetokaicoffee.com/pages/btc-application-homepage",
+        "https://bluetokaicoffee.com/search",
+        "https://bluetokaicoffee.com/cart",
+        "https://bluetokaicoffee.com/products/americano-drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/products/signature-drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/products/sea-salt-mocha-drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans/products/customised-sampler-pack",
+        "https://bluetokaicoffee.com/products/customised-sampler-pack",
+        "https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans/products/the-rich-bold-trio-pack",
+        "https://bluetokaicoffee.com/products/the-rich-bold-trio-pack",
+        "https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans/products/5-in-1-explorer-pack",
+        "https://bluetokaicoffee.com/products/5-in-1-explorer-pack",
+        "https://bluetokaicoffee.com/collections/coffee",
+        "https://bluetokaicoffee.com/products/attikan-estate-easy-pour-coffee-sachets",
+        "https://bluetokaicoffee.com/products/vienna-dark-roast-easy-pour-coffee-sachets",
+        "https://bluetokaicoffee.com/products/mixed-light-to-dark-roasts",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags/products/kalledeverapura",
+        "https://bluetokaicoffee.com/products/kalledeverapura",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags/products/cold-brew-bag-bold",
+        "https://bluetokaicoffee.com/products/cold-brew-bag-bold",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags/products/light-blend",
+        "https://bluetokaicoffee.com/products/light-blend",
+        "https://bluetokaicoffee.com/collections/coldbrewbags",
+        "https://bluetokaicoffee.com/products/mocha-cold-coffee",
+        "https://bluetokaicoffee.com/products/classic-cold-coffee",
+        "https://bluetokaicoffee.com/products/classic-bold-cold-brew-cans",
+        "https://bluetokaicoffee.com/collections/cold-brew-can",
+        "https://bluetokaicoffee.com/collections/coffee-capsules/products/attikan-estate-aluminium-coffee-capsules",
+        "https://bluetokaicoffee.com/products/attikan-estate-aluminium-coffee-capsules",
+        "https://bluetokaicoffee.com/collections/coffee-capsules/products/vienna-roast-aluminium-coffee-capsules",
+        "https://bluetokaicoffee.com/products/vienna-roast-aluminium-coffee-capsules",
+        "https://bluetokaicoffee.com/collections/coffee-capsules/products/silver-oak-aluminium-coffee-capsules",
+        "https://bluetokaicoffee.com/products/silver-oak-aluminium-coffee-capsules",
+        "https://bluetokaicoffee.com/collections/capsules",
+        "https://bluetokaicoffee.com/pages/gifting",
+        "https://bluetokaicoffee.com/products/blue-tokai-coffee-roasters-gift-card",
+        "https://bluetokaicoffee.com/collections/gifts",
+        "https://bluetokaicoffee.com/collections/subscriptions/",
+        "https://bluetokaicoffee.com/products/3-delivery-subscription",
+        "https://bluetokaicoffee.com/products/new-6-delivery-subscription",
+        "https://bluetokaicoffee.com/products/new-12-delivery-subscription",
+        "https://bluetokaicoffee.com/pages/privacy-policy",
+        "https://bluetokaicoffee.com/pages/tracking",
+        "https://bluetokaicoffee.com/pages/wholesale",
+        "https://bluetokaicoffee.com/pages/terms-and-conditions",
+        "https://bluetokaicoffee.com/policies/refund-policy",
+        "https://bluetokaicoffee.com/pages/offer-terms-and-conditions",
+        "https://bluetokaicoffee.com/pages/sitemap",
+        "https://bluetokaicoffee.com/pages/our-roasteries",
+        "https://bluetokaicoffee.com/pages/the-play-bar-project",
+        "https://bluetokaicoffee.com/pages/our-presence",
+        "https://bluetokaicoffee.com/blogs/learn"
+      ],
+      "elementsScanned": 1491,
+      "name": "all-products-collection",
+      "screens": {
+        "desktop": "screens/all-products-collection-desktop.jpg"
+      }
+    },
+    {
+      "url": "https://bluetokaicoffee.com/products/coffee-french-press",
+      "themeColor": "#111111",
+      "colors": {
+        "#000000": {
+          "text": 2225,
+          "background": 3,
+          "border": 0,
+          "fill": 14
+        },
+        "#ffffff": {
+          "text": 41,
+          "background": 190,
+          "border": 0,
+          "fill": 0
+        },
+        "#f9f9f9": {
+          "text": 0,
+          "background": 0,
+          "border": 2,
+          "fill": 0
+        },
+        "#89cadc": {
+          "text": 11,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#e8e8e1": {
+          "text": 0,
+          "background": 0,
+          "border": 40,
+          "fill": 0
+        },
+        "#d2ecf3": {
+          "text": 0,
+          "background": 21,
+          "border": 0,
+          "fill": 0
+        },
+        "#929292": {
+          "text": 7,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#11b1c5": {
+          "text": 0,
+          "background": 2,
+          "border": 0,
+          "fill": 0
+        },
+        "#90c1cf": {
+          "text": 11,
+          "background": 4,
+          "border": 9,
+          "fill": 0
+        },
+        "#9bc7d4": {
+          "text": 0,
+          "background": 0,
+          "border": 4,
+          "fill": 0
+        },
+        "#fff9ef": {
+          "text": 0,
+          "background": 32,
+          "border": 0,
+          "fill": 0
+        },
+        "#d3edf4": {
+          "text": 0,
+          "background": 1,
+          "border": 0,
+          "fill": 0
+        },
+        "#0f0f0f": {
+          "text": 0,
+          "background": 20,
+          "border": 0,
+          "fill": 0
+        },
+        "#1c1d1d": {
+          "text": 16,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#fadb29": {
+          "text": 5,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        }
+      },
+      "fonts": {
+        "Brandon Grotesque Regular": {
+          "chars": 961,
+          "elements": 49,
+          "weights": {
+            "100": 1,
+            "400": 36,
+            "500": 1,
+            "600": 7,
+            "700": 4
+          },
+          "sizes": {
+            "12": 3,
+            "13": 2,
+            "14": 6,
+            "15": 19,
+            "16": 8,
+            "18": 6,
+            "20": 2,
+            "26": 1,
+            "28": 1,
+            "30": 1
+          },
+          "tags": {
+            "a": 20,
+            "span": 11,
+            "label": 3,
+            "i": 1,
+            "p": 10,
+            "button": 1,
+            "strong": 1,
+            "b": 1,
+            "cite": 1
+          },
+          "stack": "\"Brandon Grotesque Regular\""
+        },
+        "Brandon Grotesque Bold": {
+          "chars": 228,
+          "elements": 23,
+          "weights": {
+            "400": 18,
+            "700": 5
+          },
+          "sizes": {
+            "12": 3,
+            "14": 2,
+            "15": 7,
+            "16": 10,
+            "30": 1
+          },
+          "tags": {
+            "summary": 5,
+            "a": 7,
+            "span": 4,
+            "label": 1,
+            "b": 4,
+            "h2": 2
+          },
+          "stack": "\"Brandon Grotesque Bold\""
+        },
+        "Cormorant": {
+          "chars": 68,
+          "elements": 3,
+          "weights": {
+            "400": 2,
+            "500": 1
+          },
+          "sizes": {
+            "48": 1,
+            "56": 1,
+            "60": 1
+          },
+          "tags": {
+            "h1": 1,
+            "p": 1,
+            "h2": 1
+          },
+          "stack": "Cormorant, serif"
+        },
+        "Brandon Grotesque Medium": {
+          "chars": 1059,
+          "elements": 43,
+          "weights": {
+            "400": 42,
+            "600": 1
+          },
+          "sizes": {
+            "14": 17,
+            "16": 15,
+            "20": 9,
+            "38": 1,
+            "44": 1
+          },
+          "tags": {
+            "label": 1,
+            "span": 39,
+            "h2": 2,
+            "a": 1
+          },
+          "stack": "\"Brandon Grotesque Medium\""
+        }
+      },
+      "fontSizes": {
+        "12": 209,
+        "13": 30,
+        "14": 540,
+        "15": 265,
+        "16": 397,
+        "18": 123,
+        "20": 594,
+        "26": 51,
+        "28": 7,
+        "30": 12,
+        "38": 16,
+        "44": 4,
+        "48": 21,
+        "56": 31,
+        "60": 16
+      },
+      "lineHeights": {
+        "1.40": 101,
+        "1.13": 1,
+        "0.94": 1,
+        "1.07": 1,
+        "1.42": 2,
+        "1.00": 6,
+        "1.63": 6
+      },
+      "letterSpacing": {
+        "0.45px": 81,
+        "0.5px": 14,
+        "3.2px": 3,
+        "4.32px": 2,
+        "1px": 4,
+        "2px": 2,
+        "1.5px": 1,
+        "4.2px": 1,
+        "6px": 1,
+        "0.375px": 1
+      },
+      "textTransforms": {
+        "uppercase": 54,
+        "capitalize": 2
+      },
+      "spacing": {
+        "1": 4,
+        "3": 1,
+        "4": 65,
+        "5": 3,
+        "6": 3,
+        "7": 30,
+        "8": 33,
+        "9": 2,
+        "10": 17,
+        "11": 20,
+        "12": 21,
+        "13": 8,
+        "14": 4,
+        "15": 81,
+        "16": 2,
+        "18": 4,
+        "20": 16,
+        "25": 7,
+        "28": 5,
+        "30": 7,
+        "35": 2,
+        "40": 33,
+        "45": 3,
+        "50": 5,
+        "55": 1,
+        "60": 5,
+        "65": 1,
+        "75": 1,
+        "101": 4,
+        "145": 1
+      },
+      "radii": {
+        "2": 2,
+        "20": 1,
+        "28": 9,
+        "30": 1,
+        "40": 1,
+        "50": 15
+      },
+      "pairs": [
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 1311,
+          "sample": "Skip to content",
+          "selector": "a.in-page-link"
+        },
+        {
+          "fg": "#89cadc",
+          "bg": "#000000",
+          "large": false,
+          "chars": 11,
+          "sample": "Get The App",
+          "selector": "a.get-app-cta"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 99,
+          "sample": "Coffee + French Press",
+          "selector": "h1.h2"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#d2ecf3",
+          "large": false,
+          "chars": 3,
+          "sample": "MRP",
+          "selector": "span.mrpsale"
+        },
+        {
+          "fg": "#929292",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 7,
+          "sample": "₹ 3,099",
+          "selector": "span.product__price"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#11b1c5",
+          "large": false,
+          "chars": 23,
+          "sample": "27%",
+          "selector": "span.product__price-savings"
+        },
+        {
+          "fg": "#90c1cf",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 11,
+          "sample": "GRIND GUIDE",
+          "selector": "span.view-grind-guide"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#90c1cf",
+          "large": false,
+          "chars": 5,
+          "sample": "CHECK",
+          "selector": "button.btn"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fff9ef",
+          "large": true,
+          "chars": 43,
+          "sample": "FRENCH PRESS",
+          "selector": "strong"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fff9ef",
+          "large": false,
+          "chars": 296,
+          "sample": "No complicated equipment required.",
+          "selector": "p"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 7,
+          "sample": "BUY NOW",
+          "selector": "a.sm-land-btn"
+        },
+        {
+          "fg": "#1c1d1d",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 16,
+          "sample": "Customer Reviews",
+          "selector": "h2"
+        },
+        {
+          "fg": "#fadb29",
+          "bg": "#fff9ef",
+          "large": true,
+          "chars": 5,
+          "sample": "★★★★★",
+          "selector": "span.testimonial-stars"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#000000",
+          "large": false,
+          "chars": 13,
+          "sample": "Subscribe Now",
+          "selector": "span"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "CHECK",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Regular",
+          "size": 14,
+          "weight": 700,
+          "transform": "uppercase",
+          "padding": "15px 20px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#000000",
+          "background": "#d3edf4",
+          "radius": "2px",
+          "font": "Brandon Grotesque Regular",
+          "size": 14,
+          "weight": 600,
+          "transform": "uppercase",
+          "padding": "10px 50px"
+        }
+      ],
+      "logos": [
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=95",
+          "alt": "",
+          "width": 95,
+          "height": 65,
+          "where": "header"
+        },
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=360",
+          "alt": "",
+          "width": 188,
+          "height": 128,
+          "where": "footer"
+        },
+        {
+          "kind": "icon",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/faveconnew_32x32.png?v=1708418918",
+          "rel": "shortcut icon",
+          "sizes": ""
+        },
+        {
+          "kind": "og-image",
+          "src": "http://bluetokaicoffee.com/cdn/shop/files/Vienna-French-Press-Lifestyle_edit.jpg?v=1746773283"
+        }
+      ],
+      "copy": {
+        "title": "Coffee + French Press",
+        "metaDescription": "Coffee + French Press",
+        "h1": [
+          "Coffee + French Press"
+        ],
+        "h2": [
+          "RECOMMENDED PACK",
+          "Brew Specialty Coffee with Ease",
+          "Customer Reviews",
+          "FAQS",
+          "SHOP ONLINE",
+          "ABOUT US"
+        ],
+        "h3": [],
+        "buttons": [
+          "Search",
+          "ADD TO CART",
+          "CHECK",
+          "BUY NOW",
+          "The coffee I want is available but isn’t listed in the offer. What should I do?",
+          "Can I buy replacement parts if the plunger, filter, or glass breaks",
+          "Can I brew a single cup using a 600 ml French Press?",
+          "Why doesn’t the plunger go all the way to the bottom?",
+          "How do I clean my French Press?",
+          "What grind size works best for a French Press?",
+          "How do I make cold brew using a French Press?",
+          "How can I froth milk using a French Press?",
+          "Can I reuse the leftover coffee grounds in my French Press?",
+          "SUBSCRIBE NOW"
+        ],
+        "nav": [],
+        "paragraphs": [
+          "POCKET-FRIENDLY: ENJOY CAFÉ-QUALITY COFFEE AT HOME WITH THIS 50% OFF OFFER.",
+          "The 600ml capacity is perfect for long meetings. My mornings at work are incomplete without my French Press.",
+          "SPECIAL OFFERS, BREWING TIPS & RECIPES! GET AN INSIDER ACCESS TO NEW LAUNCHES, EVENTS & MORE - STRAIGHT TO YOUR INBOX! (WE PROMISE NOT TO SPAM!)"
+        ]
+      },
+      "customProps": {
+        "--colorAnnouncement": "#0d0d0d",
+        "--colorAnnouncementText": "#ffffff",
+        "--colorBody": "#ffffff",
+        "--colorBodyAlpha05": "rgba(255, 255, 255, 0.05)",
+        "--colorBodyDim": "#f2f2f2",
+        "--colorBodyLightDim": "#fafafa",
+        "--colorBodyMediumDim": "#f5f5f5",
+        "--colorBorder": "#e8e8e1",
+        "--colorBtnPrimary": "#111111",
+        "--colorBtnPrimaryLight": "#2b2b2b",
+        "--colorBtnPrimaryDim": "#040404",
+        "--colorBtnPrimaryText": "#ffffff",
+        "--colorCartDot": "#ff4f33",
+        "--colorDrawers": "#ffffff",
+        "--colorDrawersDim": "#f2f2f2",
+        "--colorDrawerBorder": "#e8e8e1",
+        "--colorDrawerText": "#000000",
+        "--colorDrawerTextDark": "#000000",
+        "--colorDrawerButton": "#111111",
+        "--colorDrawerButtonText": "#ffffff",
+        "--colorFooter": "#ffffff",
+        "--colorFooterText": "#000000",
+        "--colorFooterTextAlpha01": "#000000",
+        "--colorGridOverlay": "#000000",
+        "--colorGridOverlayOpacity": "0.1",
+        "--colorHeaderTextAlpha01": "rgba(0, 0, 0, 0.1)",
+        "--colorHeroText": "#ffffff",
+        "--colorSmallImageBg": "#ffffff",
+        "--colorLargeImageBg": "#0f0f0f",
+        "--colorImageOverlay": "#000000",
+        "--colorImageOverlayOpacity": "0.1",
+        "--colorImageOverlayTextShadow": "0.2",
+        "--colorLink": "#000000",
+        "--colorModalBg": "#e6e6e6",
+        "--colorNav": "#ffffff",
+        "--colorNavText": "#000000",
+        "--colorPrice": "#1c1d1d",
+        "--colorSaleTag": "#1c1d1d",
+        "--colorSaleTagText": "#ffffff",
+        "--colorTextBody": "#000000",
+        "--colorTextBodyAlpha015": "rgba(0, 0, 0, 0.15)",
+        "--colorTextBodyAlpha005": "rgba(0, 0, 0, 0.05)",
+        "--colorTextBodyAlpha008": "rgba(0, 0, 0, 0.08)",
+        "--colorTextSavings": "#c20000",
+        "--urlIcoSelect": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select.svg)",
+        "--urlIcoSelectFooter": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-footer.svg)",
+        "--urlIcoSelectWhite": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-white.svg)",
+        "--grid-gutter": "17px",
+        "--drawer-gutter": "20px",
+        "--sizeChartMargin": "25px 0",
+        "--sizeChartIconMargin": "5px",
+        "--newsletterReminderPadding": "40px",
+        "--color-body-text": "#000000",
+        "--color-body": "#ffffff",
+        "--color-bg": "#ffffff",
+        "--typeHeaderPrimary": "Cormorant",
+        "--typeHeaderFallback": "serif",
+        "--typeHeaderSize": "36px",
+        "--typeHeaderWeight": "400",
+        "--typeHeaderLineHeight": "1",
+        "--typeHeaderSpacing": "0.0em",
+        "--typeBasePrimary": "\"system_ui\"",
+        "--typeBaseFallback": "-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+        "--typeBaseSize": "18px",
+        "--typeBaseWeight": "400",
+        "--typeBaseSpacing": "0.025em",
+        "--typeBaseLineHeight": "1.4",
+        "--typeBaselineHeightMinus01": "1.3",
+        "--typeCollectionTitle": "20px",
+        "--iconWeight": "2px",
+        "--iconLinecaps": "miter",
+        "--buttonRadius": "0"
+      },
+      "fontFaces": [
+        {
+          "family": "Cormorant",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.bd66e8e0031690b46374315bd1c15a17a8dcd450.woff2\") format(\"woff2\"), url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.e5604516683cb4cc166c001f2ff5f387255e3b45.woff\") format(\"woff\")"
+        },
+        {
+          "family": "slick",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/shop/t/82/assets/fonts/slick.eot\")"
+        },
+        {
+          "family": "Brandon Grotesque Regular",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Regular\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Regular.woff?v=1686288034\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Thin",
+          "weight": "300",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Thin\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-thin-italic-58a8a3a8861fe.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-58a8a4b38001d.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-italic-58a8a4ccb88be.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Medium",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Medium\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Medium.woff?v=1686288404\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Bold",
+          "weight": "450",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Bold\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Bold.woff?v=1687499187\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Black",
+          "weight": "500",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Black\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-black-58a8a3e824392.woff?v=1686287393\") format(\"woff\")"
+        }
+      ],
+      "internalLinks": [
+        "https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans",
+        "https://bluetokaicoffee.com/collections/aluminium-coffee-capsule",
+        "https://bluetokaicoffee.com/collections/no-equipment-collection",
+        "https://bluetokaicoffee.com/collections/easy-pour",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags",
+        "https://bluetokaicoffee.com/collections/cold-brew-cans",
+        "https://bluetokaicoffee.com/collections/drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/collections/value-pack",
+        "https://bluetokaicoffee.com/collections/subscriptions",
+        "https://bluetokaicoffee.com/collections/all-products-collection",
+        "https://bluetokaicoffee.com/products/coffee-french-press",
+        "https://bluetokaicoffee.com/collections/matcha-kits",
+        "https://bluetokaicoffee.com/collections/coffee-gift-hampers",
+        "https://bluetokaicoffee.com/collections/brewing-equipment-collection",
+        "https://bluetokaicoffee.com/collections/merchandise",
+        "https://bluetokaicoffee.com/collections/pantry",
+        "https://bluetokaicoffee.com/pages/b2b",
+        "https://bluetokaicoffee.com/pages/grounds-for-play",
+        "https://bluetokaicoffee.com/pages/coffee-farm",
+        "https://bluetokaicoffee.com/pages/events",
+        "https://bluetokaicoffee.com/blogs/blue-tokai-coffee-roasters",
+        "https://bluetokaicoffee.com/blogs/recipe",
+        "https://bluetokaicoffee.com/pages/community-recipes",
+        "https://bluetokaicoffee.com/pages/brewing-guide",
+        "https://bluetokaicoffee.com/pages/indian-flavour-wheel",
+        "https://bluetokaicoffee.com/pages/our-farms",
+        "https://bluetokaicoffee.com/pages/about-us",
+        "https://bluetokaicoffee.com/pages/who-we-are",
+        "https://bluetokaicoffee.com/pages/packaging",
+        "https://bluetokaicoffee.com/pages/partnerships",
+        "https://bluetokaicoffee.com/blogs/press",
+        "https://bluetokaicoffee.com/pages/contact",
+        "https://bluetokaicoffee.com/pages/investors-relations",
+        "https://bluetokaicoffee.com/account",
+        "https://bluetokaicoffee.com/",
+        "https://bluetokaicoffee.com/pages/btc-application-homepage",
+        "https://bluetokaicoffee.com/search",
+        "https://bluetokaicoffee.com/cart",
+        "https://bluetokaicoffee.com/pages/how-to-make-coffee-from-frenchpress",
+        "https://bluetokaicoffee.com/blogs/blue-tokai-coffee-roasters/transform-coffee-grounds-into-nourishing-scrub",
+        "https://bluetokaicoffee.com/pages/privacy-policy",
+        "https://bluetokaicoffee.com/pages/tracking",
+        "https://bluetokaicoffee.com/pages/wholesale",
+        "https://bluetokaicoffee.com/pages/terms-and-conditions",
+        "https://bluetokaicoffee.com/policies/refund-policy",
+        "https://bluetokaicoffee.com/pages/offer-terms-and-conditions",
+        "https://bluetokaicoffee.com/pages/sitemap",
+        "https://bluetokaicoffee.com/pages/our-roasteries",
+        "https://bluetokaicoffee.com/pages/the-play-bar-project",
+        "https://bluetokaicoffee.com/pages/our-presence",
+        "https://bluetokaicoffee.com/blogs/learn"
+      ],
+      "elementsScanned": 1257,
+      "name": "coffee-french-press",
+      "screens": {
+        "desktop": "screens/coffee-french-press-desktop.jpg"
+      }
+    },
+    {
+      "url": "https://bluetokaicoffee.com/pages/contact",
+      "themeColor": "#111111",
+      "colors": {
+        "#000000": {
+          "text": 1405,
+          "background": 3,
+          "border": 0,
+          "fill": 1
+        },
+        "#ffffff": {
+          "text": 13,
+          "background": 54,
+          "border": 0,
+          "fill": 0
+        },
+        "#f9f9f9": {
+          "text": 0,
+          "background": 0,
+          "border": 2,
+          "fill": 0
+        },
+        "#89cadc": {
+          "text": 11,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#e8e8e1": {
+          "text": 0,
+          "background": 0,
+          "border": 4,
+          "fill": 0
+        },
+        "#fff9ef": {
+          "text": 0,
+          "background": 20,
+          "border": 0,
+          "fill": 0
+        },
+        "#8ccdde": {
+          "text": 72,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#d3edf4": {
+          "text": 0,
+          "background": 1,
+          "border": 0,
+          "fill": 0
+        },
+        "#d2ecf3": {
+          "text": 0,
+          "background": 20,
+          "border": 0,
+          "fill": 0
+        }
+      },
+      "fonts": {
+        "Brandon Grotesque Regular": {
+          "chars": 1168,
+          "elements": 40,
+          "weights": {
+            "400": 33,
+            "500": 3,
+            "600": 3,
+            "700": 1
+          },
+          "sizes": {
+            "12": 3,
+            "13": 2,
+            "14": 1,
+            "15": 19,
+            "16": 3,
+            "18": 2,
+            "26": 10
+          },
+          "tags": {
+            "a": 22,
+            "span": 5,
+            "label": 3,
+            "p": 10
+          },
+          "stack": "\"Brandon Grotesque Regular\""
+        },
+        "Brandon Grotesque Bold": {
+          "chars": 218,
+          "elements": 21,
+          "weights": {
+            "400": 20,
+            "700": 1
+          },
+          "sizes": {
+            "12": 1,
+            "14": 2,
+            "15": 6,
+            "16": 7,
+            "28": 5
+          },
+          "tags": {
+            "summary": 5,
+            "a": 8,
+            "h2": 7,
+            "b": 1
+          },
+          "stack": "\"Brandon Grotesque Bold\""
+        },
+        "Cormorant": {
+          "chars": 13,
+          "elements": 1,
+          "weights": {
+            "400": 1
+          },
+          "sizes": {
+            "60": 1
+          },
+          "tags": {
+            "h2": 1
+          },
+          "stack": "Cormorant"
+        },
+        "Brandon Grotesque Medium": {
+          "chars": 102,
+          "elements": 1,
+          "weights": {
+            "400": 1
+          },
+          "sizes": {
+            "12": 1
+          },
+          "tags": {
+            "label": 1
+          },
+          "stack": "\"Brandon Grotesque Medium\""
+        }
+      },
+      "fontSizes": {
+        "12": 297,
+        "13": 30,
+        "14": 28,
+        "15": 254,
+        "16": 71,
+        "18": 21,
+        "26": 717,
+        "28": 70,
+        "60": 13
+      },
+      "lineHeights": {
+        "1.40": 45,
+        "1.00": 8,
+        "1.46": 10
+      },
+      "letterSpacing": {
+        "0.45px": 34,
+        "0.5px": 14,
+        "3.2px": 3,
+        "4.32px": 1,
+        "1px": 3,
+        "2.8px": 1,
+        "0.375px": 1
+      },
+      "textTransforms": {
+        "uppercase": 28
+      },
+      "spacing": {
+        "1": 2,
+        "4": 63,
+        "6": 2,
+        "8": 26,
+        "10": 3,
+        "11": 2,
+        "12": 6,
+        "15": 37,
+        "16": 2,
+        "18": 4,
+        "20": 4,
+        "28": 3,
+        "30": 10,
+        "35": 2,
+        "40": 16,
+        "45": 1,
+        "60": 3,
+        "65": 1,
+        "145": 1
+      },
+      "radii": {
+        "1": 1,
+        "30": 1
+      },
+      "pairs": [
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 98,
+          "sample": "Skip to content",
+          "selector": "a.in-page-link"
+        },
+        {
+          "fg": "#89cadc",
+          "bg": "#000000",
+          "large": false,
+          "chars": 11,
+          "sample": "Get The App",
+          "selector": "a.get-app-cta"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fff9ef",
+          "large": true,
+          "chars": 728,
+          "sample": "Get in touch!",
+          "selector": "h2.bigh2"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fff9ef",
+          "large": false,
+          "chars": 102,
+          "sample": "I agree to receive communication via Google RCS, SMS and wha",
+          "selector": "label"
+        },
+        {
+          "fg": "#8ccdde",
+          "bg": "#fff9ef",
+          "large": true,
+          "chars": 72,
+          "sample": "+91 96060 47077",
+          "selector": "a"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 11,
+          "sample": "GET STARTED",
+          "selector": "a.ctagetstart"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#000000",
+          "large": false,
+          "chars": 13,
+          "sample": "Subscribe Now",
+          "selector": "span"
+        }
+      ],
+      "buttons": [],
+      "logos": [
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=95",
+          "alt": "",
+          "width": 95,
+          "height": 65,
+          "where": "header"
+        },
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=360",
+          "alt": "",
+          "width": 188,
+          "height": 128,
+          "where": "footer"
+        },
+        {
+          "kind": "icon",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/faveconnew_32x32.png?v=1708418918",
+          "rel": "shortcut icon",
+          "sizes": ""
+        },
+        {
+          "kind": "og-image",
+          "src": "http://bluetokaicoffee.com/cdn/shop/files/og-image_fb86e907-95f5-4bce-a80f-c940e284474d.jpg?v=1692794605"
+        }
+      ],
+      "copy": {
+        "title": "Contact",
+        "metaDescription": "",
+        "h1": [],
+        "h2": [
+          "Get in touch!",
+          "CONTACT US",
+          "REGISTERED ADDRESS",
+          "SEND A MESSAGE",
+          "FOR WHOLESALE:",
+          "STAY CONNECTED",
+          "SHOP ONLINE",
+          "ABOUT US"
+        ],
+        "h3": [],
+        "buttons": [
+          "Search",
+          "SUBSCRIBE NOW"
+        ],
+        "nav": [],
+        "paragraphs": [
+          "Ask a question, send us your feedback, or drop a message by filling up this form:",
+          "Have coffee questions, feedback for us, or thoughts to share? We're here for you! Call +91 96060 47077 or email us at getcoffee@bluetokaicoffee.com Available 9:00 am to 6:00 pm (IST), all days (excluding major holidays).",
+          "Click the blue chat icon at the bottom-right during business hours to start a conversation.",
+          "Elevate your coffee experience with end-to-end solutions for restaurants, hotels, and offices.",
+          "If you have any questions about e-mandate or the cancellation of an existing mandate, please email us at emandate@bluetokaicoffee.com",
+          "SPECIAL OFFERS, BREWING TIPS & RECIPES! GET AN INSIDER ACCESS TO NEW LAUNCHES, EVENTS & MORE - STRAIGHT TO YOUR INBOX! (WE PROMISE NOT TO SPAM!)"
+        ]
+      },
+      "customProps": {
+        "--colorAnnouncement": "#0d0d0d",
+        "--colorAnnouncementText": "#ffffff",
+        "--colorBody": "#ffffff",
+        "--colorBodyAlpha05": "rgba(255, 255, 255, 0.05)",
+        "--colorBodyDim": "#f2f2f2",
+        "--colorBodyLightDim": "#fafafa",
+        "--colorBodyMediumDim": "#f5f5f5",
+        "--colorBorder": "#e8e8e1",
+        "--colorBtnPrimary": "#111111",
+        "--colorBtnPrimaryLight": "#2b2b2b",
+        "--colorBtnPrimaryDim": "#040404",
+        "--colorBtnPrimaryText": "#ffffff",
+        "--colorCartDot": "#ff4f33",
+        "--colorDrawers": "#ffffff",
+        "--colorDrawersDim": "#f2f2f2",
+        "--colorDrawerBorder": "#e8e8e1",
+        "--colorDrawerText": "#000000",
+        "--colorDrawerTextDark": "#000000",
+        "--colorDrawerButton": "#111111",
+        "--colorDrawerButtonText": "#ffffff",
+        "--colorFooter": "#ffffff",
+        "--colorFooterText": "#000000",
+        "--colorFooterTextAlpha01": "#000000",
+        "--colorGridOverlay": "#000000",
+        "--colorGridOverlayOpacity": "0.1",
+        "--colorHeaderTextAlpha01": "rgba(0, 0, 0, 0.1)",
+        "--colorHeroText": "#ffffff",
+        "--colorSmallImageBg": "#ffffff",
+        "--colorLargeImageBg": "#0f0f0f",
+        "--colorImageOverlay": "#000000",
+        "--colorImageOverlayOpacity": "0.1",
+        "--colorImageOverlayTextShadow": "0.2",
+        "--colorLink": "#000000",
+        "--colorModalBg": "#e6e6e6",
+        "--colorNav": "#ffffff",
+        "--colorNavText": "#000000",
+        "--colorPrice": "#1c1d1d",
+        "--colorSaleTag": "#1c1d1d",
+        "--colorSaleTagText": "#ffffff",
+        "--colorTextBody": "#000000",
+        "--colorTextBodyAlpha015": "rgba(0, 0, 0, 0.15)",
+        "--colorTextBodyAlpha005": "rgba(0, 0, 0, 0.05)",
+        "--colorTextBodyAlpha008": "rgba(0, 0, 0, 0.08)",
+        "--colorTextSavings": "#c20000",
+        "--urlIcoSelect": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select.svg)",
+        "--urlIcoSelectFooter": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-footer.svg)",
+        "--urlIcoSelectWhite": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-white.svg)",
+        "--grid-gutter": "17px",
+        "--drawer-gutter": "20px",
+        "--sizeChartMargin": "25px 0",
+        "--sizeChartIconMargin": "5px",
+        "--newsletterReminderPadding": "40px",
+        "--color-body-text": "#000000",
+        "--color-body": "#ffffff",
+        "--color-bg": "#ffffff",
+        "--typeHeaderPrimary": "Cormorant",
+        "--typeHeaderFallback": "serif",
+        "--typeHeaderSize": "36px",
+        "--typeHeaderWeight": "400",
+        "--typeHeaderLineHeight": "1",
+        "--typeHeaderSpacing": "0.0em",
+        "--typeBasePrimary": "\"system_ui\"",
+        "--typeBaseFallback": "-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+        "--typeBaseSize": "18px",
+        "--typeBaseWeight": "400",
+        "--typeBaseSpacing": "0.025em",
+        "--typeBaseLineHeight": "1.4",
+        "--typeBaselineHeightMinus01": "1.3",
+        "--typeCollectionTitle": "20px",
+        "--iconWeight": "2px",
+        "--iconLinecaps": "miter",
+        "--buttonRadius": "0"
+      },
+      "fontFaces": [
+        {
+          "family": "Cormorant",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.bd66e8e0031690b46374315bd1c15a17a8dcd450.woff2\") format(\"woff2\"), url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.e5604516683cb4cc166c001f2ff5f387255e3b45.woff\") format(\"woff\")"
+        },
+        {
+          "family": "slick",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/shop/t/82/assets/fonts/slick.eot\")"
+        },
+        {
+          "family": "Brandon Grotesque Regular",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Regular\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Regular.woff?v=1686288034\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Thin",
+          "weight": "300",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Thin\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-thin-italic-58a8a3a8861fe.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-58a8a4b38001d.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-italic-58a8a4ccb88be.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Medium",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Medium\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Medium.woff?v=1686288404\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Bold",
+          "weight": "450",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Bold\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Bold.woff?v=1687499187\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Black",
+          "weight": "500",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Black\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-black-58a8a3e824392.woff?v=1686287393\") format(\"woff\")"
+        }
+      ],
+      "internalLinks": [
+        "https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans",
+        "https://bluetokaicoffee.com/collections/aluminium-coffee-capsule",
+        "https://bluetokaicoffee.com/collections/no-equipment-collection",
+        "https://bluetokaicoffee.com/collections/easy-pour",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags",
+        "https://bluetokaicoffee.com/collections/cold-brew-cans",
+        "https://bluetokaicoffee.com/collections/drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/collections/value-pack",
+        "https://bluetokaicoffee.com/collections/subscriptions",
+        "https://bluetokaicoffee.com/collections/all-products-collection",
+        "https://bluetokaicoffee.com/products/coffee-french-press",
+        "https://bluetokaicoffee.com/collections/matcha-kits",
+        "https://bluetokaicoffee.com/collections/coffee-gift-hampers",
+        "https://bluetokaicoffee.com/collections/brewing-equipment-collection",
+        "https://bluetokaicoffee.com/collections/merchandise",
+        "https://bluetokaicoffee.com/collections/pantry",
+        "https://bluetokaicoffee.com/pages/b2b",
+        "https://bluetokaicoffee.com/pages/grounds-for-play",
+        "https://bluetokaicoffee.com/pages/coffee-farm",
+        "https://bluetokaicoffee.com/pages/events",
+        "https://bluetokaicoffee.com/blogs/blue-tokai-coffee-roasters",
+        "https://bluetokaicoffee.com/blogs/recipe",
+        "https://bluetokaicoffee.com/pages/community-recipes",
+        "https://bluetokaicoffee.com/pages/brewing-guide",
+        "https://bluetokaicoffee.com/pages/indian-flavour-wheel",
+        "https://bluetokaicoffee.com/pages/our-farms",
+        "https://bluetokaicoffee.com/pages/about-us",
+        "https://bluetokaicoffee.com/pages/who-we-are",
+        "https://bluetokaicoffee.com/pages/packaging",
+        "https://bluetokaicoffee.com/pages/partnerships",
+        "https://bluetokaicoffee.com/blogs/press",
+        "https://bluetokaicoffee.com/pages/contact",
+        "https://bluetokaicoffee.com/pages/investors-relations",
+        "https://bluetokaicoffee.com/account",
+        "https://bluetokaicoffee.com/",
+        "https://bluetokaicoffee.com/pages/btc-application-homepage",
+        "https://bluetokaicoffee.com/search",
+        "https://bluetokaicoffee.com/cart",
+        "https://bluetokaicoffee.com/pages/wholesale",
+        "https://bluetokaicoffee.com/pages/privacy-policy",
+        "https://bluetokaicoffee.com/pages/tracking",
+        "https://bluetokaicoffee.com/pages/terms-and-conditions",
+        "https://bluetokaicoffee.com/policies/refund-policy",
+        "https://bluetokaicoffee.com/pages/offer-terms-and-conditions",
+        "https://bluetokaicoffee.com/pages/sitemap",
+        "https://bluetokaicoffee.com/pages/our-roasteries",
+        "https://bluetokaicoffee.com/pages/the-play-bar-project",
+        "https://bluetokaicoffee.com/pages/our-presence",
+        "https://bluetokaicoffee.com/blogs/learn"
+      ],
+      "elementsScanned": 782,
+      "name": "contact",
+      "screens": {
+        "desktop": "screens/contact-desktop.jpg"
+      }
+    },
+    {
+      "url": "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags",
+      "themeColor": "#111111",
+      "colors": {
+        "#000000": {
+          "text": 1163,
+          "background": 3,
+          "border": 0,
+          "fill": 1
+        },
+        "#ffffff": {
+          "text": 34,
+          "background": 57,
+          "border": 0,
+          "fill": 0
+        },
+        "#f9f9f9": {
+          "text": 0,
+          "background": 0,
+          "border": 2,
+          "fill": 0
+        },
+        "#89cadc": {
+          "text": 11,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#e8e8e1": {
+          "text": 0,
+          "background": 0,
+          "border": 4,
+          "fill": 0
+        },
+        "#f2f2f2": {
+          "text": 0,
+          "background": 33,
+          "border": 0,
+          "fill": 0
+        },
+        "#d3edf4": {
+          "text": 0,
+          "background": 3,
+          "border": 0,
+          "fill": 0
+        },
+        "#1c1d1d": {
+          "text": 9,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#90c1cf": {
+          "text": 0,
+          "background": 3,
+          "border": 0,
+          "fill": 0
+        },
+        "#12b1c5": {
+          "text": 9,
+          "background": 0,
+          "border": 0,
+          "fill": 0
+        },
+        "#d2ecf3": {
+          "text": 0,
+          "background": 20,
+          "border": 0,
+          "fill": 0
+        }
+      },
+      "fonts": {
+        "Brandon Grotesque Regular": {
+          "chars": 964,
+          "elements": 38,
+          "weights": {
+            "400": 32,
+            "600": 3,
+            "700": 3
+          },
+          "sizes": {
+            "12": 3,
+            "13": 2,
+            "14": 1,
+            "15": 19,
+            "16": 3,
+            "18": 10
+          },
+          "tags": {
+            "a": 19,
+            "span": 6,
+            "label": 3,
+            "div": 3,
+            "p": 5,
+            "strong": 2
+          },
+          "stack": "\"Brandon Grotesque Regular\""
+        },
+        "Brandon Grotesque Bold": {
+          "chars": 248,
+          "elements": 24,
+          "weights": {
+            "400": 20,
+            "700": 4
+          },
+          "sizes": {
+            "12": 1,
+            "14": 1,
+            "15": 6,
+            "16": 10,
+            "20": 3,
+            "24": 3
+          },
+          "tags": {
+            "summary": 5,
+            "a": 10,
+            "span": 3,
+            "div": 3,
+            "b": 1,
+            "h2": 2
+          },
+          "stack": "\"Brandon Grotesque Bold\""
+        },
+        "Cormorant": {
+          "chars": 14,
+          "elements": 1,
+          "weights": {
+            "500": 1
+          },
+          "sizes": {
+            "60": 1
+          },
+          "tags": {
+            "h1": 1
+          },
+          "stack": "Cormorant, serif"
+        }
+      },
+      "fontSizes": {
+        "12": 195,
+        "13": 30,
+        "14": 17,
+        "15": 254,
+        "16": 92,
+        "18": 534,
+        "20": 81,
+        "24": 9,
+        "60": 14
+      },
+      "lineHeights": {
+        "1.40": 57,
+        "1.00": 3,
+        "1.30": 3
+      },
+      "letterSpacing": {
+        "0.45px": 35,
+        "0.5px": 14,
+        "3.2px": 3,
+        "4.32px": 1,
+        "1.087px": 3,
+        "1.5px": 3,
+        "1px": 2,
+        "0.375px": 1
+      },
+      "textTransforms": {
+        "uppercase": 25,
+        "capitalize": 1
+      },
+      "spacing": {
+        "1": 2,
+        "2": 9,
+        "3": 9,
+        "4": 63,
+        "6": 2,
+        "8": 30,
+        "10": 5,
+        "11": 2,
+        "12": 6,
+        "15": 39,
+        "16": 2,
+        "18": 4,
+        "20": 12,
+        "28": 3,
+        "30": 1,
+        "35": 2,
+        "40": 16,
+        "60": 3,
+        "65": 1,
+        "70": 1,
+        "145": 1
+      },
+      "radii": {
+        "30": 1
+      },
+      "pairs": [
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 683,
+          "sample": "Skip to content",
+          "selector": "a.in-page-link"
+        },
+        {
+          "fg": "#89cadc",
+          "bg": "#000000",
+          "large": false,
+          "chars": 11,
+          "sample": "Get The App",
+          "selector": "a.get-app-cta"
+        },
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 14,
+          "sample": "Cold Brew Bags",
+          "selector": "h1.section-header__title"
+        },
+        {
+          "fg": "#1c1d1d",
+          "bg": "#d3edf4",
+          "large": true,
+          "chars": 9,
+          "sample": "600",
+          "selector": "span.change-price"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#90c1cf",
+          "large": false,
+          "chars": 21,
+          "sample": "BUY NOW",
+          "selector": "a.buynowbtn"
+        },
+        {
+          "fg": "#12b1c5",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 9,
+          "sample": "read more",
+          "selector": "span.morecontect"
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#000000",
+          "large": false,
+          "chars": 13,
+          "sample": "Subscribe Now",
+          "selector": "span"
+        }
+      ],
+      "buttons": [
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        },
+        {
+          "text": "BUY NOW",
+          "color": "#ffffff",
+          "background": "#90c1cf",
+          "radius": "0px",
+          "font": "Brandon Grotesque Bold",
+          "size": 16,
+          "weight": 400,
+          "transform": "none",
+          "padding": "0px 0px"
+        }
+      ],
+      "logos": [
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=95",
+          "alt": "",
+          "width": 95,
+          "height": 65,
+          "where": "header"
+        },
+        {
+          "kind": "img",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=360",
+          "alt": "",
+          "width": 188,
+          "height": 128,
+          "where": "footer"
+        },
+        {
+          "kind": "icon",
+          "src": "https://bluetokaicoffee.com/cdn/shop/files/faveconnew_32x32.png?v=1708418918",
+          "rel": "shortcut icon",
+          "sizes": ""
+        },
+        {
+          "kind": "og-image",
+          "src": "http://bluetokaicoffee.com/cdn/shop/files/og-image_fb86e907-95f5-4bce-a80f-c940e284474d.jpg?v=1692794605"
+        }
+      ],
+      "copy": {
+        "title": "Buy Cold Brew Coffee Bags | Blue Tokai Coffee",
+        "metaDescription": "Elevate your coffee game with our Cold Brew Guide. Enjoy nitrogen-flushed single-serve bags, made with our top coffee blends. Just steep overnight—no equipment needed. Each box makes 15 glasses of refreshing cold brew.",
+        "h1": [
+          "Cold Brew Bags"
+        ],
+        "h2": [
+          "SHOP ONLINE",
+          "ABOUT US"
+        ],
+        "h3": [],
+        "buttons": [
+          "Search",
+          "BUY NOW",
+          "SUBSCRIBE NOW"
+        ],
+        "nav": [],
+        "paragraphs": [
+          "Want to brew smooth, refreshing cups of coffee without special equipment? Our cold brew bags have you covered. With a selection that caters to diverse palates, you can choose between easy-to-craft brews that are rich and smooth, fruity and refreshing, or juicy and sweet.",
+          "The best part? Crafting cold brew with our cold brew bags is simple and straightforward. Just steep them for 14-18 hours, either in your fridge or at room... read more",
+          "SPECIAL OFFERS, BREWING TIPS & RECIPES! GET AN INSIDER ACCESS TO NEW LAUNCHES, EVENTS & MORE - STRAIGHT TO YOUR INBOX! (WE PROMISE NOT TO SPAM!)"
+        ]
+      },
+      "customProps": {
+        "--colorAnnouncement": "#0d0d0d",
+        "--colorAnnouncementText": "#ffffff",
+        "--colorBody": "#ffffff",
+        "--colorBodyAlpha05": "rgba(255, 255, 255, 0.05)",
+        "--colorBodyDim": "#f2f2f2",
+        "--colorBodyLightDim": "#fafafa",
+        "--colorBodyMediumDim": "#f5f5f5",
+        "--colorBorder": "#e8e8e1",
+        "--colorBtnPrimary": "#111111",
+        "--colorBtnPrimaryLight": "#2b2b2b",
+        "--colorBtnPrimaryDim": "#040404",
+        "--colorBtnPrimaryText": "#ffffff",
+        "--colorCartDot": "#ff4f33",
+        "--colorDrawers": "#ffffff",
+        "--colorDrawersDim": "#f2f2f2",
+        "--colorDrawerBorder": "#e8e8e1",
+        "--colorDrawerText": "#000000",
+        "--colorDrawerTextDark": "#000000",
+        "--colorDrawerButton": "#111111",
+        "--colorDrawerButtonText": "#ffffff",
+        "--colorFooter": "#ffffff",
+        "--colorFooterText": "#000000",
+        "--colorFooterTextAlpha01": "#000000",
+        "--colorGridOverlay": "#000000",
+        "--colorGridOverlayOpacity": "0.1",
+        "--colorHeaderTextAlpha01": "rgba(0, 0, 0, 0.1)",
+        "--colorHeroText": "#ffffff",
+        "--colorSmallImageBg": "#ffffff",
+        "--colorLargeImageBg": "#0f0f0f",
+        "--colorImageOverlay": "#000000",
+        "--colorImageOverlayOpacity": "0.1",
+        "--colorImageOverlayTextShadow": "0.2",
+        "--colorLink": "#000000",
+        "--colorModalBg": "#e6e6e6",
+        "--colorNav": "#ffffff",
+        "--colorNavText": "#000000",
+        "--colorPrice": "#1c1d1d",
+        "--colorSaleTag": "#1c1d1d",
+        "--colorSaleTagText": "#ffffff",
+        "--colorTextBody": "#000000",
+        "--colorTextBodyAlpha015": "rgba(0, 0, 0, 0.15)",
+        "--colorTextBodyAlpha005": "rgba(0, 0, 0, 0.05)",
+        "--colorTextBodyAlpha008": "rgba(0, 0, 0, 0.08)",
+        "--colorTextSavings": "#c20000",
+        "--urlIcoSelect": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select.svg)",
+        "--urlIcoSelectFooter": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-footer.svg)",
+        "--urlIcoSelectWhite": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-white.svg)",
+        "--grid-gutter": "17px",
+        "--drawer-gutter": "20px",
+        "--sizeChartMargin": "25px 0",
+        "--sizeChartIconMargin": "5px",
+        "--newsletterReminderPadding": "40px",
+        "--color-body-text": "#000000",
+        "--color-body": "#ffffff",
+        "--color-bg": "#ffffff",
+        "--typeHeaderPrimary": "Cormorant",
+        "--typeHeaderFallback": "serif",
+        "--typeHeaderSize": "36px",
+        "--typeHeaderWeight": "400",
+        "--typeHeaderLineHeight": "1",
+        "--typeHeaderSpacing": "0.0em",
+        "--typeBasePrimary": "\"system_ui\"",
+        "--typeBaseFallback": "-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+        "--typeBaseSize": "18px",
+        "--typeBaseWeight": "400",
+        "--typeBaseSpacing": "0.025em",
+        "--typeBaseLineHeight": "1.4",
+        "--typeBaselineHeightMinus01": "1.3",
+        "--typeCollectionTitle": "20px",
+        "--iconWeight": "2px",
+        "--iconLinecaps": "miter",
+        "--buttonRadius": "0"
+      },
+      "fontFaces": [
+        {
+          "family": "Cormorant",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.bd66e8e0031690b46374315bd1c15a17a8dcd450.woff2\") format(\"woff2\"), url(\"https://bluetokaicoffee.com/cdn/fonts/cormorant/cormorant_n4.e5604516683cb4cc166c001f2ff5f387255e3b45.woff\") format(\"woff\")"
+        },
+        {
+          "family": "slick",
+          "weight": "400",
+          "style": "normal",
+          "src": "url(\"https://bluetokaicoffee.com/cdn/shop/t/82/assets/fonts/slick.eot\")"
+        },
+        {
+          "family": "Brandon Grotesque Regular",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Regular\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Regular.woff?v=1686288034\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Thin",
+          "weight": "300",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Thin\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-thin-italic-58a8a3a8861fe.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-58a8a4b38001d.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Light",
+          "weight": "330",
+          "style": "italic",
+          "src": "local(\"Brandon Grotesque Light\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-light-italic-58a8a4ccb88be.woff?v=1686287393\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Medium",
+          "weight": "400",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Medium\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Medium.woff?v=1686288404\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Bold",
+          "weight": "450",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Bold\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Bold.woff?v=1687499187\") format(\"woff\")"
+        },
+        {
+          "family": "Brandon Grotesque Black",
+          "weight": "500",
+          "style": "normal",
+          "src": "local(\"Brandon Grotesque Black\"), url(\"https://bluetokaicoffee.com/cdn/shop/files/brandon-grotesque-black-58a8a3e824392.woff?v=1686287393\") format(\"woff\")"
+        }
+      ],
+      "internalLinks": [
+        "https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans",
+        "https://bluetokaicoffee.com/collections/aluminium-coffee-capsule",
+        "https://bluetokaicoffee.com/collections/no-equipment-collection",
+        "https://bluetokaicoffee.com/collections/easy-pour",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags",
+        "https://bluetokaicoffee.com/collections/cold-brew-cans",
+        "https://bluetokaicoffee.com/collections/drop-specialty-coffee-concentrate",
+        "https://bluetokaicoffee.com/collections/value-pack",
+        "https://bluetokaicoffee.com/collections/subscriptions",
+        "https://bluetokaicoffee.com/collections/all-products-collection",
+        "https://bluetokaicoffee.com/products/coffee-french-press",
+        "https://bluetokaicoffee.com/collections/matcha-kits",
+        "https://bluetokaicoffee.com/collections/coffee-gift-hampers",
+        "https://bluetokaicoffee.com/collections/brewing-equipment-collection",
+        "https://bluetokaicoffee.com/collections/merchandise",
+        "https://bluetokaicoffee.com/collections/pantry",
+        "https://bluetokaicoffee.com/pages/b2b",
+        "https://bluetokaicoffee.com/pages/grounds-for-play",
+        "https://bluetokaicoffee.com/pages/coffee-farm",
+        "https://bluetokaicoffee.com/pages/events",
+        "https://bluetokaicoffee.com/blogs/blue-tokai-coffee-roasters",
+        "https://bluetokaicoffee.com/blogs/recipe",
+        "https://bluetokaicoffee.com/pages/community-recipes",
+        "https://bluetokaicoffee.com/pages/brewing-guide",
+        "https://bluetokaicoffee.com/pages/indian-flavour-wheel",
+        "https://bluetokaicoffee.com/pages/our-farms",
+        "https://bluetokaicoffee.com/pages/about-us",
+        "https://bluetokaicoffee.com/pages/who-we-are",
+        "https://bluetokaicoffee.com/pages/packaging",
+        "https://bluetokaicoffee.com/pages/partnerships",
+        "https://bluetokaicoffee.com/blogs/press",
+        "https://bluetokaicoffee.com/pages/contact",
+        "https://bluetokaicoffee.com/pages/investors-relations",
+        "https://bluetokaicoffee.com/account",
+        "https://bluetokaicoffee.com/",
+        "https://bluetokaicoffee.com/pages/btc-application-homepage",
+        "https://bluetokaicoffee.com/search",
+        "https://bluetokaicoffee.com/cart",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags/products/kalledeverapura",
+        "https://bluetokaicoffee.com/products/kalledeverapura",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags/products/cold-brew-bag-bold",
+        "https://bluetokaicoffee.com/products/cold-brew-bag-bold",
+        "https://bluetokaicoffee.com/collections/cold-brew-coffee-bags/products/light-blend",
+        "https://bluetokaicoffee.com/products/light-blend",
+        "https://bluetokaicoffee.com/pages/privacy-policy",
+        "https://bluetokaicoffee.com/pages/tracking",
+        "https://bluetokaicoffee.com/pages/wholesale",
+        "https://bluetokaicoffee.com/pages/terms-and-conditions",
+        "https://bluetokaicoffee.com/policies/refund-policy",
+        "https://bluetokaicoffee.com/pages/offer-terms-and-conditions",
+        "https://bluetokaicoffee.com/pages/sitemap",
+        "https://bluetokaicoffee.com/pages/our-roasteries",
+        "https://bluetokaicoffee.com/pages/the-play-bar-project",
+        "https://bluetokaicoffee.com/pages/our-presence",
+        "https://bluetokaicoffee.com/blogs/learn"
+      ],
+      "elementsScanned": 904,
+      "name": "cold-brew-coffee-bags",
+      "screens": {
+        "desktop": "screens/cold-brew-coffee-bags-desktop.jpg"
+      }
+    }
+  ],
+  "logos": [
+    {
+      "kind": "img",
+      "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=95",
+      "alt": "",
+      "width": 95,
+      "height": 65,
+      "where": "header",
+      "page": "home",
+      "file": "logos/img-1.png",
+      "format": "png",
+      "servedAs": "jxl",
+      "natural": "95x65"
+    },
+    {
+      "kind": "img",
+      "src": "https://bluetokaicoffee.com/cdn/shop/files/logo-footer.png?v=1688108473&width=360",
+      "alt": "",
+      "width": 188,
+      "height": 128,
+      "where": "footer",
+      "page": "home",
+      "file": "logos/img-2.png",
+      "format": "png",
+      "servedAs": "jxl",
+      "natural": "188x128"
+    },
+    {
+      "kind": "icon",
+      "src": "https://bluetokaicoffee.com/cdn/shop/files/faveconnew_32x32.png?v=1708418918",
+      "rel": "shortcut icon",
+      "sizes": "",
+      "page": "home",
+      "file": "logos/icon-3.png",
+      "format": "png",
+      "servedAs": "jxl",
+      "natural": "32x32"
+    },
+    {
+      "kind": "og-image",
+      "src": "http://bluetokaicoffee.com/cdn/shop/files/og-image_fb86e907-95f5-4bce-a80f-c940e284474d.jpg?v=1692794605",
+      "page": "home",
+      "file": "logos/og-image-4.png",
+      "format": "png",
+      "servedAs": "avif",
+      "natural": "1200x630"
+    },
+    {
+      "kind": "og-image",
+      "src": "http://bluetokaicoffee.com/cdn/shop/files/Vienna-French-Press-Lifestyle_edit.jpg?v=1746773283",
+      "page": "coffee-french-press",
+      "file": "logos/og-image-5.png",
+      "format": "png",
+      "servedAs": "avif",
+      "natural": "900x1200"
+    }
+  ],
+  "analysis": {
+    "issues": [
+      {
+        "area": "accessibility",
+        "severity": "high",
+        "text": "8 text colour pairs fail WCAG AA contrast, covering 3.7% of the text checked.",
+        "detail": {
+          "pairs": [
+            "#ffffff on #90c1cf (1.96:1, needs 4.5:1) \"BUY NOW\"",
+            "#8ccdde on #fff9ef (1.68:1, needs 3:1) \"+91 96060 47077\"",
+            "#8ccdde on #ffffff (1.76:1, needs 4.5:1) \"DOWNLOAD THE DIGITAL VERSION\"",
+            "#ffffff on #11b1c5 (2.59:1, needs 4.5:1) \"27%\"",
+            "#90c1cf on #ffffff (1.96:1, needs 4.5:1) \"GRIND GUIDE\"",
+            "#fadb29 on #fff9ef (1.32:1, needs 3:1) \"★★★★★\"",
+            "#12b1c5 on #ffffff (2.59:1, needs 4.5:1) \"read more\"",
+            "#f8f2f2 on #f45050 (3.11:1, needs 4.5:1) \"Sold Out\""
+          ]
+        }
+      },
+      {
+        "area": "colour",
+        "severity": "medium",
+        "text": "4 near-identical shades: #ffffff, #fff9ef, #f9f9f9, #fffaf0. Keep them apart only if the difference is intentional; otherwise merge into one.",
+        "detail": {
+          "cluster": "#ffffff"
+        }
+      },
+      {
+        "area": "colour",
+        "severity": "medium",
+        "text": "2 near-identical shades: #e8e8e1, #ededed. Keep them apart only if the difference is intentional; otherwise merge into one.",
+        "detail": {
+          "cluster": "#e8e8e1"
+        }
+      },
+      {
+        "area": "colour",
+        "severity": "medium",
+        "text": "2 near-identical shades: #d2ecf3, #d3edf4. Keep them apart only if the difference is intentional; otherwise merge into one.",
+        "detail": {
+          "cluster": "#d2ecf3"
+        }
+      },
+      {
+        "area": "colour",
+        "severity": "medium",
+        "text": "3 near-identical shades: #90c1cf, #9bc7d4, #89cadc. Keep them apart only if the difference is intentional; otherwise merge into one.",
+        "detail": {
+          "cluster": "#90c1cf"
+        }
+      },
+      {
+        "area": "typography",
+        "severity": "medium",
+        "text": "Brandon Grotesque is loaded as 3 separate font families, one per weight (Brandon Grotesque Regular, Brandon Grotesque Bold, Brandon Grotesque Medium). It should be one family with weights, so bold and regular switch cleanly and fallbacks behave.",
+        "detail": null
+      },
+      {
+        "area": "typography",
+        "severity": "medium",
+        "text": "3 font files declare the wrong weight: \"Brandon Grotesque Thin\" as 300, \"Brandon Grotesque Bold\" as 450, \"Brandon Grotesque Black\" as 500. Browsers then fake bold or pick the wrong file.",
+        "detail": null
+      },
+      {
+        "area": "typography",
+        "severity": "medium",
+        "text": "16 different text sizes in use (10, 12, 13, 14, 15, 16, 17, 18, 20, 22, 26, 28, 30, 32, 40, 60 px). A type scale usually needs 6 to 8.",
+        "detail": null
+      },
+      {
+        "area": "components",
+        "severity": "medium",
+        "text": "8 different button styles (colour, corner, font or casing). Most brands need a primary, a secondary and a text link.",
+        "detail": null
+      },
+      {
+        "area": "logo",
+        "severity": "medium",
+        "text": "The logo is only served as a raster image (no SVG). It will blur on large screens and print. We need the master vector file from the client.",
+        "detail": null
+      },
+      {
+        "area": "spacing",
+        "severity": "low",
+        "text": "Only 55% of spacing values sit on a 4 px grid. Off-grid values: 1, 2, 3, 5, 6, 7, 10, 11, 15, 18, 25, 30, 35, 46 px.",
+        "detail": null
+      },
+      {
+        "area": "spacing",
+        "severity": "low",
+        "text": "25 distinct spacing values in regular use. A spacing scale usually has 8 to 10 steps.",
+        "detail": null
+      },
+      {
+        "area": "shape",
+        "severity": "low",
+        "text": "5 different corner radii (1, 2, 28, 30, 50). Pick one or two.",
+        "detail": null
+      },
+      {
+        "area": "voice",
+        "severity": "low",
+        "text": "Buttons mix casing styles: Sentence case 17, UPPER CASE 14.",
+        "detail": null
+      },
+      {
+        "area": "voice",
+        "severity": "low",
+        "text": "Headings mix casing styles: UPPER CASE 20, Sentence case 4, Title Case 6.",
+        "detail": null
+      },
+      {
+        "area": "logo",
+        "severity": "low",
+        "text": "No Apple touch icon, so saved-to-home-screen shortcuts use a screenshot.",
+        "detail": null
+      }
+    ],
+    "colour": {
+      "clusters": [
+        {
+          "hex": "#ffffff",
+          "l": 1.0000000000000002,
+          "c": 0,
+          "h": 0,
+          "score": 750.05,
+          "share": 40.2,
+          "neutral": true,
+          "roles": {
+            "text": 201,
+            "background": 716,
+            "border": 12,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#ffffff",
+              "roles": {
+                "text": 201,
+                "background": 552,
+                "border": 0,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#fff9ef",
+              "roles": {
+                "text": 0,
+                "background": 144,
+                "border": 0,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#f9f9f9",
+              "roles": {
+                "text": 0,
+                "background": 0,
+                "border": 12,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#fffaf0",
+              "roles": {
+                "text": 0,
+                "background": 20,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#000000",
+          "l": 0,
+          "c": 0,
+          "h": 0,
+          "score": 636.85,
+          "share": 34.1,
+          "neutral": true,
+          "roles": {
+            "text": 10777,
+            "background": 18,
+            "border": 2,
+            "fill": 19
+          },
+          "members": [
+            {
+              "hex": "#000000",
+              "roles": {
+                "text": 10777,
+                "background": 18,
+                "border": 2,
+                "fill": 19
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#e8e8e1",
+          "l": 0.9290534417639864,
+          "c": 0.009344461904032628,
+          "h": 106.58009842445404,
+          "score": 160,
+          "share": 8.6,
+          "neutral": true,
+          "roles": {
+            "text": 0,
+            "background": 0,
+            "border": 80,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#e8e8e1",
+              "roles": {
+                "text": 0,
+                "background": 0,
+                "border": 60,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#ededed",
+              "roles": {
+                "text": 0,
+                "background": 0,
+                "border": 20,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#d2ecf3",
+          "l": 0.9262188154033272,
+          "c": 0.02898135129506513,
+          "h": 215.71474535699227,
+          "score": 148,
+          "share": 7.9,
+          "neutral": false,
+          "roles": {
+            "text": 0,
+            "background": 148,
+            "border": 0,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#d2ecf3",
+              "roles": {
+                "text": 0,
+                "background": 121,
+                "border": 0,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#d3edf4",
+              "roles": {
+                "text": 0,
+                "background": 27,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#0f0f0f",
+          "l": 0.1684161249998783,
+          "c": 0,
+          "h": 0,
+          "score": 61.15,
+          "share": 3.3,
+          "neutral": true,
+          "roles": {
+            "text": 23,
+            "background": 60,
+            "border": 0,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#0f0f0f",
+              "roles": {
+                "text": 0,
+                "background": 60,
+                "border": 0,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#0e0e0e",
+              "roles": {
+                "text": 23,
+                "background": 0,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#90c1cf",
+          "l": 0.7811423942300961,
+          "c": 0.0550591811138649,
+          "h": 217.28227026407174,
+          "score": 46.849999999999994,
+          "share": 2.5,
+          "neutral": false,
+          "roles": {
+            "text": 77,
+            "background": 17,
+            "border": 13,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#90c1cf",
+              "roles": {
+                "text": 11,
+                "background": 17,
+                "border": 9,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#9bc7d4",
+              "roles": {
+                "text": 0,
+                "background": 0,
+                "border": 4,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#89cadc",
+              "roles": {
+                "text": 66,
+                "background": 0,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#f2f2f2",
+          "l": 0.9611513666441094,
+          "c": 0,
+          "h": 0,
+          "score": 33.4,
+          "share": 1.8,
+          "neutral": true,
+          "roles": {
+            "text": 8,
+            "background": 33,
+            "border": 0,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#f2f2f2",
+              "roles": {
+                "text": 0,
+                "background": 33,
+                "border": 0,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#f8f2f2",
+              "roles": {
+                "text": 8,
+                "background": 0,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#4d4c4c",
+          "l": 0.41748693963659633,
+          "c": 0.0013218618590696855,
+          "h": 17.21034294679373,
+          "score": 10,
+          "share": 0.5,
+          "neutral": true,
+          "roles": {
+            "text": 0,
+            "background": 0,
+            "border": 5,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#4d4c4c",
+              "roles": {
+                "text": 0,
+                "background": 0,
+                "border": 5,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#8ccdde",
+          "l": 0.8105157075926614,
+          "c": 0.06994579818316653,
+          "h": 215.9337270316573,
+          "score": 7,
+          "share": 0.4,
+          "neutral": false,
+          "roles": {
+            "text": 100,
+            "background": 0,
+            "border": 1,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#8ccdde",
+              "roles": {
+                "text": 100,
+                "background": 0,
+                "border": 1,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#1c1d1d",
+          "l": 0.22967040083445914,
+          "c": 0.0015223751437982722,
+          "h": 197.05069939198265,
+          "score": 3.6,
+          "share": 0.2,
+          "neutral": true,
+          "roles": {
+            "text": 72,
+            "background": 0,
+            "border": 0,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#1c1d1d",
+              "roles": {
+                "text": 72,
+                "background": 0,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#ffd20f",
+          "l": 0.8771121128552208,
+          "c": 0.17778712213415263,
+          "h": 92.9290349142322,
+          "score": 2.5,
+          "share": 0.1,
+          "neutral": false,
+          "roles": {
+            "text": 10,
+            "background": 2,
+            "border": 0,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#ffd20f",
+              "roles": {
+                "text": 0,
+                "background": 2,
+                "border": 0,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#fadb29",
+              "roles": {
+                "text": 10,
+                "background": 0,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#11b1c5",
+          "l": 0.6970956960032518,
+          "c": 0.11811353344116012,
+          "h": 209.24691334519056,
+          "score": 2.45,
+          "share": 0.1,
+          "neutral": false,
+          "roles": {
+            "text": 9,
+            "background": 2,
+            "border": 0,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#11b1c5",
+              "roles": {
+                "text": 0,
+                "background": 2,
+                "border": 0,
+                "fill": 0
+              }
+            },
+            {
+              "hex": "#12b1c5",
+              "roles": {
+                "text": 9,
+                "background": 0,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#424040",
+          "l": 0.37345769557080605,
+          "c": 0.0027272793096151165,
+          "h": 17.27871645033997,
+          "score": 1.75,
+          "share": 0.1,
+          "neutral": true,
+          "roles": {
+            "text": 35,
+            "background": 0,
+            "border": 0,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#424040",
+              "roles": {
+                "text": 35,
+                "background": 0,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#f45050",
+          "l": 0.658644979426279,
+          "c": 0.20056794150819227,
+          "h": 24.505928226939318,
+          "score": 1,
+          "share": 0.1,
+          "neutral": false,
+          "roles": {
+            "text": 0,
+            "background": 1,
+            "border": 0,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#f45050",
+              "roles": {
+                "text": 0,
+                "background": 1,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        },
+        {
+          "hex": "#929292",
+          "l": 0.6599577855819709,
+          "c": 0,
+          "h": 0,
+          "score": 0.35,
+          "share": 0,
+          "neutral": true,
+          "roles": {
+            "text": 7,
+            "background": 0,
+            "border": 0,
+            "fill": 0
+          },
+          "members": [
+            {
+              "hex": "#929292",
+              "roles": {
+                "text": 7,
+                "background": 0,
+                "border": 0,
+                "fill": 0
+              }
+            }
+          ]
+        }
+      ],
+      "distinctColours": 26
+    },
+    "contrast": {
+      "pairs": [
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 3630,
+          "sample": "Skip to content",
+          "selector": "a.in-page-link",
+          "pages": [
+            "home",
+            "indian-flavour-wheel",
+            "all-products-collection",
+            "coffee-french-press",
+            "contact",
+            "cold-brew-coffee-bags"
+          ],
+          "ratio": 21,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 891,
+          "sample": "Blue Tokai Coffee Roasters",
+          "selector": "span.visually-hidden",
+          "pages": [
+            "home",
+            "indian-flavour-wheel",
+            "all-products-collection",
+            "coffee-french-press",
+            "cold-brew-coffee-bags"
+          ],
+          "ratio": 21,
+          "need": 3,
+          "pass": true
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fff9ef",
+          "large": true,
+          "chars": 771,
+          "sample": "FRENCH PRESS",
+          "selector": "strong",
+          "pages": [
+            "coffee-french-press",
+            "contact"
+          ],
+          "ratio": 20.05,
+          "need": 3,
+          "pass": true
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fff9ef",
+          "large": false,
+          "chars": 755,
+          "sample": "Roasted & Ground Coffee",
+          "selector": "span",
+          "pages": [
+            "home",
+            "coffee-french-press",
+            "contact"
+          ],
+          "ratio": 20.05,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fffaf0",
+          "large": false,
+          "chars": 411,
+          "sample": "Our gift-boxes are custom-made for your coffee-loving friend",
+          "selector": "p",
+          "pages": [
+            "all-products-collection"
+          ],
+          "ratio": 20.18,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#90c1cf",
+          "large": false,
+          "chars": 100,
+          "sample": "BUY NOW",
+          "selector": "a.buynowbtn",
+          "pages": [
+            "home",
+            "coffee-french-press",
+            "cold-brew-coffee-bags"
+          ],
+          "ratio": 1.96,
+          "need": 4.5,
+          "pass": false
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#000000",
+          "large": false,
+          "chars": 78,
+          "sample": "Subscribe Now",
+          "selector": "span",
+          "pages": [
+            "home",
+            "indian-flavour-wheel",
+            "all-products-collection",
+            "coffee-french-press",
+            "contact",
+            "cold-brew-coffee-bags"
+          ],
+          "ratio": 21,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#8ccdde",
+          "bg": "#fff9ef",
+          "large": true,
+          "chars": 72,
+          "sample": "+91 96060 47077",
+          "selector": "a",
+          "pages": [
+            "contact"
+          ],
+          "ratio": 1.68,
+          "need": 3,
+          "pass": false
+        },
+        {
+          "fg": "#89cadc",
+          "bg": "#000000",
+          "large": false,
+          "chars": 66,
+          "sample": "Get The App",
+          "selector": "a.get-app-cta",
+          "pages": [
+            "home",
+            "indian-flavour-wheel",
+            "all-products-collection",
+            "coffee-french-press",
+            "contact",
+            "cold-brew-coffee-bags"
+          ],
+          "ratio": 11.55,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#000000",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 60,
+          "sample": "BUY NOW",
+          "selector": "a",
+          "pages": [
+            "all-products-collection",
+            "coffee-french-press",
+            "contact"
+          ],
+          "ratio": 17.19,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#424040",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 35,
+          "sample": "BUY NOW",
+          "selector": "a",
+          "pages": [
+            "all-products-collection"
+          ],
+          "ratio": 8.43,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#1c1d1d",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 33,
+          "sample": "2,349",
+          "selector": "span.change-price",
+          "pages": [
+            "home"
+          ],
+          "ratio": 13.83,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#1c1d1d",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 30,
+          "sample": "Happy",
+          "selector": "h2",
+          "pages": [
+            "home",
+            "coffee-french-press"
+          ],
+          "ratio": 16.9,
+          "need": 3,
+          "pass": true
+        },
+        {
+          "fg": "#8ccdde",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 28,
+          "sample": "DOWNLOAD THE DIGITAL VERSION",
+          "selector": "a.downwheeldg",
+          "pages": [
+            "indian-flavour-wheel"
+          ],
+          "ratio": 1.76,
+          "need": 4.5,
+          "pass": false
+        },
+        {
+          "fg": "#0e0e0e",
+          "bg": "#d3edf4",
+          "large": false,
+          "chars": 23,
+          "sample": "Learn More",
+          "selector": "a.subclickbtn",
+          "pages": [
+            "home"
+          ],
+          "ratio": 15.8,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#11b1c5",
+          "large": false,
+          "chars": 23,
+          "sample": "27%",
+          "selector": "span.product__price-savings",
+          "pages": [
+            "coffee-french-press"
+          ],
+          "ratio": 2.59,
+          "need": 4.5,
+          "pass": false
+        },
+        {
+          "fg": "#000000",
+          "bg": "#ffd20f",
+          "large": false,
+          "chars": 18,
+          "sample": "Limited Release",
+          "selector": "span.custom-newlaunch",
+          "pages": [
+            "home"
+          ],
+          "ratio": 14.48,
+          "need": 4.5,
+          "pass": true
+        },
+        {
+          "fg": "#90c1cf",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 11,
+          "sample": "GRIND GUIDE",
+          "selector": "span.view-grind-guide",
+          "pages": [
+            "coffee-french-press"
+          ],
+          "ratio": 1.96,
+          "need": 4.5,
+          "pass": false
+        },
+        {
+          "fg": "#fadb29",
+          "bg": "#fff9ef",
+          "large": true,
+          "chars": 10,
+          "sample": "★★★★★",
+          "selector": "span.testimonial-stars",
+          "pages": [
+            "home",
+            "coffee-french-press"
+          ],
+          "ratio": 1.32,
+          "need": 3,
+          "pass": false
+        },
+        {
+          "fg": "#1c1d1d",
+          "bg": "#d3edf4",
+          "large": true,
+          "chars": 9,
+          "sample": "600",
+          "selector": "span.change-price",
+          "pages": [
+            "cold-brew-coffee-bags"
+          ],
+          "ratio": 13.83,
+          "need": 3,
+          "pass": true
+        },
+        {
+          "fg": "#12b1c5",
+          "bg": "#ffffff",
+          "large": false,
+          "chars": 9,
+          "sample": "read more",
+          "selector": "span.morecontect",
+          "pages": [
+            "cold-brew-coffee-bags"
+          ],
+          "ratio": 2.59,
+          "need": 4.5,
+          "pass": false
+        },
+        {
+          "fg": "#f8f2f2",
+          "bg": "#f45050",
+          "large": false,
+          "chars": 8,
+          "sample": "Sold Out",
+          "selector": "div.grid-product__tag",
+          "pages": [
+            "home"
+          ],
+          "ratio": 3.11,
+          "need": 4.5,
+          "pass": false
+        },
+        {
+          "fg": "#929292",
+          "bg": "#ffffff",
+          "large": true,
+          "chars": 7,
+          "sample": "₹ 3,099",
+          "selector": "span.product__price",
+          "pages": [
+            "coffee-french-press"
+          ],
+          "ratio": 3.11,
+          "need": 3,
+          "pass": true
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fffaf0",
+          "large": true,
+          "chars": 4,
+          "sample": "Gift",
+          "selector": "h3.toptext-title",
+          "pages": [
+            "all-products-collection"
+          ],
+          "ratio": 20.18,
+          "need": 3,
+          "pass": true
+        },
+        {
+          "fg": "#000000",
+          "bg": "#d2ecf3",
+          "large": false,
+          "chars": 3,
+          "sample": "MRP",
+          "selector": "span.mrpsale",
+          "pages": [
+            "coffee-french-press"
+          ],
+          "ratio": 17.03,
+          "need": 4.5,
+          "pass": true
+        }
+      ],
+      "failing": 8,
+      "textChars": 7085
+    },
+    "typography": {
+      "families": [
+        {
+          "family": "Brandon Grotesque Regular",
+          "chars": 7388,
+          "elements": 270,
+          "weights": {
+            "100": 1,
+            "400": 219,
+            "500": 4,
+            "600": 28,
+            "700": 18
+          },
+          "sizes": {
+            "0": 4,
+            "12": 18,
+            "13": 12,
+            "14": 16,
+            "15": 122,
+            "16": 26,
+            "17": 7,
+            "18": 35,
+            "20": 11,
+            "26": 14,
+            "28": 1,
+            "30": 3,
+            "32": 1
+          },
+          "tags": {
+            "a": 127,
+            "span": 49,
+            "label": 18,
+            "button": 5,
+            "div": 13,
+            "p": 49,
+            "cite": 2,
+            "h4": 2,
+            "i": 1,
+            "strong": 3,
+            "b": 1
+          },
+          "stack": "\"Brandon Grotesque Regular\"",
+          "share": 65.2,
+          "system": false,
+          "icon": false
+        },
+        {
+          "family": "Brandon Grotesque Bold",
+          "chars": 2442,
+          "elements": 187,
+          "weights": {
+            "400": 154,
+            "600": 9,
+            "700": 24
+          },
+          "sizes": {
+            "10": 18,
+            "12": 10,
+            "14": 8,
+            "15": 43,
+            "16": 60,
+            "17": 5,
+            "18": 12,
+            "20": 12,
+            "22": 10,
+            "24": 3,
+            "28": 5,
+            "30": 1
+          },
+          "tags": {
+            "summary": 30,
+            "a": 68,
+            "span": 23,
+            "div": 33,
+            "b": 15,
+            "h2": 17,
+            "label": 1
+          },
+          "stack": "\"Brandon Grotesque Bold\"",
+          "share": 21.5,
+          "system": false,
+          "icon": false
+        },
+        {
+          "family": "Brandon Grotesque Medium",
+          "chars": 1161,
+          "elements": 44,
+          "weights": {
+            "400": 43,
+            "600": 1
+          },
+          "sizes": {
+            "12": 1,
+            "14": 17,
+            "16": 15,
+            "20": 9,
+            "38": 1,
+            "44": 1
+          },
+          "tags": {
+            "label": 2,
+            "span": 39,
+            "h2": 2,
+            "a": 1
+          },
+          "stack": "\"Brandon Grotesque Medium\"",
+          "share": 10.2,
+          "system": false,
+          "icon": false
+        },
+        {
+          "family": "Cormorant",
+          "chars": 344,
+          "elements": 25,
+          "weights": {
+            "400": 6,
+            "500": 19
+          },
+          "sizes": {
+            "40": 2,
+            "48": 1,
+            "56": 1,
+            "60": 21
+          },
+          "tags": {
+            "h2": 7,
+            "i": 7,
+            "h3": 8,
+            "h1": 2,
+            "p": 1
+          },
+          "stack": "Cormorant, serif",
+          "share": 3,
+          "system": false,
+          "icon": false
+        }
+      ],
+      "groups": [
+        {
+          "family": "Brandon Grotesque",
+          "members": [
+            "Brandon Grotesque Regular",
+            "Brandon Grotesque Bold",
+            "Brandon Grotesque Medium"
+          ],
+          "chars": 10991,
+          "share": 96.9,
+          "system": false
+        },
+        {
+          "family": "Cormorant",
+          "members": [
+            "Cormorant"
+          ],
+          "chars": 344,
+          "share": 3,
+          "system": false
+        }
+      ],
+      "sizes": [
+        10,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        22,
+        26,
+        28,
+        30,
+        32,
+        40,
+        60
+      ],
+      "sizeUse": {
+        "10": 554,
+        "12": 1304,
+        "13": 180,
+        "14": 681,
+        "15": 1743,
+        "16": 889,
+        "17": 424,
+        "18": 1162,
+        "20": 2391,
+        "22": 61,
+        "24": 9,
+        "26": 1360,
+        "28": 77,
+        "30": 43,
+        "32": 69,
+        "38": 16,
+        "40": 77,
+        "44": 4,
+        "48": 21,
+        "56": 31,
+        "60": 215
+      },
+      "weights": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "lineHeights": {
+        "1.40": 396,
+        "1.00": 39,
+        "NaN": 4,
+        "1.65": 6,
+        "1.31": 9,
+        "1.30": 15,
+        "1.19": 1,
+        "1.17": 3,
+        "2.00": 10,
+        "1.20": 2,
+        "1.60": 18,
+        "1.53": 2,
+        "1.13": 1,
+        "0.94": 1,
+        "1.07": 1,
+        "1.42": 2,
+        "1.63": 6,
+        "1.46": 10
+      }
+    },
+    "spacing": {
+      "base": 4,
+      "onGrid": 55,
+      "values": {
+        "1": 16,
+        "2": 59,
+        "3": 39,
+        "4": 387,
+        "5": 21,
+        "6": 31,
+        "7": 33,
+        "8": 209,
+        "9": 3,
+        "10": 69,
+        "11": 30,
+        "12": 54,
+        "13": 8,
+        "14": 4,
+        "15": 299,
+        "16": 12,
+        "18": 29,
+        "20": 104,
+        "22": 4,
+        "24": 2,
+        "25": 17,
+        "26": 1,
+        "28": 20,
+        "30": 39,
+        "35": 14,
+        "38": 4,
+        "40": 127,
+        "44": 14,
+        "45": 6,
+        "46": 9,
+        "50": 15,
+        "55": 2,
+        "60": 20,
+        "65": 6,
+        "70": 2,
+        "75": 2,
+        "78": 12,
+        "80": 7,
+        "90": 2,
+        "100": 1,
+        "101": 4,
+        "145": 6,
+        "316": 1
+      },
+      "offGrid": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        10,
+        11,
+        15,
+        18,
+        25,
+        30,
+        35,
+        46,
+        50,
+        78
+      ],
+      "radii": {
+        "1": 7,
+        "2": 10,
+        "20": 2,
+        "28": 9,
+        "30": 6,
+        "40": 1,
+        "50": 20
+      }
+    },
+    "buttons": [
+      {
+        "text": "BUY NOW",
+        "color": "#ffffff",
+        "background": "#90c1cf",
+        "radius": "0px",
+        "font": "Brandon Grotesque Bold",
+        "size": 16,
+        "weight": 400,
+        "transform": "none",
+        "padding": "0px 0px",
+        "page": "home",
+        "count": 12
+      },
+      {
+        "text": "BUY NOW",
+        "color": "#424040",
+        "background": "#d3edf4",
+        "radius": "2px",
+        "font": "Brandon Grotesque Bold",
+        "size": 16,
+        "weight": 400,
+        "transform": "none",
+        "padding": "8px 8px",
+        "page": "all-products-collection",
+        "count": 3
+      },
+      {
+        "text": "Learn More",
+        "color": "#0e0e0e",
+        "background": "#d3edf4",
+        "radius": "2px",
+        "font": "Brandon Grotesque Bold",
+        "size": 18,
+        "weight": 400,
+        "transform": "uppercase",
+        "padding": "10px 40px",
+        "page": "home",
+        "count": 2
+      },
+      {
+        "text": "Previous",
+        "color": null,
+        "background": "#ffffff",
+        "radius": "0px",
+        "font": "Brandon Grotesque Regular",
+        "size": 0,
+        "weight": 400,
+        "transform": "none",
+        "padding": "0px 0px",
+        "page": "home",
+        "count": 1
+      },
+      {
+        "text": "Next",
+        "color": "#000000",
+        "background": "#ffffff",
+        "radius": "0px",
+        "font": "Brandon Grotesque Regular",
+        "size": 0,
+        "weight": 400,
+        "transform": "none",
+        "padding": "0px 0px",
+        "page": "home",
+        "count": 1
+      },
+      {
+        "text": "Previous",
+        "color": null,
+        "background": "image",
+        "radius": "0px",
+        "font": "Brandon Grotesque Regular",
+        "size": 0,
+        "weight": 400,
+        "transform": "none",
+        "padding": "0px 0px",
+        "page": "home",
+        "count": 1
+      },
+      {
+        "text": "Next",
+        "color": "#000000",
+        "background": "image",
+        "radius": "0px",
+        "font": "Brandon Grotesque Regular",
+        "size": 0,
+        "weight": 400,
+        "transform": "none",
+        "padding": "0px 0px",
+        "page": "home",
+        "count": 1
+      },
+      {
+        "text": "Learn More",
+        "color": "#ffffff",
+        "background": "#90c1cf",
+        "radius": "2px",
+        "font": "Brandon Grotesque Bold",
+        "size": 18,
+        "weight": 400,
+        "transform": "uppercase",
+        "padding": "8px 24px",
+        "page": "home",
+        "count": 1
+      },
+      {
+        "text": "CHECK",
+        "color": "#ffffff",
+        "background": "#90c1cf",
+        "radius": "0px",
+        "font": "Brandon Grotesque Regular",
+        "size": 14,
+        "weight": 700,
+        "transform": "uppercase",
+        "padding": "15px 20px",
+        "page": "coffee-french-press",
+        "count": 1
+      },
+      {
+        "text": "BUY NOW",
+        "color": "#000000",
+        "background": "#d3edf4",
+        "radius": "2px",
+        "font": "Brandon Grotesque Regular",
+        "size": 14,
+        "weight": 600,
+        "transform": "uppercase",
+        "padding": "10px 50px",
+        "page": "coffee-french-press",
+        "count": 1
+      }
+    ],
+    "voice": {
+      "paragraphsSampled": 30,
+      "avgWordsPerSentence": 11.4,
+      "exclamations": 25,
+      "we": 24,
+      "you": 26,
+      "buttonCasing": {
+        "Sentence case": 17,
+        "UPPER CASE": 14
+      },
+      "headingCasing": {
+        "UPPER CASE": 20,
+        "Sentence case": 4,
+        "Title Case": 6
+      }
+    },
+    "customProps": {
+      "--colorAnnouncement": "#0d0d0d",
+      "--colorAnnouncementText": "#ffffff",
+      "--colorBody": "#ffffff",
+      "--colorBodyAlpha05": "rgba(255, 255, 255, 0.05)",
+      "--colorBodyDim": "#f2f2f2",
+      "--colorBodyLightDim": "#fafafa",
+      "--colorBodyMediumDim": "#f5f5f5",
+      "--colorBorder": "#e8e8e1",
+      "--colorBtnPrimary": "#111111",
+      "--colorBtnPrimaryLight": "#2b2b2b",
+      "--colorBtnPrimaryDim": "#040404",
+      "--colorBtnPrimaryText": "#ffffff",
+      "--colorCartDot": "#ff4f33",
+      "--colorDrawers": "#ffffff",
+      "--colorDrawersDim": "#f2f2f2",
+      "--colorDrawerBorder": "#e8e8e1",
+      "--colorDrawerText": "#000000",
+      "--colorDrawerTextDark": "#000000",
+      "--colorDrawerButton": "#111111",
+      "--colorDrawerButtonText": "#ffffff",
+      "--colorFooter": "#ffffff",
+      "--colorFooterText": "#000000",
+      "--colorFooterTextAlpha01": "#000000",
+      "--colorGridOverlay": "#000000",
+      "--colorGridOverlayOpacity": "0.1",
+      "--colorHeaderTextAlpha01": "rgba(0, 0, 0, 0.1)",
+      "--colorHeroText": "#ffffff",
+      "--colorSmallImageBg": "#ffffff",
+      "--colorLargeImageBg": "#0f0f0f",
+      "--colorImageOverlay": "#000000",
+      "--colorImageOverlayOpacity": "0.1",
+      "--colorImageOverlayTextShadow": "0.2",
+      "--colorLink": "#000000",
+      "--colorModalBg": "#e6e6e6",
+      "--colorNav": "#ffffff",
+      "--colorNavText": "#000000",
+      "--colorPrice": "#1c1d1d",
+      "--colorSaleTag": "#1c1d1d",
+      "--colorSaleTagText": "#ffffff",
+      "--colorTextBody": "#000000",
+      "--colorTextBodyAlpha015": "rgba(0, 0, 0, 0.15)",
+      "--colorTextBodyAlpha005": "rgba(0, 0, 0, 0.05)",
+      "--colorTextBodyAlpha008": "rgba(0, 0, 0, 0.08)",
+      "--colorTextSavings": "#c20000",
+      "--urlIcoSelect": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select.svg)",
+      "--urlIcoSelectFooter": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-footer.svg)",
+      "--urlIcoSelectWhite": "url(//bluetokaicoffee.com/cdn/shop/t/82/assets/ico-select-white.svg)",
+      "--grid-gutter": "17px",
+      "--drawer-gutter": "20px",
+      "--sizeChartMargin": "25px 0",
+      "--sizeChartIconMargin": "5px",
+      "--newsletterReminderPadding": "40px",
+      "--color-body-text": "#000000",
+      "--color-body": "#ffffff",
+      "--color-bg": "#ffffff",
+      "--typeHeaderPrimary": "Cormorant",
+      "--typeHeaderFallback": "serif",
+      "--typeHeaderSize": "36px",
+      "--typeHeaderWeight": "400",
+      "--typeHeaderLineHeight": "1",
+      "--typeHeaderSpacing": "0.0em",
+      "--typeBasePrimary": "\"system_ui\"",
+      "--typeBaseFallback": "-apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', 'Liberation Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji'",
+      "--typeBaseSize": "18px",
+      "--typeBaseWeight": "400",
+      "--typeBaseSpacing": "0.025em",
+      "--typeBaseLineHeight": "1.4",
+      "--typeBaselineHeightMinus01": "1.3",
+      "--typeCollectionTitle": "20px",
+      "--iconWeight": "2px",
+      "--iconLinecaps": "miter",
+      "--buttonRadius": "0"
+    },
+    "proposed": {
+      "note": "Read from the live site by npm run audit. Copy what the client keeps into brand.json after gate GA. Colour roles are guesses by usage: check them.",
+      "colors": {
+        "primary": "#d2ecf3",
+        "secondary": "#90c1cf",
+        "accent": "#8ccdde",
+        "neutral": "#000000"
+      },
+      "fonts": {
+        "display": {
+          "family": "Brandon Grotesque",
+          "loadedAs": [
+            "Brandon Grotesque Regular",
+            "Brandon Grotesque Bold",
+            "Brandon Grotesque Medium"
+          ],
+          "fallback": "sans-serif",
+          "licence": "unknown: check with the client"
+        },
+        "body": {
+          "family": "Brandon Grotesque",
+          "loadedAs": [
+            "Brandon Grotesque Regular",
+            "Brandon Grotesque Bold",
+            "Brandon Grotesque Medium"
+          ],
+          "fallback": "sans-serif",
+          "licence": "unknown: check with the client"
+        }
+      },
+      "observedTextPairs": [
+        {
+          "fg": "#000000",
+          "bg": "#ffffff",
+          "ratio": 21,
+          "pass": true,
+          "chars": 4521
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fff9ef",
+          "ratio": 20.05,
+          "pass": true,
+          "chars": 1526
+        },
+        {
+          "fg": "#000000",
+          "bg": "#fffaf0",
+          "ratio": 20.18,
+          "pass": true,
+          "chars": 415
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#90c1cf",
+          "ratio": 1.96,
+          "pass": false,
+          "chars": 100
+        },
+        {
+          "fg": "#ffffff",
+          "bg": "#000000",
+          "ratio": 21,
+          "pass": true,
+          "chars": 78
+        },
+        {
+          "fg": "#8ccdde",
+          "bg": "#fff9ef",
+          "ratio": 1.68,
+          "pass": false,
+          "chars": 72
+        },
+        {
+          "fg": "#89cadc",
+          "bg": "#000000",
+          "ratio": 11.55,
+          "pass": true,
+          "chars": 66
+        },
+        {
+          "fg": "#000000",
+          "bg": "#d3edf4",
+          "ratio": 17.19,
+          "pass": true,
+          "chars": 60
+        },
+        {
+          "fg": "#1c1d1d",
+          "bg": "#d3edf4",
+          "ratio": 13.83,
+          "pass": true,
+          "chars": 42
+        },
+        {
+          "fg": "#424040",
+          "bg": "#d3edf4",
+          "ratio": 8.43,
+          "pass": true,
+          "chars": 35
+        },
+        {
+          "fg": "#1c1d1d",
+          "bg": "#ffffff",
+          "ratio": 16.9,
+          "pass": true,
+          "chars": 30
+        }
+      ],
+      "migration": {
+        "colors": {
+          "#ffffff": "#ffffff",
+          "#fff9ef": "#ffffff",
+          "#f9f9f9": "#ffffff",
+          "#fffaf0": "#ffffff",
+          "#000000": "#000000",
+          "#e8e8e1": "#e8e8e1",
+          "#ededed": "#e8e8e1",
+          "#d2ecf3": "#d2ecf3",
+          "#d3edf4": "#d2ecf3",
+          "#0f0f0f": "#0f0f0f",
+          "#0e0e0e": "#0f0f0f",
+          "#90c1cf": "#90c1cf",
+          "#9bc7d4": "#90c1cf",
+          "#89cadc": "#90c1cf",
+          "#f2f2f2": "#f2f2f2",
+          "#f8f2f2": "#f2f2f2",
+          "#4d4c4c": "#4d4c4c",
+          "#8ccdde": "#8ccdde",
+          "#1c1d1d": "#1c1d1d",
+          "#ffd20f": "#ffd20f",
+          "#fadb29": "#ffd20f",
+          "#11b1c5": "#11b1c5",
+          "#12b1c5": "#11b1c5",
+          "#424040": "#424040",
+          "#f45050": "#f45050",
+          "#929292": "#929292"
+        },
+        "fonts": {
+          "Brandon Grotesque Regular": "body",
+          "Brandon Grotesque Bold": "body",
+          "Brandon Grotesque Medium": "body",
+          "Cormorant": "body"
+        }
+      }
+    }
+  }
+}

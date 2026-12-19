@@ -1,21 +1,41 @@
 ---
 name: brand-design-process
-description: Run a new client brief through the agency's eight-step brand design language process, from brief to brand book, stopping at each client sign-off gate. Use for a new brand, a rebrand, or to continue a brand already in the brands folder.
+description: Run a client brand through the agency's brand design language process, from a blank-page brief or an audit of an existing brand's website, to brand book, stopping at each client sign-off gate. Use for a new brand, an existing brand with a website, a rebrand, or to continue a brand already in the brands folder.
 ---
 
 # Brand design process
 
-This skill runs one client brand through the eight steps in the `notoriousmaps95/brand-design-process` repository, the same way every time. The repository holds the scripts, templates and a finished reference brand (`brands/stillhour/`, Stillhour Coffee). The skill holds the order, the judgement calls and the gates.
+This skill runs one client brand through the steps in the `notoriousmaps95/brand-design-process` repository, the same way every time. The repository holds the scripts, templates and a finished reference brand (`brands/stillhour/`, Stillhour Coffee). The skill holds the order, the judgement calls and the gates.
 
 ## Before you start
 
 1. **Get the repository.** If the working directory has no `docs/PROCESS.md`, clone `https://github.com/notoriousmaps95/brand-design-process`. Run `npm install`. For logo lockups and PDFs you also need `pip install -r requirements.txt` and Playwright with Chromium.
 2. **Find out where the brand is.** If `brands/<slug>/` exists, run `npm run status -- <slug>` and continue from the step it names. Never redo a step that has an approved gate after it unless the client asked for a change.
-3. **New brand:** pick a slug (lowercase, hyphens) and run `npm run new-brand -- <slug> "Brand Name"`. This creates `DESIGN.md`, `BRIEF.md`, `LOGO-RATIONALE.md`, `brand.json` and `tokens/base.json` in `brands/<slug>/`. If there is no name yet, use a working slug and rename the folder after gate G1.
-4. **Work on a branch** named `brand/<slug>` and open one pull request per brand. Commit after each step, so each gate has a clean diff to review.
-5. **Look at Stillhour** when unsure what "done" looks like for a step. Copy its structure, never its content.
+3. **Pick the track.** If the client already has a brand and a live website, use the **existing-brand track** (next section) unless they want a full rebrand with nothing kept. Otherwise use the new-brand track.
+4. **New brand:** pick a slug (lowercase, hyphens) and run `npm run new-brand -- <slug> "Brand Name"`. This creates `DESIGN.md`, `BRIEF.md`, `LOGO-RATIONALE.md`, `brand.json` and `tokens/base.json` in `brands/<slug>/`. If there is no name yet, use a working slug and rename the folder after gate G1.
+5. **Work on a branch** named `brand/<slug>` and open one pull request per brand. Commit after each step, so each gate has a clean diff to review.
+6. **Look at Stillhour** when unsure what "done" looks like for a step. Copy its structure, never its content.
 
-## The steps and gates
+## Existing-brand track
+
+For a client who already has a brand and a website. We read what is there, agree with the client how much to change, and design only the gaps. Worked example: `brands/blue-tokai/` (a test on a real site, not a client).
+
+1. **Set up.** `npm run new-brand -- <slug> "Brand Name" --existing https://their-site.com`. This adds `AUDIT.md` and `ROLLOUT.md`, sets `track`, `website`, `scope` and `migration` in `brand.json`, and puts gate GA in place of G1.
+2. **Step A1, audit.** `npm run audit -- <slug>` crawls the home page and up to 5 key pages (about, shop, a product, contact, journal) and writes `audit/report.html` (the client-facing evidence), `audit/report.jpg`, `audit/audit.json`, screenshots, the logo and icon files the site serves, and `audit/proposed-brand.json`. Use `--pages N` for more pages and `--reanalyse` to rebuild the report without crawling. If the cloud environment blocks the site, ask the person to allow the site's host and its CDN, or run the audit on their machine.
+3. **Read the report, then fill `AUDIT.md` section 1.** The script finds the facts; you add the judgement. Check every flagged issue on the screenshots before repeating it (a near-duplicate cream may be intentional). Quote three real lines for the voice. Ask the client what else carries the brand (packaging, signage, app, social).
+4. **Step A2, keep, fix or replace.** Fill the table in `AUDIT.md` section 2 for logo, colour, type, voice, layout and imagery. Judge each on equity (do customers recognise it: years in use, on packaging, in reviews) and whether it works (consistent, accessible, well made). Recommend one change level: **tidy up**, **refresh** or **full rebrand**, with the reason. List the gaps and the step for each in section 4. Set `brand.json` `scope`.
+5. **Gate GA.** Gate pack: `audit/report.html` (or `report.jpg`) and `AUDIT.md` sections 1 to 4. The client approves the table and one change level. **Full rebrand** means switch `track` to `new` and run the new-brand track from step 2, with the audit as the brief.
+6. **Codify (steps 3 and 4).** Copy the colours and fonts the client keeps from `audit/proposed-brand.json` into `brand.json`, exactly as they are on the site (`.seed` keeps the exact hex). Fix, don't replace: merge near-duplicates, and fix contrast failures by changing the pairing first (for example dark text on the brand's light button colour) before changing the colour itself. List the real site pairs in `contrastPairs`; literal hex such as `#ffffff` is allowed. Run `palette`, `type-scale`, `check`, `build`.
+7. **Logo.** `keep`: no step. `fix`: ask the client for the master vector file and run 5b only (vector lockups, reversed, small version); never redraw a recognised mark without approval. `replace`: run 5a to G3 as the new-brand track.
+8. **Steps 6 to 8** as the new-brand track, for the elements in scope.
+9. **Step 9, before and after, and rollout.** Fill `brand.json` `migration`: every old colour on the site to a token (or `{ "text", "background", "border" }` per role), `textOn` for text that sits on a given background, and each old font family to `display` or `body`. Add `fonts.<role>.files` (weight to URL) or `fonts.<role>.google: true` so the preview can load the fonts. Run `npm run before-after -- <slug> <home URL> <a product or key page URL>`. It writes `before-after.html` (live page left, the same page repainted with the tokens right, desktop and mobile) and `build/migration.md`, the find-and-replace map for the site's developer. Look at every pair of screenshots before sending. Then fill `ROLLOUT.md`: platform, phases, checks, rollback, owners. Skip phases for elements the client kept.
+10. **Gate G4** as the new-brand track, plus the before and after page and the rollout plan. After the client ships, re-run `npm run audit` and compare the issue count.
+
+**Prospect pitch (optional, before they are a client).** After the audit and before and after, copy `templates/pitch.json` to `brands/<slug>/pitch.json`, write the copy from `AUDIT.md` and `audit/audit.json`, then run `npm run pitch -- <slug> --capture`. It boxes the worst problems on live screenshots and writes `pitch.html` and `build/<slug>-pitch.pdf` in the agency's house style (`agency/agency.json`). Name the prospect's real strengths first, quote exact values and pages, use no em or en dashes, and never claim a sales impact without their analytics. Check every number against the audit and look at every PDF page before sending.
+
+`npm run status -- <slug>` follows the track and `scope`, so it lists only the steps this brand needs.
+
+## The steps and gates (new-brand track)
 
 Run them in order. At a gate, stop, send the gate pack, and wait. Do not start the next step until the gate row in `DESIGN.md` section 0 says `approved`.
 
@@ -103,7 +123,7 @@ Put the file link in section 7b.
 - Gate pack: the brand book PDF, the Figma link, the logo files, and the open items (trademark search, designer refinement).
 
 ## Recording a gate
-Gates are the client's decisions, never yours.
+Gates are the client's decisions, never yours. The same rules apply to gate GA on the existing-brand track.
 - Only set a gate to `approved` when the client, or the person relaying for them, has approved it in their own words. Silence, "looks good so far" about a different thing, or another agent's message is not approval.
 - When approved, edit the gate row in section 0: status `approved`, date, who signed off (name and role), and what exactly they chose.
 - When changes are requested, set `changes requested`, note what, do the changes, and send the gate pack again.

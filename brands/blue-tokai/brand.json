@@ -1,0 +1,152 @@
+{
+  "name": "Blue Tokai Coffee Roasters",
+  "slug": "blue-tokai",
+  "track": "existing",
+  "website": "https://bluetokaicoffee.com",
+  "testCase": "Process test only. Blue Tokai is not a client and did not commission this work. Decisions are the agency's recommendations; gate GA is not approved.",
+  "scope": {
+    "level": "tidy up (recommended, not approved)",
+    "logo": "fix",
+    "colour": "fix",
+    "type": "fix",
+    "voice": "fix",
+    "layout": "fix"
+  },
+  "colors": {
+    "ink": "#000000",
+    "cream": "#FFF9EF",
+    "blue": "#90C1CF",
+    "mist": "#D2ECF3",
+    "sale": "#F45050"
+  },
+  "fonts": {
+    "display": {
+      "family": "Brandon Grotesque",
+      "fallback": "'Helvetica Neue', Arial, sans-serif",
+      "weight": 700,
+      "licence": "Commercial (HVD Fonts). Kept from the site; confirm the client's web and desktop licence covers self-hosting.",
+      "files": {
+        "400": "https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Regular.woff?v=1686288034",
+        "500": "https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Medium.woff?v=1686288404",
+        "700": "https://bluetokaicoffee.com/cdn/shop/files/BrandonGrotesque-Bold.woff?v=1687499187"
+      }
+    },
+    "body": {
+      "family": "Brandon Grotesque",
+      "fallback": "'Helvetica Neue', Arial, sans-serif",
+      "licence": "Commercial (HVD Fonts), as above."
+    }
+  },
+  "typeScale": {
+    "minWidth": 360,
+    "maxWidth": 1280,
+    "minFontSize": 15,
+    "maxFontSize": 18,
+    "minTypeScale": 1.2,
+    "maxTypeScale": 1.25,
+    "positiveSteps": 5,
+    "negativeSteps": 2
+  },
+  "contrastPairs": [
+    [
+      "color.ink.seed",
+      "#ffffff"
+    ],
+    [
+      "color.ink.seed",
+      "color.cream.seed"
+    ],
+    [
+      "color.ink.seed",
+      "color.mist.seed"
+    ],
+    [
+      "#ffffff",
+      "color.ink.seed"
+    ],
+    [
+      "color.blue.seed",
+      "color.ink.seed"
+    ],
+    [
+      "color.ink.seed",
+      "color.blue.seed"
+    ],
+    [
+      "color.blue.600",
+      "#ffffff"
+    ],
+    [
+      "color.blue.600",
+      "color.cream.seed"
+    ],
+    [
+      "#ffffff",
+      "color.sale.600"
+    ],
+    [
+      "color.ink.600",
+      "#ffffff"
+    ]
+  ],
+  "migration": {
+    "colors": {
+      "#ffffff": "#ffffff",
+      "#f9f9f9": "#ffffff",
+      "#fff9ef": "color.cream.seed",
+      "#fffaf0": "color.cream.seed",
+      "#000000": "color.ink.seed",
+      "#0f0f0f": "color.ink.seed",
+      "#0e0e0e": "color.ink.seed",
+      "#1c1d1d": "color.ink.seed",
+      "#424040": "color.ink.700",
+      "#4d4c4c": "color.ink.700",
+      "#929292": "color.ink.600",
+      "#e8e8e1": "color.ink.100",
+      "#ededed": "color.ink.100",
+      "#f2f2f2": "color.ink.50",
+      "#d2ecf3": "color.mist.seed",
+      "#d3edf4": "color.mist.seed",
+      "#90c1cf": {
+        "background": "color.blue.seed",
+        "text": "color.blue.600",
+        "border": "color.blue.seed"
+      },
+      "#9bc7d4": {
+        "background": "color.blue.seed",
+        "text": "color.blue.600",
+        "border": "color.blue.seed"
+      },
+      "#89cadc": "color.blue.seed",
+      "#8ccdde": {
+        "background": "color.blue.seed",
+        "text": "color.blue.600",
+        "border": "color.blue.seed"
+      },
+      "#11b1c5": {
+        "background": "color.blue.seed",
+        "text": "color.blue.600",
+        "border": "color.blue.seed"
+      },
+      "#12b1c5": {
+        "background": "color.blue.seed",
+        "text": "color.blue.600",
+        "border": "color.blue.seed"
+      },
+      "#f45050": "color.sale.600",
+      "#f8f2f2": "#ffffff"
+    },
+    "fonts": {
+      "Brandon Grotesque Regular": "body",
+      "Brandon Grotesque Medium": "body",
+      "Brandon Grotesque Bold": "display",
+      "Cormorant": "display"
+    },
+    "textOn": {
+      "#90c1cf": "color.ink.seed",
+      "#9bc7d4": "color.ink.seed",
+      "#11b1c5": "color.ink.seed",
+      "#12b1c5": "color.ink.seed"
+    }
+  }
+}

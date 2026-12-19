@@ -1,0 +1,16 @@
+{
+  "name": "Trisdel Media",
+  "wordmark": ["TRISDEL", "MEDIA"],
+  "logo": null,
+  "email": "hello@trisdel.com",
+  "phone": "+1 (236) 887-3588",
+  "address": "20053 68 Ave, Langley, BC V2Y 0T6, Canada",
+  "web": "trisdel.com",
+  "palette": {
+    "ink": "#111827", "ink2": "#4b5563", "ink3": "#9ca3af",
+    "line": "#e5e7eb", "line2": "#d1d5db", "wash": "#f9fafb",
+    "red": "#d32f2f", "redDark": "#7f1d1d", "redTint": "#fef2f2", "redLine": "#fecaca",
+    "green": "#15803d", "black": "#0a0a0a"
+  },
+  "note": "House style from the trisdel-local-seo-audit skill. Set logo to a PNG or SVG path (relative to this folder) to replace the drawn mark."
+}
